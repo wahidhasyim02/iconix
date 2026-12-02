@@ -1,6 +1,6 @@
 {
   "name": "layer-arrow-up",
-  "category": "Design & Tools",
+  "category": "General UI",
   "tags": [
     "iconix",
     "layer-arrow-up",
@@ -14,7 +14,13 @@
     "up",
     "bring-forward",
     "naik",
-    "atas"
+    "atas",
+    "upload",
+    "outbound",
+    "send",
+    "arrow-up",
+    "increase",
+    "fast-forward"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.8644 10.1584L20.8396 11.1379C22.3868 11.9051 22.3868 14.0949 20.8396 14.8621L12.9387 18.7802C12.3478 19.0733 11.6522 19.0733 11.0613 18.7802L3.16036 14.8621C1.61321 14.0949 1.61321 11.9051 3.16036 11.1379L5.13558 10.1584\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M8.77634 7.17983L11.978 3.97815L15.1797 7.17983M11.978 3.97815V14.0219\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.8644 10.1584L20.8396 11.1379C22.3868 11.9051 22.3868 14.0949 20.8396 14.8621L12.9387 18.7802C12.3478 19.0733 11.6522 19.0733 11.0613 18.7802L3.16036 14.8621C1.61321 14.0949 1.61321 11.9051 3.16036 11.1379L5.13558 10.1584\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8.77634 7.17983L11.978 3.97815L15.1797 7.17983M11.978 3.97815V14.0219\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

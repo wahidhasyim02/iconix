@@ -1,6 +1,6 @@
 {
   "name": "layers-check",
-  "category": "Design & Tools",
+  "category": "General UI",
   "tags": [
     "iconix",
     "layers-check",
@@ -13,7 +13,18 @@
     "check",
     "done",
     "centang",
-    "selesai"
+    "selesai",
+    "success",
+    "verified",
+    "approved",
+    "ok",
+    "completed",
+    "tick",
+    "confirm",
+    "benar",
+    "sukses",
+    "setuju",
+    "checklist"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 16.1379C2 16.8771 2.38679 17.6164 3.16036 18L11.0613 21.9181C11.6522 22.2111 12.3478 22.2111 12.9387 21.9181L13.9264 21.4283M12.9387 17.7802C12.3478 18.0733 11.6522 18.0733 11.0613 17.7802L3.16036 13.8621C2.38679 13.4785 2 12.7393 2 12M3.16036 9.86212L11.0613 13.7802C11.6522 14.0733 12.3478 14.0733 12.9387 13.7802L20.8396 9.86212C22.3868 9.09488 22.3868 6.90512 20.8396 6.13788L12.9387 2.21979C12.3478 1.92674 11.6522 1.92674 11.0613 2.21979L3.16036 6.13788C1.61321 6.90512 1.61321 9.09488 3.16036 9.86212Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M22 16L18.1176 20L16 17.8182\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 16.1379C2 16.8771 2.38679 17.6164 3.16036 18L11.0613 21.9181C11.6522 22.2111 12.3478 22.2111 12.9387 21.9181L13.9264 21.4283M12.9387 17.7802C12.3478 18.0733 11.6522 18.0733 11.0613 17.7802L3.16036 13.8621C2.38679 13.4785 2 12.7393 2 12M3.16036 9.86212L11.0613 13.7802C11.6522 14.0733 12.3478 14.0733 12.9387 13.7802L20.8396 9.86212C22.3868 9.09488 22.3868 6.90512 20.8396 6.13788L12.9387 2.21979C12.3478 1.92674 11.6522 1.92674 11.0613 2.21979L3.16036 6.13788C1.61321 6.90512 1.61321 9.09488 3.16036 9.86212Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M22 16L18.1176 20L16 17.8182\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

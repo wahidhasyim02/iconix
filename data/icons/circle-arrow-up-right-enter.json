@@ -17,5 +17,5 @@
     "up",
     "right"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M7 11H13V17M13 11L4 20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M3.06218 10.5623C3.7763 6.30569 7.47825 3.06226 11.9377 3.06226C16.9083 3.06226 20.9377 7.09169 20.9377 12.0623C20.9377 16.5217 17.6943 20.2237 13.4377 20.9378\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M7 11H13V17M13 11L4 20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M3.06218 10.5623C3.7763 6.30569 7.47825 3.06226 11.9377 3.06226C16.9083 3.06226 20.9377 7.09169 20.9377 12.0623C20.9377 16.5217 17.6943 20.2237 13.4377 20.9378\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

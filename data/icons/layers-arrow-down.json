@@ -1,6 +1,6 @@
 {
   "name": "layers-arrow-down",
-  "category": "Design & Tools",
+  "category": "General UI",
   "tags": [
     "iconix",
     "layers-arrow-down",
@@ -13,7 +13,13 @@
     "arrow",
     "down",
     "turun",
-    "bawah"
+    "bawah",
+    "download",
+    "inbound",
+    "receive",
+    "arrow-down",
+    "decrease",
+    "countdown"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 7.97815C2 7.2389 2.38679 6.49965 3.16036 6.11603L11.0613 2.19795C11.6522 1.90489 12.3478 1.90489 12.9387 2.19795L20.8396 6.11603C21.6132 6.49965 22 7.2389 22 7.97815\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M18.8644 15.9576L20.8396 14.9781C22.3868 14.2109 22.3868 12.0211 20.8396 11.2539L12.9387 7.33576C12.3478 7.04271 11.6522 7.04271 11.0613 7.33576L3.16036 11.2539C1.61321 12.0211 1.61321 14.2109 3.16036 14.9781L5.13558 15.9576\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M8.77634 18.9362L11.978 22.1379L15.1797 18.9362M11.978 22.1379V12.0942\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 7.97815C2 7.2389 2.38679 6.49965 3.16036 6.11603L11.0613 2.19795C11.6522 1.90489 12.3478 1.90489 12.9387 2.19795L20.8396 6.11603C21.6132 6.49965 22 7.2389 22 7.97815\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M18.8644 15.9576L20.8396 14.9781C22.3868 14.2109 22.3868 12.0211 20.8396 11.2539L12.9387 7.33576C12.3478 7.04271 11.6522 7.04271 11.0613 7.33576L3.16036 11.2539C1.61321 12.0211 1.61321 14.2109 3.16036 14.9781L5.13558 15.9576\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8.77634 18.9362L11.978 22.1379L15.1797 18.9362M11.978 22.1379V12.0942\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

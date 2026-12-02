@@ -12,5 +12,5 @@
     "cahaya",
     "potong"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.00008 5L9.00007 7.625M9.00007 16.375L9.00008 19M22 12.0001L13.375 12.0001M4.625 12.0001L2 12.0001M4.05031 7.05019L5.90646 8.90636M12.0936 15.0935L13.9498 16.9497M13.9498 7.05032L12.0937 8.90647M5.90647 15.0937L4.05032 16.9498\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M9.25 12.0001L9 12.0001\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.00008 5L9.00007 7.625M9.00007 16.375L9.00008 19M22 12.0001L13.375 12.0001M4.625 12.0001L2 12.0001M4.05031 7.05019L5.90646 8.90636M12.0936 15.0935L13.9498 16.9497M13.9498 7.05032L12.0937 8.90647M5.90647 15.0937L4.05032 16.9498\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9.25 12.0001L9 12.0001\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

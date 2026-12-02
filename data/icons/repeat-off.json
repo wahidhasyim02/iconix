@@ -16,5 +16,5 @@
     "garis-miring",
     "strip"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.62733 13V8.65165C2.62733 7.3717 3.22851 6.23216 4.1639 5.5M2.50006 19.2719H16.9291C17.24 19.2719 17.5426 19.2364 17.8332 19.1693M5.15171 16.6202L2.50006 19.2719L5.15171 21.9235M18.4047 7.3033L21.0564 4.65165L18.4047 2M21.0564 4.65165H11.5807M20.9291 14V11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20.6777 21L2.29296 2.61522\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.62727 13V8.65165C2.62727 7.3717 3.22845 6.23216 4.16384 5.5M2.5 19.2719H16.929C17.2399 19.2719 17.5426 19.2364 17.8331 19.1693M5.15165 16.6202L2.5 19.2719L5.15165 21.9235M18.4047 7.3033L21.0563 4.65165L18.4047 2M21.0563 4.65165H11.5807M20.929 14V11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20.6777 21L2.29296 2.61522\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }
