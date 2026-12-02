@@ -27,5 +27,5 @@
     "batal",
     "tutup"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 18.8046L5.81972 21L6.00006 14.4501L2 9.25724L8.29173 7.40479L12 2L15.7083 7.40479L22 9.25724L20 11.8537\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.1213 20.1213L19 18M19 18L16.8786 15.8787M19 18L16.8786 20.1213M19 18L21.1213 15.8787\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 18.8046L5.81972 21L6.00006 14.4501L2 9.25724L8.29173 7.40479L12 2L15.7083 7.40479L22 9.25724L20 11.8537\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.1213 20.1213L19 18M19 18L16.8787 15.8787M19 18L16.8787 20.1213M19 18L21.1213 15.8787\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

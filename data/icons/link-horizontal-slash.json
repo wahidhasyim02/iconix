@@ -1,0 +1,16 @@
+{
+  "name": "link-horizontal-slash",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "link-horizontal-slash",
+    "link",
+    "unlink",
+    "disconnect",
+    "slash",
+    "broken",
+    "putus",
+    "lepas-tautan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16.5 17H15M13 7H16.5C18.9853 7 21 9.01472 21 11.5V14.5M9 17H7.5C5.01472 17 3 14.9853 3 12.5V11.5C3 9.54067 4.25221 7.87381 6 7.25606\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M8 12H11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20.6777 21L2.29296 2.61522\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

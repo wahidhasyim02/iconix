@@ -1,0 +1,20 @@
+{
+  "name": "clipboard-type",
+  "category": "Files & Folders",
+  "tags": [
+    "iconix",
+    "clipboard-type",
+    "clipboard",
+    "board",
+    "notes",
+    "papan-klip",
+    "catatan",
+    "salin",
+    "type",
+    "text",
+    "font",
+    "teks",
+    "tulisan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21 9V18C21 20.2091 19.2091 22 17 22H7C4.79086 22 3 20.2091 3 18V9M17 4C19.2091 4 21 5.79086 21 8V17M7 4C4.79086 4 3 5.79086 3 8V17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M16 3.11111V5.11111C16 5.60203 15.2041 6 14.2222 6H9.77778C8.79594 6 8 5.60203 8 5.11111V3.11111M16 4.88889V2.88889C16 2.39797 15.2041 2 14.2222 2H9.77778C8.79594 2 8 2.39797 8 2.88889V4.88889\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M12 17V11M12 17H10.875M12 17H13.125M12 11H9.75C9.33579 11 9 11.3358 9 11.75V12.125M12 11H14.25C14.6642 11 15 11.3358 15 11.75V12.125\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n</svg>"
+}

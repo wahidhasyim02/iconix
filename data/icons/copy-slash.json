@@ -20,5 +20,5 @@
     "mati",
     "inactive"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"8\" y=\"8\" width=\"14\" height=\"14\" rx=\"3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M4 16C2.89543 16 2 15.1046 2 14V5C2 3.34315 3.34315 2 5 2H14C15.1046 2 16 2.89543 16 4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M11.7574 18.2426L13.8787 16.1213L18.0001 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 19V9C8 7.34315 9.34315 6 11 6H19C20.6569 6 22 7.34315 22 9V19C22 20.6569 20.6569 22 19 22H11C9.34315 22 8 20.6569 8 19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M5 18C3.34315 18 2 16.6569 2 15V5C2 3.34315 3.34315 2 5 2H15C15.5523 2 16 2.44772 16 3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M11.7573 17.2426L13.8786 15.1213L18 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

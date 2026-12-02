@@ -21,5 +21,5 @@
     "mendatar",
     "baris"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15.2141 5.21411L12 1.99999L8.78588 5.21411M12 1.99999V9.07106\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.2141 18.8212L12 22.0354L8.78588 18.8212M12 22.0354V14.9643\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2 12L3.66667 12M22 12L20.3333 12M7 12L10.3333 12M13.6667 12L17 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15.2142 5.21411L12.0001 1.99999L8.78594 5.21411M12.0001 1.99999V9.07106\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.2142 18.8212L12.0001 22.0354L8.78594 18.8212M12.0001 22.0354V14.9643\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2 12L3.66667 12M22 12L20.3333 12M7 12L10.3333 12M13.6667 12L17 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

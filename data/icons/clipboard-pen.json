@@ -1,0 +1,20 @@
+{
+  "name": "clipboard-pen",
+  "category": "Files & Folders",
+  "tags": [
+    "iconix",
+    "clipboard-pen",
+    "clipboard",
+    "board",
+    "notes",
+    "papan-klip",
+    "catatan",
+    "salin",
+    "pen",
+    "edit",
+    "write",
+    "tulis",
+    "ubah"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 9V18C3 20.2091 4.79086 22 7 22H9M17 4C19.2091 4 21 5.79086 21 8M7 4C4.79086 4 3 5.79086 3 8V17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M16 3.11111V5.11111C16 5.60203 15.2041 6 14.2222 6H9.77778C8.79594 6 8 5.60203 8 5.11111V3.11111M16 4.88889V2.88889C16 2.39797 15.2041 2 14.2222 2H9.77778C8.79594 2 8 2.39797 8 2.88889V4.88889\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M13 22L15.1071 21.2729C16.0034 20.9636 16.7871 20.3789 17.354 19.5965L20.6283 15.0772C21.2305 14.2463 21.0862 13.0705 20.3026 12.4215C19.4836 11.7433 18.2851 11.9008 17.6557 12.7694L14.2601 17.4561C13.8136 18.0723 13.5167 18.7907 13.3943 19.5504L13 22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

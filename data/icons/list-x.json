@@ -1,0 +1,19 @@
+{
+  "name": "list-x",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "list-x",
+    "list",
+    "menu",
+    "items",
+    "daftar",
+    "urutan",
+    "x",
+    "clear",
+    "remove",
+    "hapus",
+    "kosongkan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16.8787 14.1213L19 12M19 12L21.1213 9.87869M19 12L16.8787 9.87869M19 12L21.1213 14.1213\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M11 12H3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5L3 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 19H3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}
