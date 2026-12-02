@@ -8048,6 +8048,26 @@
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.13383 18.7323C2.66468 17.6706 3.74981 17 4.93681 17H19.0632C20.2502 17 21.3353 17.6706 21.8662 18.7323C22.3871 19.7742 21.6295 21 20.4647 21H3.53532C2.37051 21 1.61291 19.7742 2.13383 18.7323Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2.91745 10.1651L2.44721 11.1056C1.78231 12.4354 2.7493 14 4.23607 14H19.7639C21.2507 14 22.2177 12.4354 21.5528 11.1056L21.0825 10.1651C21.0277 10.0554 20.985 9.93995 20.9552 9.82093C20.3938 7.57534 18.3762 6 16.0615 6H7.93853C5.62383 6 3.60616 7.57534 3.04477 9.82093C3.01501 9.93995 2.97232 10.0554 2.91745 10.1651Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 5V3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M11 3H13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
+      "name": "concierge-bell-minimal",
+      "category": "General UI",
+      "tags": [
+        "iconix",
+        "concierge-bell-minimal",
+        "concierge",
+        "bell",
+        "hotel",
+        "reception",
+        "service",
+        "desk",
+        "support",
+        "minimal",
+        "bel",
+        "resepsionis",
+        "layanan"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21 21H3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2.76536 12.7039L1.87749 15.3675C1.4458 16.6626 2.40974 18 3.77485 18H20.2251C21.5903 18 22.5542 16.6626 22.1225 15.3675L21.2346 12.7039C21.0785 12.2354 20.9592 11.7553 20.878 11.2681C20.3714 8.22811 17.7412 6 14.6592 6H9.34077C6.25885 6 3.62865 8.22811 3.12198 11.2681C3.04079 11.7553 2.92155 12.2354 2.76536 12.7039Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 5V3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M11 3H13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
       "name": "convert-circle",
       "category": "General UI",
       "tags": [
