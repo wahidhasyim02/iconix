@@ -1,0 +1,23 @@
+{
+  "name": "globe-clock",
+  "category": "Navigation",
+  "tags": [
+    "iconix",
+    "globe-clock",
+    "globe",
+    "world",
+    "web",
+    "internet",
+    "network",
+    "global",
+    "dunia",
+    "bumi",
+    "jaringan",
+    "clock",
+    "timezone",
+    "world-clock",
+    "zona-waktu",
+    "jam"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21.5422 15C20.2679 19.0571 16.4776 22 12 22C6.47715 22 2 17.5229 2 12C2 7.34041 5.18693 3.42516 9.5 2.31505\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M2 12H9.5M15.5 16.117C14.9114 17.6129 14.006 19.1826 12.7867 20.9161C12.4022 21.4628 11.598 21.4631 11.2135 20.9164C7.47521 15.6017 6.68693 11.8261 8.93536 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M17 4.5V7L18.25 7.83333M22 7C22 9.76142 19.7614 12 17 12C14.2386 12 12 9.76142 12 7C12 4.23858 14.2386 2 17 2C19.7614 2 22 4.23858 22 7Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

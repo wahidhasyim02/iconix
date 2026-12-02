@@ -1,0 +1,23 @@
+{
+  "name": "earth-off",
+  "category": "Navigation",
+  "tags": [
+    "iconix",
+    "earth-off",
+    "earth",
+    "world",
+    "planet",
+    "globe",
+    "bumi",
+    "dunia",
+    "global",
+    "internasional",
+    "web",
+    "off",
+    "slash",
+    "offline",
+    "no-internet",
+    "mati"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M20.5 8L15.1747 7.55622C14.835 7.52792 14.5095 7.67439 14.3046 7.93578M3 13H6C6.55228 13 7 13.4477 7 14V15.5C7 16.0523 7.44772 16.5 8 16.5H10C10.5523 16.5 11 16.9477 11 17.5V21.5M15 21L15.4629 18.2224C15.4873 18.076 15.4788 17.926 15.4381 17.7832L14.9398 16.0394M4.40041 5.5C2.9039 7.24803 2 9.51846 2 12C2 17.5228 6.47715 22 12 22C14.4815 22 16.752 21.0961 18.5 19.5996M21.5 15.1312C21.8245 14.1462 22 13.0936 22 12C22 6.47715 17.5228 2 12 2C10.9064 2 9.8538 2.17555 8.86884 2.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n<path d=\"M21.293 21.6152L2.29297 2.61522\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

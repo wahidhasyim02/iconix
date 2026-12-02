@@ -1,0 +1,20 @@
+{
+  "name": "circle-arrow-up-right-exit",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "circle-arrow-up-right-exit",
+    "circle",
+    "arrow",
+    "up-right",
+    "exit",
+    "out",
+    "external",
+    "open",
+    "lingkaran",
+    "panah",
+    "keluar",
+    "buka"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15 3H21V9M21 3L12 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20.9378 13.4378C20.2237 17.6944 16.5218 20.9378 12.0623 20.9378C7.09169 20.9378 3.06226 16.9084 3.06226 11.9378C3.06226 7.4783 6.30569 3.77635 10.5623 3.06223\" stroke-width=\"2\" stroke-linecap=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "battery-charging",
+  "category": "Devices & Tech",
+  "tags": [
+    "iconix",
+    "battery-charging",
+    "battery",
+    "charging",
+    "power",
+    "bolt",
+    "lightning",
+    "energy",
+    "baterai",
+    "mengisi-daya",
+    "cas",
+    "listrik"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6 18C3.79086 18 2 16.2091 2 14V10C2 7.79086 3.79086 6 6 6H8M13 18H14C16.2091 18 18 16.2091 18 14V10C18 7.79086 16.2091 6 14 6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M22 14V10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9.1736 16.398L11.9432 12.0262L7.96219 12.5598L11.2151 8.15662\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

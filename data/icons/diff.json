@@ -1,0 +1,18 @@
+{
+  "name": "diff",
+  "category": "Development & Code",
+  "tags": [
+    "iconix",
+    "diff",
+    "plus-minus",
+    "compare",
+    "git",
+    "changes",
+    "math",
+    "selisih",
+    "perubahan",
+    "bandingkan",
+    "kode"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5 10H19M12 3V17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M5 21H19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}
