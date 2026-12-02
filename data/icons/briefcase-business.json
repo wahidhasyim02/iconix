@@ -1,0 +1,23 @@
+{
+  "name": "briefcase-business",
+  "category": "E-Commerce & Finance",
+  "tags": [
+    "iconix",
+    "briefcase-business",
+    "briefcase",
+    "work",
+    "job",
+    "business",
+    "portfolio",
+    "bag",
+    "tas-kerja",
+    "bisnis",
+    "kantor",
+    "kerja",
+    "enterprise",
+    "corporate",
+    "office",
+    "perusahaan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8.5 15L4.13796 13.6414C2.869 13.2607 2 12.0927 2 10.7679V8C2 6.34315 3.34315 5 5 5H19C20.6569 5 22 6.34315 22 8V10.7679C22 12.0927 21.131 13.2607 19.862 13.6414L15.5 15M21 13V19C21 20.6569 19.6569 22 18 22H6C4.34315 22 3 20.6569 3 19V13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.5556 5L15.6603 4.2931C15.8393 3.08501 14.9032 2 13.6819 2H10.3181C9.09685 2 8.16074 3.08501 8.33972 4.2931L8.44444 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10.5 17H13.5C14.0523 17 14.5 16.5523 14.5 16V14C14.5 13.4477 14.0523 13 13.5 13H10.5C9.94772 13 9.5 13.4477 9.5 14L9.5 16C9.5 16.5523 9.94772 17 10.5 17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

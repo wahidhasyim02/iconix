@@ -1,0 +1,17 @@
+{
+  "name": "backpack",
+  "category": "Objects & Geometry",
+  "tags": [
+    "iconix",
+    "backpack",
+    "bag",
+    "school",
+    "travel",
+    "rucksack",
+    "ransel",
+    "tas-punggung",
+    "sekolah",
+    "perjalanan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15.5556 5C15.7897 3.41949 14.565 2 12.9673 2H11.0327C9.43498 2 8.21029 3.41949 8.44444 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.5647 21.6811L16.5347 21.5943C19.6288 21.3174 22 18.7246 22 15.6181V11.3819C22 8.27537 19.6288 5.68258 16.5347 5.40574L15.5647 5.31895C13.193 5.10674 10.807 5.10674 8.43529 5.31895L7.46529 5.40574C4.37116 5.68258 2 8.27536 2 11.3819L2 15.6181C2 18.7246 4.37116 21.3174 7.46529 21.5943L8.43529 21.6811C10.807 21.8933 13.193 21.8933 15.5647 21.6811Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2 14C10.2439 17.0093 14.6069 16.8981 22 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 16.5V18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 13H11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

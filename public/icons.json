@@ -2830,6 +2830,42 @@
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 12C3.10457 12 4 11.1046 4 10V8C4 6.89543 4.89543 6 6 6C7.10457 6 8 6.89543 8 8V20C8 21.1046 8.89543 22 10 22C11.1046 22 12 21.1046 12 20V4C12 2.89543 12.8954 2 14 2C15.1046 2 16 2.89543 16 4V16C16 17.1046 16.8954 18 18 18C19.1046 18 20 17.1046 20 16V14C20 12.8954 20.8954 12 22 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
+      "name": "backpack",
+      "category": "Objects & Geometry",
+      "tags": [
+        "iconix",
+        "backpack",
+        "bag",
+        "school",
+        "travel",
+        "rucksack",
+        "ransel",
+        "tas-punggung",
+        "sekolah",
+        "perjalanan"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15.5556 5C15.7897 3.41949 14.565 2 12.9673 2H11.0327C9.43498 2 8.21029 3.41949 8.44444 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.5647 21.6811L16.5347 21.5943C19.6288 21.3174 22 18.7246 22 15.6181V11.3819C22 8.27537 19.6288 5.68258 16.5347 5.40574L15.5647 5.31895C13.193 5.10674 10.807 5.10674 8.43529 5.31895L7.46529 5.40574C4.37116 5.68258 2 8.27536 2 11.3819L2 15.6181C2 18.7246 4.37116 21.3174 7.46529 21.5943L8.43529 21.6811C10.807 21.8933 13.193 21.8933 15.5647 21.6811Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2 14C10.2439 17.0093 14.6069 16.8981 22 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 16.5V18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 13H11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
+      "name": "bag",
+      "category": "E-Commerce & Finance",
+      "tags": [
+        "iconix",
+        "bag",
+        "tas",
+        "shopping",
+        "tote",
+        "belanja",
+        "store",
+        "toko",
+        "commerce",
+        "retail",
+        "handbag",
+        "tas-belanja"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15 5C15 3.34315 13.6569 2 12 2C10.3431 2 9 3.34315 9 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12.4456 21.9601L16.39 21.6072C19.3745 21.3402 21.4555 18.5261 20.8366 15.5943L19.7339 10.3711C19.2945 8.28954 17.586 6.71399 15.4757 6.44426L12.6339 6.08103C12.213 6.02723 11.787 6.02723 11.3661 6.08103L8.52433 6.44426C6.41405 6.71399 4.70554 8.28954 4.2661 10.3711L3.16342 15.5943C2.54449 18.5261 4.62553 21.3402 7.61001 21.6072L11.5544 21.9601C11.8509 21.9867 12.1491 21.9867 12.4456 21.9601Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9.25 10H9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15 10H14.75\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
       "name": "banknote",
       "category": "General UI",
       "tags": [
@@ -4129,6 +4165,195 @@
         "kurung-siku"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 3H5C4.44772 3 4 3.44772 4 4V20C4 20.5523 4.44772 21 5 21H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 3H19C19.5523 3 20 3.44772 20 4V20C20 20.5523 19.5523 21 19 21H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
+      "name": "briefcase",
+      "category": "E-Commerce & Finance",
+      "tags": [
+        "iconix",
+        "briefcase",
+        "work",
+        "job",
+        "business",
+        "portfolio",
+        "bag",
+        "tas-kerja",
+        "bisnis",
+        "kantor",
+        "kerja"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 6V20M8 20V6M6 20H18C20.2091 20 22 18.2091 22 16V10C22 7.79086 20.2091 6 18 6H6C3.79086 6 2 7.79086 2 10L2 16C2 18.2091 3.79086 20 6 20Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
+      "name": "briefcase-business",
+      "category": "E-Commerce & Finance",
+      "tags": [
+        "iconix",
+        "briefcase-business",
+        "briefcase",
+        "work",
+        "job",
+        "business",
+        "portfolio",
+        "bag",
+        "tas-kerja",
+        "bisnis",
+        "kantor",
+        "kerja",
+        "enterprise",
+        "corporate",
+        "office",
+        "perusahaan"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8.5 15L4.13796 13.6414C2.869 13.2607 2 12.0927 2 10.7679V8C2 6.34315 3.34315 5 5 5H19C20.6569 5 22 6.34315 22 8V10.7679C22 12.0927 21.131 13.2607 19.862 13.6414L15.5 15M21 13V19C21 20.6569 19.6569 22 18 22H6C4.34315 22 3 20.6569 3 19V13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.5556 5L15.6603 4.2931C15.8393 3.08501 14.9032 2 13.6819 2H10.3181C9.09685 2 8.16074 3.08501 8.33972 4.2931L8.44444 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10.5 17H13.5C14.0523 17 14.5 16.5523 14.5 16V14C14.5 13.4477 14.0523 13 13.5 13H10.5C9.94772 13 9.5 13.4477 9.5 14L9.5 16C9.5 16.5523 9.94772 17 10.5 17Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
+      "name": "briefcase-check",
+      "category": "E-Commerce & Finance",
+      "tags": [
+        "iconix",
+        "briefcase-check",
+        "briefcase",
+        "work",
+        "job",
+        "business",
+        "portfolio",
+        "bag",
+        "tas-kerja",
+        "bisnis",
+        "kantor",
+        "kerja",
+        "check",
+        "hired",
+        "approved",
+        "done",
+        "diterima",
+        "centang",
+        "selesai"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 20H6C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6H18C20.2091 6 22 7.79086 22 10V11M16 6V11M8 20V6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M22 15L18.1176 19L16 16.8182\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
+      "name": "briefcase-conveyor-belt",
+      "category": "E-Commerce & Finance",
+      "tags": [
+        "iconix",
+        "briefcase-conveyor-belt",
+        "briefcase",
+        "work",
+        "job",
+        "business",
+        "portfolio",
+        "bag",
+        "tas-kerja",
+        "bisnis",
+        "kantor",
+        "kerja",
+        "conveyor",
+        "belt",
+        "luggage",
+        "airport",
+        "baggage",
+        "bagasi",
+        "bandara",
+        "koper"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5 20H2M5 20V22M5 20H9M9 20V22M9 20H15M15 20V22M15 20H19M22 20H19M19 20V22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.2 5.19998V16.4M8.8 16.4V5.19998M7.2 16.4H16.8C18.5673 16.4 20 14.9673 20 13.2V8.39999C20 6.63267 18.5673 5.19998 16.8 5.19998H7.2C5.43269 5.19998 4 6.63267 4 8.39999L4 13.2C4 14.9673 5.43269 16.4 7.2 16.4Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.2 4.4C15.2 3.07452 14.1255 2 12.8 2H11.2C9.87454 2 8.80002 3.07452 8.80002 4.4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
+      "name": "briefcase-medical",
+      "category": "Interface & Health",
+      "tags": [
+        "iconix",
+        "briefcase-medical",
+        "briefcase",
+        "medical",
+        "health",
+        "first-aid",
+        "doctor",
+        "hospital",
+        "medis",
+        "kesehatan",
+        "kotak-p3k",
+        "dokter"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6 20H18C20.2091 20 22 18.2091 22 16V10C22 7.79086 20.2091 6 18 6H6M6 20C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6M6 20L6 6M18 6V20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 15.5V13M12 13V10.5M12 13H9.5M12 13H14.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
+      "name": "briefcase-minus",
+      "category": "E-Commerce & Finance",
+      "tags": [
+        "iconix",
+        "briefcase-minus",
+        "briefcase",
+        "work",
+        "job",
+        "business",
+        "portfolio",
+        "bag",
+        "tas-kerja",
+        "bisnis",
+        "kantor",
+        "kerja",
+        "minus",
+        "remove",
+        "delete",
+        "kurang",
+        "hapus-pekerjaan"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 20H6C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6H18C20.2091 6 22 7.79086 22 10V13M16 6V13M8 20V6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 17H19H22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
+      "name": "briefcase-plus",
+      "category": "E-Commerce & Finance",
+      "tags": [
+        "iconix",
+        "briefcase-plus",
+        "briefcase",
+        "work",
+        "job",
+        "business",
+        "portfolio",
+        "bag",
+        "tas-kerja",
+        "bisnis",
+        "kantor",
+        "kerja",
+        "plus",
+        "add",
+        "new-job",
+        "hire",
+        "tambah",
+        "lowongan",
+        "baru"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 20H6C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6H18C20.2091 6 22 7.79086 22 10V11M16 6V11M8 20V6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19 20V17M19 17V14M19 17H16M19 17H22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
+      "name": "briefcase-x",
+      "category": "E-Commerce & Finance",
+      "tags": [
+        "iconix",
+        "briefcase-x",
+        "briefcase",
+        "work",
+        "job",
+        "business",
+        "portfolio",
+        "bag",
+        "tas-kerja",
+        "bisnis",
+        "kantor",
+        "kerja",
+        "x",
+        "cancel",
+        "unemployed",
+        "close",
+        "batal",
+        "tolak",
+        "silang"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 20H6C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6H18C20.2091 6 22 7.79086 22 10V11M16 6V11M8 20V6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.1213 19.1213L19 17M19 17L16.8787 14.8787M19 17L16.8787 19.1213M19 17L21.1213 14.8787\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "brush-cleaning",
@@ -16787,7 +17012,7 @@
         "angka",
         "bernomor"
       ],
-      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4 16.4286C4 15.6396 4.63959 15 5.42857 15H6.67104C7.405 15 8 15.595 8 16.329C8 16.8284 7.71993 17.2857 7.27501 17.5127L6.42078 17.9486C5.61513 18.3596 4.90024 18.9283 4.31851 19.6208L4 20H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M6 9V4.625C6 4.27982 5.77614 4 5.5 4H5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 12H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 5L21 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 19H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 20H4L4.31851 19.6208C4.90024 18.9283 5.61513 18.3596 6.42078 17.9486L7.27501 17.5127C7.71993 17.2857 8 16.8284 8 16.329C8 15.595 7.405 15 6.67104 15H5.42857C4.63959 15 4 15.6396 4 16.4286M6 9V4.625C6 4.27982 5.77614 4 5.5 4H5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 12H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 5L21 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 19H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "list-plus",
