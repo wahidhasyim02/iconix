@@ -11,7 +11,20 @@
     "disable",
     "bintang",
     "nonaktif",
-    "batal-favorit"
+    "batal-favorit",
+    "favorite",
+    "rating",
+    "vip",
+    "premium",
+    "ulasan",
+    "favorit",
+    "disabled",
+    "turn-off",
+    "inactive",
+    "mute",
+    "mati",
+    "garis-miring",
+    "strip"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6.5 7.93232L2 9.25724L6.00006 14.4501L5.81972 21L12 18.8046L18.1803 21L18.141 19.5733M18.7318 13.5L22 9.25724L15.7083 7.40479L12 2L10.0597 4.82792\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.2928 21.6152L2.29285 2.61523\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }
