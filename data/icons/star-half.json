@@ -21,5 +21,5 @@
     "partial",
     "separuh"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 2L8.29173 7.40479L2 9.25724L6.00006 14.4501L5.81972 21L12 18.8046\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 2L8.49285 7.11166C8.36276 7.30127 8.1713 7.44025 7.95071 7.50519L3.40103 8.84474C2.72666 9.04329 2.46226 9.85734 2.89125 10.4143L5.78286 14.1682C5.92334 14.3505 5.9966 14.5758 5.99026 14.8059L5.85987 19.5419C5.84053 20.2441 6.53225 20.7469 7.19422 20.5118L12 18.8046\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

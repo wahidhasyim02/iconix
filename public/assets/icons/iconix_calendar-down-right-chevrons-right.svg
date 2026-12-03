@@ -3,6 +3,6 @@
 <path d="M21 9H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 <path d="M8 5V2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 <path d="M16 5V2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
-<path d="M19.5 19L22 16.5L19.5 14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
-<path d="M16 19L18.5 16.5L16 14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M19.5 19L21.2929 17.2071C21.6834 16.8166 21.6834 16.1834 21.2929 15.7929L19.5 14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M16 19L17.7929 17.2071C18.1834 16.8166 18.1834 16.1834 17.7929 15.7929L16 14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 </svg>

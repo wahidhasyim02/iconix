@@ -28,5 +28,5 @@
     "serong-atas-kanan",
     "panah-serong"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M7.51471 8.00001H16V16.4853L7.51471 8.00001Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16.0001 14.0711V9.00001C16.0001 8.44772 15.5523 8.00001 15.0001 8.00001H9.92898C9.03808 8.00001 8.59191 9.07715 9.22188 9.70712L14.2929 14.7782C14.9229 15.4081 16.0001 14.962 16.0001 14.0711Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

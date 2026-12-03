@@ -29,5 +29,5 @@
     "bawah",
     "turun"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15.5 12.75H20.6602L12 21L3.33984 12.75H8.5V9C8.5 8.44772 8.94772 8 9.5 8H14.5C15.0523 8 15.5 8.44772 15.5 9V12.75Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8.5 4H15.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.5 8H9.5C8.94772 8 8.5 8.44772 8.5 9V11.75C8.5 12.3023 8.05228 12.75 7.5 12.75H5.83935C4.93671 12.75 4.49604 13.8514 5.1496 14.474L9.93074 19.0287C11.0894 20.1326 12.9106 20.1326 14.0693 19.0287L18.8504 14.474C19.504 13.8514 19.0633 12.75 18.1606 12.75H16.5C15.9477 12.75 15.5 12.3023 15.5 11.75V9C15.5 8.44772 15.0523 8 14.5 8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8.5 4H15.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

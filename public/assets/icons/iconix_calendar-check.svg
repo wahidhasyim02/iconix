@@ -3,5 +3,5 @@
 <path d="M21 9H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 <path d="M8 5V2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 <path d="M16 5V2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
-<path d="M15 13L11.1176 17L9 14.8182" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M15 13L11.8352 16.2607C11.4424 16.6654 10.7929 16.6654 10.4001 16.2607L9 14.8182" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
 </svg>

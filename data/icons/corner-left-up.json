@@ -14,5 +14,5 @@
     "atas",
     "naik"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.1425 9.14259L8.99989 4L3.8573 9.14259M8.99989 4L8.99989 12C8.99989 16.4183 12.5816 20 16.9999 20H19.978\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.1425 9.14259L8.99992 4L3.85733 9.14259M8.99992 4L8.99992 12C8.99992 16.4183 12.5816 20 16.9999 20H19.9781\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

@@ -11,5 +11,5 @@
     "bentuk",
     "geometri"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12.8762 2.59312L22.1849 19.5181C22.5515 20.1845 22.0693 21 21.3087 21H2.69127C1.93067 21 1.44851 20.1845 1.81506 19.5181L11.1238 2.59312C11.5037 1.90234 12.4963 1.90234 12.8762 2.59312Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13.7524 4.18624L21.3699 18.0362C22.103 19.3691 21.1387 21 19.6175 21H4.38254C2.86134 21 1.89701 19.3691 2.63011 18.0362L10.2476 4.18624C11.0074 2.80469 12.9926 2.80469 13.7524 4.18624Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }
