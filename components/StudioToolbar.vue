@@ -19,7 +19,7 @@
             type="text"
             :value="searchQuery"
             @input="$emit('search-change', ($event.target as HTMLInputElement).value)"
-            placeholder="Search icons by name or tag (e.g. arrow, bell, security, cloud)..."
+            placeholder="Search icons by name or tag (e.g. arrow, bell, user)..."
             aria-label="Search icons by name or tag"
             class="w-full h-10 pl-10 pr-28 rounded-lg bg-slate-50 dark:bg-[#101319] border border-slate-200 dark:border-[#1D222B] text-sm text-slate-900 dark:text-[#F1F5F9] placeholder-slate-400 dark:placeholder-[#64748B] focus:outline-none focus:border-teal-500 dark:focus:border-[#2DD4BF]/70 focus:ring-1 focus:ring-teal-500/30 dark:focus:ring-[#2DD4BF]/30 transition-colors"
           />

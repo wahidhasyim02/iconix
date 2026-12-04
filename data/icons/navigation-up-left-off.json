@@ -1,0 +1,22 @@
+{
+  "name": "navigation-up-left-off",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "navigation-up-left-off",
+    "navigation",
+    "up",
+    "left",
+    "off",
+    "slash",
+    "disabled",
+    "turn-off",
+    "inactive",
+    "mute",
+    "mati",
+    "nonaktif",
+    "garis-miring",
+    "strip"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.2789 6.62306L19.9393 7.20529C22.2414 8.0125 22.5741 11.1306 20.4942 12.4054L16.1119 15.0913C15.7225 15.3299 15.3951 15.6573 15.1564 16.0467L12.4705 20.429C11.1957 22.5089 8.07766 22.1762 7.27045 19.8742L6.68822 18.2138M5.03533 13.4999L2.42173 6.04635C1.61861 3.75597 3.82112 1.55345 6.1115 2.35657L13.5651 4.97017\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2.35498 21.6152L21.355 2.61523\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}
