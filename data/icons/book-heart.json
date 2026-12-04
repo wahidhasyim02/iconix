@@ -1,0 +1,26 @@
+{
+  "name": "book-heart",
+  "category": "Files & Folders",
+  "tags": [
+    "iconix",
+    "book-heart",
+    "book",
+    "read",
+    "reading",
+    "library",
+    "journal",
+    "notebook",
+    "buku",
+    "baca",
+    "membaca",
+    "perpustakaan",
+    "catatan",
+    "heart",
+    "favorite",
+    "love",
+    "bookmark",
+    "favorit",
+    "suka"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14.6313 6.66385C14.1873 6.07687 13.181 5.98363 12.6032 6.4395C12.5263 6.50012 12.4523 6.5686 12.379 6.64687C12.1756 6.86408 11.8185 6.86818 11.613 6.65296C11.5202 6.55584 11.4273 6.47385 11.3302 6.4032C10.7813 6.00355 9.81287 6.18182 9.41434 6.73155C8.68035 7.74401 9.21382 9.08398 9.95288 10.0927C10.3252 10.6009 10.7412 11.0188 11.278 11.4532C11.6963 11.7917 12.2962 11.7818 12.7144 11.4431C13.2678 10.9947 13.7055 10.5839 14.081 10.0903C14.8384 9.09482 15.3859 7.66152 14.6313 6.66385Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

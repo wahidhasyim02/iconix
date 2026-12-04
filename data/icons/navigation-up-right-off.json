@@ -1,0 +1,26 @@
+{
+  "name": "navigation-up-right-off",
+  "category": "Navigation",
+  "tags": [
+    "iconix",
+    "navigation-up-right-off",
+    "navigation",
+    "arrow",
+    "compass",
+    "direction",
+    "gps",
+    "location",
+    "cursor",
+    "navigasi",
+    "arah",
+    "lokasi",
+    "peta",
+    "up-right",
+    "off",
+    "slash",
+    "disabled",
+    "mati",
+    "nonaktif"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.36904 6.62306L3.70862 7.20529C1.40656 8.0125 1.07386 11.1306 3.15377 12.4054L7.53606 15.0913C7.92545 15.3299 8.25285 15.6573 8.4915 16.0467L11.1774 20.429C12.4522 22.5089 15.5703 22.1762 16.3775 19.8742L16.9597 18.2138M18.6126 13.4999L21.2262 6.04635C22.0293 3.75597 19.8268 1.55345 17.5364 2.35657L10.0829 4.97017\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.293 21.6152L2.29297 2.61523\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

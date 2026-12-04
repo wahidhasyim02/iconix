@@ -1,0 +1,16 @@
+{
+  "name": "nfc",
+  "category": "Devices & Tech",
+  "tags": [
+    "iconix",
+    "nfc",
+    "contactless",
+    "tap",
+    "wireless",
+    "payment",
+    "signal",
+    "nirkabel",
+    "sinyal"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16.8523 2C18.838 4.84461 20 8.28884 20 12C20 15.7112 18.838 19.1554 16.8523 22M12.912 4.03962C14.4838 6.30763 15.4026 9.04828 15.4026 12C15.4026 14.9517 14.4838 17.6924 12.912 19.9604M9.06669 6.10809C10.1649 7.7937 10.8053 9.82011 10.8053 12C10.8053 14.1799 10.1649 16.2063 9.06669 17.8919M5 8.35253C5.75958 9.37553 6.20788 10.6363 6.20788 12C6.20788 13.3637 5.75958 14.6245 5 15.6475\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "message-bubble-code",
+  "category": "Communication & Social",
+  "tags": [
+    "iconix",
+    "message-bubble-code",
+    "message",
+    "bubble",
+    "chat",
+    "comment",
+    "talk",
+    "sms",
+    "dialog",
+    "pesan",
+    "obrolan",
+    "komentar",
+    "balon-kata",
+    "code",
+    "dev",
+    "snippet",
+    "kode"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10 13L7 10L10 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14 13L17 10L14 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}
