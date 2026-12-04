@@ -2831,7 +2831,7 @@
     },
     {
       "name": "backpack",
-      "category": "Objects & Geometry",
+      "category": "General UI",
       "tags": [
         "iconix",
         "backpack",
@@ -2848,7 +2848,7 @@
     },
     {
       "name": "bag",
-      "category": "E-Commerce & Finance",
+      "category": "General UI",
       "tags": [
         "iconix",
         "bag",
@@ -3631,7 +3631,7 @@
     },
     {
       "name": "book",
-      "category": "Files & Folders",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book",
@@ -3650,7 +3650,7 @@
     },
     {
       "name": "book-a",
-      "category": "Files & Folders",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-a",
@@ -3670,13 +3670,14 @@
         "font",
         "dictionary",
         "huruf",
-        "kamus"
+        "kamus",
+        "a"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 12L9.88714 10.2257L12 6L14.1129 10.2257M14.1129 10.2257L15 12M14.1129 10.2257H9.88714\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "book-audio",
-      "category": "Media & Audio",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-audio",
@@ -3702,7 +3703,7 @@
     },
     {
       "name": "book-check",
-      "category": "Files & Folders",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-check",
@@ -3721,13 +3722,23 @@
         "done",
         "verified",
         "selesai",
-        "centang"
+        "centang",
+        "success",
+        "approved",
+        "ok",
+        "completed",
+        "tick",
+        "confirm",
+        "benar",
+        "sukses",
+        "setuju",
+        "checklist"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15 8L12.4446 10.3695C12.0611 10.7252 11.4683 10.7252 11.0848 10.3695L10 9.36364\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "book-down",
-      "category": "Files & Folders",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-down",
@@ -3746,13 +3757,17 @@
         "download",
         "import",
         "unduh",
-        "turun"
+        "turun",
+        "arrow",
+        "inbound",
+        "receive",
+        "bawah"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9.5 9.49998L12 12.0001L14.5 9.49998M12 12.0001V6.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "book-exclamation-point",
-      "category": "Files & Folders",
+      "category": "Emergency & Alerts",
       "tags": [
         "iconix",
         "book-exclamation-point",
@@ -3772,13 +3787,18 @@
         "important",
         "warning",
         "penting",
-        "peringatan"
+        "peringatan",
+        "point",
+        "caution",
+        "notice",
+        "attention",
+        "mark"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 12V8.66667M12 6V6.16667\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "book-headphones",
-      "category": "Media & Audio",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-headphones",
@@ -3803,7 +3823,7 @@
     },
     {
       "name": "book-heart",
-      "category": "Files & Folders",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-heart",
@@ -3829,7 +3849,7 @@
     },
     {
       "name": "book-minus",
-      "category": "Files & Folders",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-minus",
@@ -3848,13 +3868,16 @@
         "remove",
         "delete",
         "kurang",
-        "hapus"
+        "hapus",
+        "exclude",
+        "reduce",
+        "less"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9.5 9H12H14.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "book-plus",
-      "category": "Files & Folders",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-plus",
@@ -3874,13 +3897,16 @@
         "create",
         "new",
         "tambah",
-        "baru"
+        "baru",
+        "insert",
+        "more",
+        "buat"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 11.5V9M12 9V6.5M12 9H9.5M12 9H14.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "book-text",
-      "category": "Files & Folders",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-text",
@@ -3901,13 +3927,18 @@
         "article",
         "story",
         "artikel",
-        "cerita"
+        "cerita",
+        "lines",
+        "content",
+        "tulisan",
+        "paragraf",
+        "write"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 7H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 11H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "book-type",
-      "category": "Typography",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-type",
@@ -3933,7 +3964,7 @@
     },
     {
       "name": "book-up",
-      "category": "Files & Folders",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-up",
@@ -3952,13 +3983,17 @@
         "upload",
         "export",
         "unggah",
-        "naik"
+        "naik",
+        "arrow",
+        "outbound",
+        "send",
+        "atas"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9.5 9.00008L12 6.5L14.5 9.00008M12 6.5V12.0001\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "book-x",
-      "category": "Files & Folders",
+      "category": "General UI",
       "tags": [
         "iconix",
         "book-x",
@@ -3978,7 +4013,14 @@
         "cancel",
         "delete",
         "hapus",
-        "silang"
+        "silang",
+        "error",
+        "dismiss",
+        "reject",
+        "remove",
+        "clear",
+        "batal",
+        "tutup"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13.7678 10.7678L12 9M12 9L10.2322 7.23223M12 9L10.2322 10.7678M12 9L13.7678 7.23223\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -4517,7 +4559,7 @@
     },
     {
       "name": "briefcase",
-      "category": "E-Commerce & Finance",
+      "category": "General UI",
       "tags": [
         "iconix",
         "briefcase",
@@ -4535,7 +4577,7 @@
     },
     {
       "name": "briefcase-business",
-      "category": "E-Commerce & Finance",
+      "category": "General UI",
       "tags": [
         "iconix",
         "briefcase-business",
@@ -4558,7 +4600,7 @@
     },
     {
       "name": "briefcase-check",
-      "category": "E-Commerce & Finance",
+      "category": "General UI",
       "tags": [
         "iconix",
         "briefcase-check",
@@ -4578,13 +4620,23 @@
         "done",
         "diterima",
         "centang",
-        "selesai"
+        "selesai",
+        "success",
+        "verified",
+        "ok",
+        "completed",
+        "tick",
+        "confirm",
+        "benar",
+        "sukses",
+        "setuju",
+        "checklist"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 20H6C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6H18C20.2091 6 22 7.79086 22 10V11M16 6V11M8 20V6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M22 15L18.8352 18.2607C18.4424 18.6654 17.7929 18.6654 17.4001 18.2607L16 16.8182\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "briefcase-conveyor-belt",
-      "category": "E-Commerce & Finance",
+      "category": "General UI",
       "tags": [
         "iconix",
         "briefcase-conveyor-belt",
@@ -4611,7 +4663,7 @@
     },
     {
       "name": "briefcase-medical",
-      "category": "Interface & Health",
+      "category": "General UI",
       "tags": [
         "iconix",
         "briefcase-medical",
@@ -4630,7 +4682,7 @@
     },
     {
       "name": "briefcase-minus",
-      "category": "E-Commerce & Finance",
+      "category": "General UI",
       "tags": [
         "iconix",
         "briefcase-minus",
@@ -4648,13 +4700,17 @@
         "remove",
         "delete",
         "kurang",
-        "hapus-pekerjaan"
+        "hapus-pekerjaan",
+        "exclude",
+        "reduce",
+        "less",
+        "hapus"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 20H6C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6H18C20.2091 6 22 7.79086 22 10V13M16 6V13M8 20V6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 17H19H22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "briefcase-plus",
-      "category": "E-Commerce & Finance",
+      "category": "General UI",
       "tags": [
         "iconix",
         "briefcase-plus",
@@ -4674,13 +4730,18 @@
         "hire",
         "tambah",
         "lowongan",
-        "baru"
+        "baru",
+        "create",
+        "new",
+        "insert",
+        "more",
+        "buat"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 20H6C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6H18C20.2091 6 22 7.79086 22 10V11M16 6V11M8 20V6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19 20V17M19 17V14M19 17H16M19 17H22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "briefcase-x",
-      "category": "E-Commerce & Finance",
+      "category": "General UI",
       "tags": [
         "iconix",
         "briefcase-x",
@@ -4700,7 +4761,15 @@
         "close",
         "batal",
         "tolak",
-        "silang"
+        "silang",
+        "error",
+        "dismiss",
+        "reject",
+        "remove",
+        "delete",
+        "clear",
+        "tutup",
+        "hapus"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 20H6C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6H18C20.2091 6 22 7.79086 22 10V11M16 6V11M8 20V6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.1213 19.1213L19 17M19 17L16.8787 14.8787M19 17L16.8787 19.1213M19 17L21.1213 14.8787\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -17076,7 +17145,7 @@
     },
     {
       "name": "lens-scan",
-      "category": "Devices & Tech",
+      "category": "General UI",
       "tags": [
         "iconix",
         "lens-scan",
@@ -17088,7 +17157,12 @@
         "qr",
         "lensa",
         "pindai",
-        "kamera"
+        "kamera",
+        "optic",
+        "glass",
+        "zoom",
+        "focus",
+        "photo"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6.5 5H5C3.34315 5 2 6.34315 2 8V10.25V11.0625M6.5 5L8.18167 3.50518C8.54777 3.17976 9.02057 3 9.5104 3H12H14.4896C14.9794 3 15.4522 3.17976 15.8183 3.50518L17.5 5M6.5 5H17.5M17.5 5H19C20.6569 5 22 6.34315 22 8V10.25V11.875V14M2 15.9375V17.75V18C2 19.6569 3.34315 21 5 21H12H14.5H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"12\" cy=\"13\" r=\"3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"21\" cy=\"20\" r=\"1\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18405,7 +18479,9 @@
         "pesan",
         "obrolan",
         "komentar",
-        "balon-kata"
+        "balon-kata",
+        "conversation",
+        "diskusi"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18429,7 +18505,17 @@
         "code",
         "dev",
         "snippet",
-        "kode"
+        "kode",
+        "conversation",
+        "diskusi",
+        "developer",
+        "coding",
+        "html",
+        "bracket",
+        "syntax",
+        "programming",
+        "script",
+        "source"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10 13L7 10L10 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14 13L17 10L14 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18454,7 +18540,13 @@
         "draft",
         "typing",
         "draf",
-        "garis-putus"
+        "garis-putus",
+        "conversation",
+        "diskusi",
+        "dotted",
+        "placeholder",
+        "border",
+        "putus-putus"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.24808 21.1679L8 22V21.25M11.7442 19.5038L12.9923 18.6718C13.1561 18.5626 13.3271 18.4661 13.5037 18.3827M14.6252 18.0431C14.8184 18.0145 15.0142 18 15.2111 18H15.4083M15.8028 18H16H16.5M17.5 18H18C18.5424 18 19.0595 17.8921 19.5312 17.6965M21.6965 15.5312C21.8921 15.0595 22 14.5424 22 14V12M22 8V6C22 5.45763 21.8921 4.94048 21.6965 4.46885M19.5312 2.30352C19.0595 2.10794 18.5424 2 18 2H16.5M13.5 2H10.5M7.5 2H6C5.45763 2 4.94048 2.10794 4.46885 2.30352M2.30352 4.46885C2.10794 4.94048 2 5.45763 2 6V8M2 12V14C2 14.5424 2.10794 15.0595 2.30352 15.5312M4.46885 17.6965C4.94048 17.8921 5.45763 18 6 18H6.25M6.75 18H7C7.13559 18 7.26488 18.027 7.38279 18.0759M7.92412 18.6172C7.97301 18.7351 8 18.8644 8 19V19.75\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18479,7 +18571,15 @@
         "alert",
         "important",
         "peringatan",
-        "penting"
+        "penting",
+        "point",
+        "conversation",
+        "diskusi",
+        "warning",
+        "caution",
+        "notice",
+        "attention",
+        "mark"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 13.9231V14M12 7V10.8462\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18504,7 +18604,9 @@
         "love",
         "like",
         "suka",
-        "cinta"
+        "cinta",
+        "conversation",
+        "diskusi"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.0698 7.77449C14.5519 7.08968 13.3778 6.9809 12.7037 7.51275C12.6141 7.58348 12.5277 7.66337 12.4422 7.75468C12.2048 8.0081 11.7883 8.01287 11.5485 7.76178C11.4402 7.64848 11.3318 7.55283 11.2186 7.4704C10.5782 7.00415 9.44835 7.21213 8.98339 7.85348C8.12707 9.03467 8.74946 10.598 9.61169 11.7749C10.0461 12.3678 10.5314 12.8553 11.1577 13.3621C11.6457 13.757 12.3456 13.7454 12.8334 13.3502C13.4791 12.8272 13.9897 12.3478 14.4278 11.772C15.3115 10.6106 15.9502 8.93844 15.0698 7.77449Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18530,7 +18632,9 @@
         "ellipsis",
         "dots",
         "mengetik",
-        "lainnya"
+        "lainnya",
+        "conversation",
+        "diskusi"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8 10H7.9999\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 10H11.9999\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 10H15.9999\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18556,7 +18660,15 @@
         "disable",
         "slash",
         "nonaktif",
-        "bisu"
+        "bisu",
+        "conversation",
+        "diskusi",
+        "disabled",
+        "turn-off",
+        "inactive",
+        "mati",
+        "garis-miring",
+        "strip"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.66582 3.78941C2.24511 4.42269 2 5.18272 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16.8764M21.5999 15.7458C21.8562 15.2183 22 14.6259 22 14V6C22 3.79086 20.2091 2 18 2H7.85409\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20.6777 21L2.29296 2.61522\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18581,7 +18693,14 @@
         "add",
         "new",
         "tambah",
-        "pesan-baru"
+        "pesan-baru",
+        "conversation",
+        "diskusi",
+        "create",
+        "insert",
+        "more",
+        "baru",
+        "buat"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8.5 10H15.5M12 6.5V13.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18606,7 +18725,12 @@
         "help",
         "faq",
         "tanya",
-        "bantuan"
+        "bantuan",
+        "mark",
+        "conversation",
+        "diskusi",
+        "ask",
+        "query"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10.5 8.8V8.5588C10.5 8.32269 10.5536 8.08966 10.6569 7.87731C10.9177 7.34064 11.4621 7 12.0588 7H12.206C13.1968 7 14 7.80321 14 8.79401V8.88438C14 9.56243 13.5996 10.1765 12.9792 10.45L12.5074 10.658C12.1737 10.8051 11.9583 11.1353 11.9583 11.5M11.9583 13.86V14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18629,7 +18753,9 @@
         "balon-kata",
         "reply",
         "respond",
-        "balas"
+        "balas",
+        "conversation",
+        "diskusi"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10.3369 6.77616L7.52099 9.59205L10.3369 12.4079M7.52099 9.59205H11.7762C13.3313 9.59205 14.5921 10.8528 14.5921 12.4079\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18652,7 +18778,11 @@
         "balon-kata",
         "right",
         "outgoing",
-        "kanan"
+        "kanan",
+        "conversation",
+        "diskusi",
+        "send",
+        "keluar"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18677,7 +18807,17 @@
         "code",
         "dev",
         "kode",
-        "kanan"
+        "kanan",
+        "conversation",
+        "diskusi",
+        "developer",
+        "coding",
+        "html",
+        "bracket",
+        "syntax",
+        "programming",
+        "script",
+        "source"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10 13L7 10L10 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14 13L17 10L14 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18701,7 +18841,14 @@
         "right",
         "dashed",
         "draft",
-        "kanan"
+        "kanan",
+        "conversation",
+        "diskusi",
+        "dotted",
+        "placeholder",
+        "border",
+        "garis-putus",
+        "putus-putus"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.7519 21.1679L16 22V21.25M12.2558 19.5038L11.0077 18.6718C10.8439 18.5626 10.6729 18.4661 10.4963 18.3827M9.37479 18.0431C9.18159 18.0145 8.98579 18 8.7889 18H8.59167M8.19722 18H8H7.5M6.5 18H6C5.45763 18 4.94048 17.8921 4.46885 17.6965M2.30352 15.5312C2.10794 15.0595 2 14.5424 2 14V12M2 8V6C2 5.45763 2.10794 4.94048 2.30352 4.46885M4.46885 2.30352C4.94048 2.10794 5.45763 2 6 2H7.5M10.5 2H13.5M16.5 2H18C18.5424 2 19.0595 2.10794 19.5312 2.30352M21.6965 4.46885C21.8921 4.94048 22 5.45763 22 6V8M22 12V14C22 14.5424 21.8921 15.0595 21.6965 15.5312M19.5312 17.6965C19.0595 17.8921 18.5424 18 18 18H17.75M17.25 18H17C16.8644 18 16.7351 18.027 16.6172 18.0759M16.0759 18.6172C16.027 18.7351 16 18.8644 16 19V19.75\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18726,7 +18873,16 @@
         "exclamation",
         "alert",
         "peringatan",
-        "kanan"
+        "kanan",
+        "point",
+        "conversation",
+        "diskusi",
+        "warning",
+        "important",
+        "caution",
+        "notice",
+        "attention",
+        "mark"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 13.9231V14M12 7V10.8462\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18751,7 +18907,9 @@
         "heart",
         "love",
         "suka",
-        "kanan"
+        "kanan",
+        "conversation",
+        "diskusi"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.0698 7.77449C14.5519 7.08968 13.3778 6.9809 12.7037 7.51275C12.6141 7.58348 12.5277 7.66337 12.4422 7.75468C12.2048 8.0081 11.7883 8.01287 11.5485 7.76178C11.4402 7.64848 11.3318 7.55283 11.2186 7.4704C10.5782 7.00415 9.44835 7.21213 8.98339 7.85348C8.12707 9.03467 8.74946 10.598 9.61169 11.7749C10.0461 12.3678 10.5314 12.8553 11.1577 13.3621C11.6457 13.757 12.3456 13.7454 12.8334 13.3502C13.4791 12.8272 13.9897 12.3478 14.4278 11.772C15.3115 10.6106 15.9502 8.93844 15.0698 7.77449Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18776,7 +18934,9 @@
         "more",
         "typing",
         "mengetik",
-        "kanan"
+        "kanan",
+        "conversation",
+        "diskusi"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8 10H7.9999\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 10H11.9999\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 10H15.9999\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18801,7 +18961,16 @@
         "off",
         "mute",
         "nonaktif",
-        "kanan"
+        "kanan",
+        "conversation",
+        "diskusi",
+        "slash",
+        "disabled",
+        "turn-off",
+        "inactive",
+        "mati",
+        "garis-miring",
+        "strip"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 15V6C22 3.79086 20.2091 2 18 2H7.87555M2.65418 3.80703C2.24059 4.43677 2 5.19029 2 6V14C2 16.2091 3.79086 18 6 18H8.7889C9.5786 18 10.3506 18.2338 11.0077 18.6718L16 22V19C16 18.4962 16.3726 18.0794 16.8573 18.0101\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20.6777 21L2.29296 2.61522\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18826,7 +18995,15 @@
         "plus",
         "add",
         "tambah",
-        "kanan"
+        "kanan",
+        "conversation",
+        "diskusi",
+        "create",
+        "new",
+        "insert",
+        "more",
+        "baru",
+        "buat"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8.5 10H15.5M12 6.5V13.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18851,7 +19028,14 @@
         "question",
         "help",
         "tanya",
-        "kanan"
+        "kanan",
+        "mark",
+        "conversation",
+        "diskusi",
+        "faq",
+        "ask",
+        "query",
+        "bantuan"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10.5 8.8V8.5588C10.5 8.32269 10.5536 8.08966 10.6569 7.87731C10.9177 7.34064 11.4621 7 12.0588 7H12.206C13.1968 7 14 7.80321 14 8.79401V8.88438C14 9.56243 13.5996 10.1765 12.9792 10.45L12.5074 10.658C12.1737 10.8051 11.9583 11.1353 11.9583 11.5M11.9583 13.86V14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18875,7 +19059,9 @@
         "right",
         "reply",
         "balas",
-        "kanan"
+        "kanan",
+        "conversation",
+        "diskusi"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10.3369 6.77616L7.52099 9.59205L10.3369 12.4079M7.52099 9.59205H11.7762C13.3313 9.59205 14.5921 10.8528 14.5921 12.4079\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18899,7 +19085,14 @@
         "right",
         "text",
         "teks",
-        "kanan"
+        "kanan",
+        "conversation",
+        "diskusi",
+        "lines",
+        "content",
+        "tulisan",
+        "paragraf",
+        "write"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13.5 12L8 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17 7H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18924,7 +19117,19 @@
         "x",
         "delete",
         "hapus",
-        "kanan"
+        "kanan",
+        "conversation",
+        "diskusi",
+        "cancel",
+        "close",
+        "error",
+        "dismiss",
+        "reject",
+        "remove",
+        "clear",
+        "silang",
+        "batal",
+        "tutup"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9.52517 12.4749L14.4749 7.52513M9.52517 7.52513L14.4749 12.4749\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18948,7 +19153,12 @@
         "text",
         "lines",
         "teks",
-        "tulisan"
+        "tulisan",
+        "conversation",
+        "diskusi",
+        "content",
+        "paragraf",
+        "write"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13.5 12L8 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17 7H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -18973,7 +19183,17 @@
         "close",
         "delete",
         "hapus",
-        "silang"
+        "silang",
+        "conversation",
+        "diskusi",
+        "cancel",
+        "error",
+        "dismiss",
+        "reject",
+        "remove",
+        "clear",
+        "batal",
+        "tutup"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22L12.9923 18.6718C13.6494 18.2338 14.4214 18 15.2111 18H16H18C20.2091 18 22 16.2091 22 14V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V14C2 16.2091 3.79086 18 6 18H7C7.55228 18 8 18.4477 8 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9.52517 12.4749L14.4749 7.52513M9.52517 7.52513L14.4749 12.4749\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -19446,7 +19666,16 @@
         "outgoing",
         "send",
         "kanan",
-        "keluar"
+        "keluar",
+        "developer",
+        "coding",
+        "html",
+        "bracket",
+        "syntax",
+        "programming",
+        "dev",
+        "script",
+        "source"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C13.2891 22 14.5212 21.7561 15.6527 21.3119L22 22L20.5 17.2704C21.4509 15.7401 22 13.9342 22 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14 15L17 12L14 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10 15L7 12L10 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -19473,7 +19702,12 @@
         "outgoing",
         "send",
         "kanan",
-        "keluar"
+        "keluar",
+        "dotted",
+        "placeholder",
+        "border",
+        "garis-putus",
+        "putus-putus"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21.9051 13.3835C21.9677 12.9313 22 12.4694 22 12C22 11.3321 21.9345 10.6796 21.8097 10.0484M21.1483 16.0446C20.9601 16.4696 20.7432 16.879 20.5 17.2704L20.875 18.4528M21.625 20.8176L22 22L20.4132 21.828M17.2395 21.4839L15.6527 21.3119C15.3641 21.4252 15.0689 21.5255 14.7679 21.612M12.9334 21.957C12.6261 21.9855 12.3147 22 12 22C11.3321 22 10.6796 21.9345 10.0484 21.8097M6.44384 20.3157C5.35333 19.5856 4.41443 18.6467 3.68435 17.5562M2.19034 13.9516C2.06547 13.3204 2 12.6679 2 12C2 11.3321 2.06547 10.6796 2.19034 10.0484M3.68435 6.44384C4.41443 5.35333 5.35333 4.41443 6.44384 3.68435M10.0484 2.19034C10.6796 2.06547 11.3321 2 12 2C12.6679 2 13.3204 2.06547 13.9516 2.19034M17.5562 3.68435C18.6467 4.41443 19.5856 5.35333 20.3157 6.44384\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -19501,7 +19735,15 @@
         "outgoing",
         "send",
         "kanan",
-        "keluar"
+        "keluar",
+        "alert",
+        "warning",
+        "important",
+        "caution",
+        "notice",
+        "attention",
+        "mark",
+        "peringatan"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C13.2891 22 14.5212 21.7561 15.6527 21.3119L22 22L20.5 17.2704C21.4509 15.7401 22 13.9342 22 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 15.9231V16M12 9V12.8462\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -19590,7 +19832,8 @@
         "mati",
         "inactive",
         "garis-miring",
-        "strip"
+        "strip",
+        "mute"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M19.5 5.5L19.5484 5.44063C21.0754 7.19647 22 9.49026 22 12C22 13.9342 21.4509 15.7401 20.5 17.2704L22 22L15.6527 21.3119C14.5212 21.7561 13.2891 22 12 22C9.49307 22 7.2016 21.0775 5.44652 19.5535M3.18955 16.7344C2.43064 15.3251 2 13.7128 2 12C2 6.47715 6.47715 2 12 2C13.7128 2 15.3251 2.43064 16.7344 3.18955\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M3.32227 21L21.707 2.61522\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -19623,7 +19866,9 @@
         "new",
         "tambah",
         "baru",
-        "buat"
+        "buat",
+        "insert",
+        "more"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C13.2891 22 14.5212 21.7561 15.6527 21.3119L22 22L20.5 17.2704C21.4509 15.7401 22 13.9342 22 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.5 12H8.5M12 8.5V15.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -19651,7 +19896,13 @@
         "outgoing",
         "send",
         "kanan",
-        "keluar"
+        "keluar",
+        "help",
+        "faq",
+        "ask",
+        "query",
+        "bantuan",
+        "tanya"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C13.2891 22 14.5212 21.7561 15.6527 21.3119L22 22L20.5 17.2704C21.4509 15.7401 22 13.9342 22 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10 10.8V10.5588C10 10.3227 10.0536 10.0897 10.1569 9.87731C10.4177 9.34064 10.9621 9 11.5588 9H11.706C12.6968 9 13.5 9.80321 13.5 10.794V10.8844C13.5 11.5624 13.0996 12.1765 12.4792 12.45L12.0074 12.658C11.6737 12.8051 11.4583 13.1353 11.4583 13.5M11.4583 15.86V16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -19705,7 +19956,13 @@
         "outgoing",
         "send",
         "kanan",
-        "keluar"
+        "keluar",
+        "lines",
+        "content",
+        "tulisan",
+        "teks",
+        "paragraf",
+        "write"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C13.2891 22 14.5212 21.7561 15.6527 21.3119L22 22L20.5 17.2704C21.4509 15.7401 22 13.9342 22 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13.5 14L8 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17 9H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -19743,7 +20000,8 @@
         "silang",
         "batal",
         "tutup",
-        "hapus"
+        "hapus",
+        "error"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C13.2891 22 14.5212 21.7561 15.6527 21.3119L22 22L20.5 17.2704C21.4509 15.7401 22 13.9342 22 12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14.4748 14.4749L9.52509 9.52513M14.4748 9.52513L9.52509 14.4749\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -20313,7 +20571,16 @@
         "outgoing",
         "send",
         "kanan",
-        "keluar"
+        "keluar",
+        "developer",
+        "coding",
+        "html",
+        "bracket",
+        "syntax",
+        "programming",
+        "dev",
+        "script",
+        "source"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 22V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V15C2 17.2091 3.79086 19 6 19H12H16.6667C17.5321 19 18.3743 19.2807 19.0667 19.8L22 22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10 13L7.70711 10.7071C7.31658 10.3166 7.31658 9.68342 7.70711 9.29289L10 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14 13L16.2929 10.7071C16.6834 10.3166 16.6834 9.68342 16.2929 9.29289L14 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -20342,7 +20609,12 @@
         "outgoing",
         "send",
         "kanan",
-        "keluar"
+        "keluar",
+        "dotted",
+        "placeholder",
+        "border",
+        "garis-putus",
+        "putus-putus"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 20V22L21.2667 21.45M22 16V12M22 8V6C22 5.45763 21.8921 4.94048 21.6965 4.46885M19.5312 2.30352C19.0595 2.10794 18.5424 2 18 2H16.5M13.5 2H10.5M7.5 2H6C5.45763 2 4.94048 2.10794 4.46885 2.30352M2.30352 4.46885C2.10794 4.94048 2 5.45763 2 6V8.25M2 12.75V15C2 15.5424 2.10794 16.0595 2.30352 16.5312M4.46885 18.6965C4.94048 18.8921 5.45763 19 6 19H7.5M10.5 19H12H13.1667M15.5 19H16.6667C16.8823 19 17.0966 19.0174 17.3074 19.0516M18.5231 19.4569C18.7123 19.556 18.8941 19.6706 19.0667 19.8L19.8 20.35\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -20372,7 +20644,15 @@
         "outgoing",
         "send",
         "kanan",
-        "keluar"
+        "keluar",
+        "alert",
+        "warning",
+        "important",
+        "caution",
+        "notice",
+        "attention",
+        "mark",
+        "peringatan"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 22V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V15C2 17.2091 3.79086 19 6 19H12H16.6667C17.5321 19 18.3743 19.2807 19.0667 19.8L22 22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 13.9231V14M12 7V10.8462\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -20467,7 +20747,8 @@
         "mati",
         "inactive",
         "garis-miring",
-        "strip"
+        "strip",
+        "mute"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 4V22L19.0667 19.8C18.3743 19.2807 17.5321 19 16.6667 19H12H7M16 2H6C3.79086 2 2 3.79086 2 6V15.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M3.32227 21L21.707 2.61522\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -20502,7 +20783,9 @@
         "new",
         "tambah",
         "baru",
-        "buat"
+        "buat",
+        "insert",
+        "more"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 22V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V15C2 17.2091 3.79086 19 6 19H12H16.6667C17.5321 19 18.3743 19.2807 19.0667 19.8L22 22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8.5 10H15.5M12 6.5V13.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -20532,7 +20815,13 @@
         "outgoing",
         "send",
         "kanan",
-        "keluar"
+        "keluar",
+        "help",
+        "faq",
+        "ask",
+        "query",
+        "bantuan",
+        "tanya"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 22V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V15C2 17.2091 3.79086 19 6 19H12H16.6667C17.5321 19 18.3743 19.2807 19.0667 19.8L22 22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10.5 8.8V8.5588C10.5 8.32269 10.5536 8.08966 10.6569 7.87731C10.9177 7.34064 11.4621 7 12.0588 7H12.206C13.1968 7 14 7.80321 14 8.79401V8.88438C14 9.56243 13.5996 10.1765 12.9792 10.45L12.5074 10.658C12.1737 10.8051 11.9583 11.1353 11.9583 11.5M11.9583 13.86V14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -20589,7 +20878,13 @@
         "outgoing",
         "send",
         "kanan",
-        "keluar"
+        "keluar",
+        "lines",
+        "content",
+        "tulisan",
+        "teks",
+        "paragraf",
+        "write"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 22V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V15C2 17.2091 3.79086 19 6 19H12H16.6667C17.5321 19 18.3743 19.2807 19.0667 19.8L22 22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13.5 13L8 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17 8H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -20629,7 +20924,8 @@
         "silang",
         "batal",
         "tutup",
-        "hapus"
+        "hapus",
+        "error"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 22V6C22 3.79086 20.2091 2 18 2H6C3.79086 2 2 3.79086 2 6V15C2 17.2091 3.79086 19 6 19H12H16.6667C17.5321 19 18.3743 19.2807 19.0667 19.8L22 22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9.52517 12.4749L14.4749 7.52513M9.52517 7.52513L14.4749 12.4749\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -21895,7 +22191,7 @@
     },
     {
       "name": "navigation-up",
-      "category": "Navigation",
+      "category": "General UI",
       "tags": [
         "iconix",
         "navigation-up",
@@ -21912,13 +22208,17 @@
         "peta",
         "up",
         "north",
-        "atas"
+        "atas",
+        "upload",
+        "outbound",
+        "send",
+        "naik"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.7905 3.70009L21.3701 17.3857C22.4655 19.6641 20.4244 22.1927 17.9662 21.6027L12.7868 20.3597C12.3266 20.2492 11.8468 20.2492 11.3866 20.3597L6.20722 21.6027C3.749 22.1927 1.70797 19.6641 2.80334 17.3857L9.38296 3.70009C10.4728 1.43327 13.7007 1.43327 14.7905 3.70009Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "navigation-up-off",
-      "category": "Navigation",
+      "category": "General UI",
       "tags": [
         "iconix",
         "navigation-up-off",
@@ -21938,13 +22238,18 @@
         "slash",
         "disabled",
         "mati",
-        "nonaktif"
+        "nonaktif",
+        "turn-off",
+        "inactive",
+        "mute",
+        "garis-miring",
+        "strip"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21.3701 17.3857L19.7974 14.1146L14.7905 3.70009C13.7007 1.43327 10.4728 1.43327 9.38296 3.70009M7.1332 8.37961L2.80334 17.3857C1.70797 19.6641 3.749 22.1927 6.20722 21.6027L11.3866 20.3597C11.8468 20.2492 12.3266 20.2492 12.7868 20.3597L17.9662 21.6027C18.7435 21.7893 19.4791 21.664 20.087 21.3334\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.293 21.6152L2.29297 2.61523\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "navigation-up-right",
-      "category": "Navigation",
+      "category": "General UI",
       "tags": [
         "iconix",
         "navigation-up-right",
@@ -21961,13 +22266,23 @@
         "peta",
         "up-right",
         "northeast",
-        "kanan-atas"
+        "kanan-atas",
+        "up",
+        "right",
+        "outgoing",
+        "send",
+        "kanan",
+        "keluar",
+        "diagonal",
+        "atas-kanan",
+        "serong-atas-kanan",
+        "panah-serong"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21.2262 6.04635L16.3775 19.8742C15.5703 22.1762 12.4522 22.5089 11.1774 20.429L8.4915 16.0467C8.25285 15.6573 7.92545 15.3299 7.53606 15.0913L3.15377 12.4054C1.07386 11.1306 1.40656 8.0125 3.70862 7.20529L17.5364 2.35657C19.8268 1.55345 22.0293 3.75597 21.2262 6.04635Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "navigation-up-right-off",
-      "category": "Navigation",
+      "category": "General UI",
       "tags": [
         "iconix",
         "navigation-up-right-off",
@@ -21987,13 +22302,20 @@
         "slash",
         "disabled",
         "mati",
-        "nonaktif"
+        "nonaktif",
+        "up",
+        "right",
+        "turn-off",
+        "inactive",
+        "mute",
+        "garis-miring",
+        "strip"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.36904 6.62306L3.70862 7.20529C1.40656 8.0125 1.07386 11.1306 3.15377 12.4054L7.53606 15.0913C7.92545 15.3299 8.25285 15.6573 8.4915 16.0467L11.1774 20.429C12.4522 22.5089 15.5703 22.1762 16.3775 19.8742L16.9597 18.2138M18.6126 13.4999L21.2262 6.04635C22.0293 3.75597 19.8268 1.55345 17.5364 2.35657L10.0829 4.97017\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.293 21.6152L2.29297 2.61523\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "network",
-      "category": "Devices & Tech",
+      "category": "General UI",
       "tags": [
         "iconix",
         "network",
@@ -22010,7 +22332,7 @@
     },
     {
       "name": "nfc",
-      "category": "Devices & Tech",
+      "category": "General UI",
       "tags": [
         "iconix",
         "nfc",
@@ -22047,7 +22369,7 @@
     },
     {
       "name": "octagon",
-      "category": "Shapes & Badges",
+      "category": "General UI",
       "tags": [
         "iconix",
         "octagon",
@@ -22078,13 +22400,19 @@
         "warning",
         "danger",
         "peringatan",
-        "bahaya"
+        "bahaya",
+        "point",
+        "important",
+        "caution",
+        "notice",
+        "attention",
+        "mark"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.52838 16.6705L7.32949 21.4716C7.6678 21.8099 8.12665 22 8.6051 22H15.3949C15.8733 22 16.3322 21.8099 16.6705 21.4716L21.4716 16.6705C21.8099 16.3322 22 15.8733 22 15.3949V8.6051C22 8.12665 21.8099 7.6678 21.4716 7.32949L16.6705 2.52838C16.3322 2.19006 15.8733 2 15.3949 2L8.6051 2C8.12665 2 7.6678 2.19006 7.32949 2.52838L2.52838 7.32949C2.19006 7.6678 2 8.12665 2 8.6051L2 15.3949C2 15.8733 2.19006 16.3322 2.52838 16.6705Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 18.011V18.1M12 9V14.4505\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "octagon-minus",
-      "category": "Shapes & Badges",
+      "category": "General UI",
       "tags": [
         "iconix",
         "octagon-minus",
@@ -22099,13 +22427,18 @@
         "remove",
         "do-not-enter",
         "kurang",
-        "larangan"
+        "larangan",
+        "delete",
+        "exclude",
+        "reduce",
+        "less",
+        "hapus"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.52838 16.6705L7.32949 21.4716C7.6678 21.8099 8.12665 22 8.6051 22H15.3949C15.8733 22 16.3322 21.8099 16.6705 21.4716L21.4716 16.6705C21.8099 16.3322 22 15.8733 22 15.3949V8.6051C22 8.12665 21.8099 7.6678 21.4716 7.32949L16.6705 2.52838C16.3322 2.19006 15.8733 2 15.3949 2L8.6051 2C8.12665 2 7.6678 2.19006 7.32949 2.52838L2.52838 7.32949C2.19006 7.6678 2 8.12665 2 8.6051L2 15.3949C2 15.8733 2.19006 16.3322 2.52838 16.6705Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8 12H12H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "octagon-pause",
-      "category": "Media & Audio",
+      "category": "General UI",
       "tags": [
         "iconix",
         "octagon-pause",
@@ -22120,13 +22453,15 @@
         "hold",
         "media",
         "jeda",
-        "tahan"
+        "tahan",
+        "break",
+        "player"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.52838 16.6705L7.32949 21.4716C7.6678 21.8099 8.12665 22 8.6051 22H15.3949C15.8733 22 16.3322 21.8099 16.6705 21.4716L21.4716 16.6705C21.8099 16.3322 22 15.8733 22 15.3949V8.6051C22 8.12665 21.8099 7.6678 21.4716 7.32949L16.6705 2.52838C16.3322 2.19006 15.8733 2 15.3949 2L8.6051 2C8.12665 2 7.6678 2.19006 7.32949 2.52838L2.52838 7.32949C2.19006 7.6678 2 8.12665 2 8.6051L2 15.3949C2 15.8733 2.19006 16.3322 2.52838 16.6705Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10 9V12V15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14 9V12V15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "octagon-plus",
-      "category": "Shapes & Badges",
+      "category": "General UI",
       "tags": [
         "iconix",
         "octagon-plus",
@@ -22140,13 +22475,18 @@
         "plus",
         "add",
         "tambah",
-        "baru"
+        "baru",
+        "create",
+        "new",
+        "insert",
+        "more",
+        "buat"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.52838 16.6705L7.32949 21.4716C7.6678 21.8099 8.12665 22 8.6051 22H15.3949C15.8733 22 16.3322 21.8099 16.6705 21.4716L21.4716 16.6705C21.8099 16.3322 22 15.8733 22 15.3949V8.6051C22 8.12665 21.8099 7.6678 21.4716 7.32949L16.6705 2.52838C16.3322 2.19006 15.8733 2 15.3949 2L8.6051 2C8.12665 2 7.6678 2.19006 7.32949 2.52838L2.52838 7.32949C2.19006 7.6678 2 8.12665 2 8.6051L2 15.3949C2 15.8733 2.19006 16.3322 2.52838 16.6705Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 16V12M12 12V8M12 12H8M12 12H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "octagon-x",
-      "category": "Emergency & Alerts",
+      "category": "General UI",
       "tags": [
         "iconix",
         "octagon-x",
@@ -22162,7 +22502,16 @@
         "error",
         "close",
         "berhenti",
-        "silang"
+        "silang",
+        "cancel",
+        "dismiss",
+        "reject",
+        "remove",
+        "delete",
+        "clear",
+        "batal",
+        "tutup",
+        "hapus"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.52838 16.6705L7.32949 21.4716C7.6678 21.8099 8.12665 22 8.6051 22H15.3949C15.8733 22 16.3322 21.8099 16.6705 21.4716L21.4716 16.6705C21.8099 16.3322 22 15.8733 22 15.3949V8.6051C22 8.12665 21.8099 7.6678 21.4716 7.32949L16.6705 2.52838C16.3322 2.19006 15.8733 2 15.3949 2L8.6051 2C8.12665 2 7.6678 2.19006 7.32949 2.52838L2.52838 7.32949C2.19006 7.6678 2 8.12665 2 8.6051L2 15.3949C2 15.8733 2.19006 16.3322 2.52838 16.6705Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14.8284 14.8284L12 12M12 12L9.17157 9.17157M12 12L9.17157 14.8284M12 12L14.8284 9.17157\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -23147,7 +23496,7 @@
     },
     {
       "name": "pentagon",
-      "category": "Shapes & Badges",
+      "category": "Design & Tools",
       "tags": [
         "iconix",
         "pentagon",
@@ -24148,7 +24497,9 @@
         "add",
         "putar",
         "daur-ulang",
-        "tambah"
+        "tambah",
+        "counter-clockwise",
+        "berlawanan-arah-jarum-jam"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 12C22 6.47715 17.5228 2 12 2C8.72836 2 5.82368 3.57111 3.99927 6M2 12C2 17.5228 6.47715 22 12 22C15.2715 22 18.1756 20.4287 20 18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M4 2V6H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 22V18H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 16V12M12 12V8M12 12H8M12 12H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -24168,7 +24519,9 @@
         "add",
         "putar",
         "daur-ulang",
-        "tambah"
+        "tambah",
+        "clockwise",
+        "searah-jarum-jam"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 12C2 6.47715 6.47715 2 12 2C15.2716 2 18.1763 3.57111 20.0007 6M22 12C22 17.5228 17.5228 22 12 22C8.72852 22 5.82443 20.4287 4 18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 2V6H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M4 22V18H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 16V12M12 12V8M12 12H8M12 12H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
@@ -25282,7 +25635,12 @@
         "export",
         "bagikan",
         "kirim",
-        "sebar"
+        "sebar",
+        "sharing",
+        "connect",
+        "social",
+        "network",
+        "tautan"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.0118 3L14.0118 7.2668C14.0118 7.54294 13.7879 7.7668 13.5118 7.7668H12.1331C7.08901 7.7668 3 11.8558 3 16.8999L3 21C4.18014 17.386 5.08858 15.5612 7.78418 14.4615C8.18658 14.2974 8.62165 14.2332 9.05624 14.2332H13.5118C13.7879 14.2332 14.0118 14.4571 14.0118 14.7332V19L19.8507 12.3158C20.509 11.5621 20.509 10.4379 19.8507 9.68425L14.0118 3Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },

@@ -1,6 +1,6 @@
 {
   "name": "book-a",
-  "category": "Files & Folders",
+  "category": "General UI",
   "tags": [
     "iconix",
     "book-a",
@@ -20,7 +20,8 @@
     "font",
     "dictionary",
     "huruf",
-    "kamus"
+    "kamus",
+    "a"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H7.99999C6.34773 16 4.92945 17.0018 4.3194 18.4311C4.24493 18.6056 4.18251 18.7864 4.13318 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 12L9.88714 10.2257L12 6L14.1129 10.2257M14.1129 10.2257L15 12M14.1129 10.2257H9.88714\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

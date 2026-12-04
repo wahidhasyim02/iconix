@@ -1,6 +1,6 @@
 {
   "name": "navigation-up-right",
-  "category": "Navigation",
+  "category": "General UI",
   "tags": [
     "iconix",
     "navigation-up-right",
@@ -17,7 +17,17 @@
     "peta",
     "up-right",
     "northeast",
-    "kanan-atas"
+    "kanan-atas",
+    "up",
+    "right",
+    "outgoing",
+    "send",
+    "kanan",
+    "keluar",
+    "diagonal",
+    "atas-kanan",
+    "serong-atas-kanan",
+    "panah-serong"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21.2262 6.04635L16.3775 19.8742C15.5703 22.1762 12.4522 22.5089 11.1774 20.429L8.4915 16.0467C8.25285 15.6573 7.92545 15.3299 7.53606 15.0913L3.15377 12.4054C1.07386 11.1306 1.40656 8.0125 3.70862 7.20529L17.5364 2.35657C19.8268 1.55345 22.0293 3.75597 21.2262 6.04635Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }
