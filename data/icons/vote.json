@@ -1,0 +1,16 @@
+{
+  "name": "vote",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "vote",
+    "ballot",
+    "poll",
+    "election",
+    "choose",
+    "suara",
+    "pilih",
+    "pemilu"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M19 19V9C19 6.79086 17.2091 5 15 5H9C6.79086 5 5 6.79086 5 9V19M2 19H22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15 10L11.8352 13.2607C11.4424 13.6654 10.7929 13.6654 10.4001 13.2607L9 11.8182\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "menu-dot",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "menu-dot",
+    "menu",
+    "dots",
+    "more",
+    "ellipsis",
+    "options",
+    "titik",
+    "opsi",
+    "lainnya",
+    "grid",
+    "four",
+    "kebab",
+    "bento",
+    "dot",
+    "hamburger",
+    "navigation",
+    "lines",
+    "navigasi",
+    "daftar",
+    "status",
+    "indicator",
+    "online",
+    "badge"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"15\" y=\"5\" width=\"4\" height=\"4\" rx=\"2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<rect x=\"5\" y=\"5\" width=\"4\" height=\"4\" rx=\"2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<rect x=\"15\" y=\"15\" width=\"4\" height=\"4\" rx=\"2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<rect x=\"5\" y=\"15\" width=\"4\" height=\"4\" rx=\"2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "redo-2",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "redo-2",
+    "redo",
+    "forward",
+    "turn",
+    "history",
+    "arrow",
+    "ulangi",
+    "maju",
+    "kembalikan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15.5522 4L19.9822 8.43L15.5522 12.86M19.9822 8.43L7.30362 8.43C5.38938 8.46889 3.85789 10.0318 3.85789 11.9464V14.0543C3.85789 15.9573 5.4006 17.5 7.30362 17.5H11.8401\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

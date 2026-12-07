@@ -1,0 +1,21 @@
+{
+  "name": "triangles-centerline-dashed-vertical",
+  "category": "Shapes & Badges",
+  "tags": [
+    "iconix",
+    "triangles-centerline-dashed-vertical",
+    "triangles",
+    "centerline",
+    "dashed",
+    "vertical",
+    "flip",
+    "mirror",
+    "cermin",
+    "simetri",
+    "portrait",
+    "column",
+    "tegak",
+    "vertikal"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M20.2929 17.2929L15.7071 12.7071C15.3166 12.3166 15.3166 11.6834 15.7071 11.2929L20.2929 6.70711C20.9229 6.07714 22 6.52331 22 7.41421V16.5858C22 17.4767 20.9229 17.9229 20.2929 17.2929Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M3.70711 17.2929L8.29289 12.7071C8.68342 12.3166 8.68342 11.6834 8.29289 11.2929L3.70711 6.70711C3.07714 6.07714 2 6.52331 2 7.41421V16.5858C2 17.4767 3.07714 17.9229 3.70711 17.2929Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 22L12 20.3333M12 2L12 3.66667M12 17L12 13.6667M12 10.3333L12 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

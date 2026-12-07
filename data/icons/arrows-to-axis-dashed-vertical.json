@@ -21,5 +21,5 @@
     "tegak",
     "vertikal"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.1785 8.78588L14.9643 12L18.1785 15.2141M14.9643 12H22.0354\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M5.85695 8.78589L9.07107 12L5.85695 15.2141M9.07107 12H2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 22L12 20.3333M12 2L12 3.66667M12 17L12 13.6667M12 10.3333L12 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.95 9.4287L16.3787 12L18.95 14.5713M16.3787 12H22.0355\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M5.08559 9.4287L7.65688 12L5.08559 14.5713M7.65688 12H2.00003\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 22L12 20.3333M12 2L12 3.66667M12 17L12 13.6667M12 10.3333L12 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

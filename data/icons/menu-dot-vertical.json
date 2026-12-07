@@ -1,0 +1,29 @@
+{
+  "name": "menu-dot-vertical",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "menu-dot-vertical",
+    "menu",
+    "dots",
+    "more",
+    "ellipsis",
+    "options",
+    "titik",
+    "opsi",
+    "lainnya",
+    "vertical",
+    "kebab",
+    "tegak",
+    "dot",
+    "hamburger",
+    "navigation",
+    "lines",
+    "navigasi",
+    "daftar",
+    "portrait",
+    "column",
+    "vertikal"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"10\" y=\"10\" width=\"4\" height=\"4\" rx=\"2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<rect x=\"10\" y=\"18\" width=\"4\" height=\"4\" rx=\"2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<rect x=\"10\" y=\"2\" width=\"4\" height=\"4\" rx=\"2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

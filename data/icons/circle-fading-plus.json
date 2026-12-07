@@ -1,0 +1,24 @@
+{
+  "name": "circle-fading-plus",
+  "category": "Shapes & Badges",
+  "tags": [
+    "iconix",
+    "circle-fading-plus",
+    "circle",
+    "lingkaran",
+    "status",
+    "progress",
+    "fading",
+    "plus",
+    "add",
+    "story",
+    "new",
+    "tambah",
+    "baru",
+    "create",
+    "insert",
+    "more",
+    "buat"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 2C17.5228 2 22 6.47715 22 12C22 14.2222 21.2751 16.2752 20.049 17.9352\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M4.77778 5.08338C5.07123 4.77704 5.38398 4.48934 5.71407 4.22223M2 12C2 10.9723 2.15504 9.98075 2.443 9.04755M16.7344 20.8105C15.3251 21.5694 13.7128 22 12 22C11.4321 22 10.8753 21.9527 10.3333 21.8617M3.17845 16.7138C3.89801 18.0576 4.91566 19.2178 6.14303 20.1062\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8.5 12H15.5M12 8.5V15.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

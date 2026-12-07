@@ -1,0 +1,22 @@
+{
+  "name": "plug-zap",
+  "category": "Devices & Tech",
+  "tags": [
+    "iconix",
+    "plug-zap",
+    "plug",
+    "zap",
+    "power",
+    "electric",
+    "charge",
+    "listrik",
+    "colokan",
+    "daya",
+    "cable",
+    "connect",
+    "connection",
+    "energy",
+    "socket"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8.30144 12.9064L10.5743 10.6336\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2.87192 21.3665L4.38715 19.8513\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M11.332 15.9369L13.6048 13.6641\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M4.81644 18.0077L6.23066 19.422C7.79276 20.984 10.3254 20.984 11.8875 19.4219L12.3926 18.9169C12.7831 18.5264 12.7831 17.8932 12.3926 17.5027L6.73573 11.8458C6.34521 11.4553 5.71204 11.4553 5.32152 11.8458L4.81645 12.3509C3.25435 13.913 3.25435 16.4456 4.81644 18.0077Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14.6004 10.2973L18.8385 6.72495L14.6004 5.98661L19.3422 2.5381\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "triangle-right",
+  "category": "Shapes & Badges",
+  "tags": [
+    "iconix",
+    "triangle-right",
+    "triangle",
+    "right-triangle",
+    "shape",
+    "geometry",
+    "segitiga",
+    "siku-siku",
+    "bentuk",
+    "right",
+    "triangel",
+    "delta",
+    "geometri",
+    "outgoing",
+    "send",
+    "kanan",
+    "keluar"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M23 5.11024V19C23 20.1046 22.1046 21 21 21H3.80141C2.86162 21 2.44082 19.8211 3.16817 19.226L21.3668 4.33629C22.0197 3.80207 23 4.26662 23 5.11024Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

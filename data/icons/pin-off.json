@@ -1,0 +1,22 @@
+{
+  "name": "pin-off",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "pin-off",
+    "pin",
+    "off",
+    "unpin",
+    "slash",
+    "lepas-sematan",
+    "nonaktif",
+    "disabled",
+    "turn-off",
+    "inactive",
+    "mute",
+    "mati",
+    "garis-miring",
+    "strip"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 22V17M9 10C9 11.2257 8.30747 12.3463 7.21115 12.8944L6.48328 13.2584C5.57423 13.7129 5 14.642 5 15.6584C5 16.3993 5.60067 17 6.34164 17H16M7 2.26756C7.29417 2.09739 7.63571 2 8 2H16C17.1046 2 18 2.89543 18 4C18 5.10457 17.1046 6 16 6C15.4477 6 15 6.44772 15 7V10.2676\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.2928 21.6152L2.29285 2.61523\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

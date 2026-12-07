@@ -18,5 +18,5 @@
     "spatial",
     "sumbu"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.978 19V2M7.95607 5.02522L4.978 2L2.00012 5.02522M22 18.978H5.00001L11.0001 12.9779M18.9748 21.9561L22 18.978L18.9748 16.0001\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.97788 19V2M7.95594 5.02522L4.97788 2L2 5.02522M21.9999 18.978H4.99989L11 12.9779M18.9747 21.9561L21.9999 18.978L18.9747 16.0001\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

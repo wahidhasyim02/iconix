@@ -1,0 +1,18 @@
+{
+  "name": "undo-2",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "undo-2",
+    "undo",
+    "back",
+    "revert",
+    "history",
+    "urungkan",
+    "kembali",
+    "batal",
+    "return",
+    "turn"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8.28791 4L3.85791 8.43L8.28791 12.86M3.85791 8.43L16.5365 8.43C18.4507 8.46889 19.9822 10.0318 19.9822 11.9464V14.0543C19.9822 15.9573 18.4395 17.5 16.5365 17.5H12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

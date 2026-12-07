@@ -1,0 +1,33 @@
+{
+  "name": "ticket-x",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "ticket-x",
+    "ticket",
+    "voucher",
+    "pass",
+    "coupon",
+    "event",
+    "tiket",
+    "kupon",
+    "acara",
+    "x",
+    "cancel",
+    "expired",
+    "invalid",
+    "batal",
+    "hangus",
+    "close",
+    "error",
+    "dismiss",
+    "reject",
+    "remove",
+    "delete",
+    "clear",
+    "silang",
+    "tutup",
+    "hapus"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.1213 14.1213L12 12M12 12L9.87864 9.87868M12 12L9.87864 14.1213M12 12L14.1213 9.87868\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2 9V8C2 6.34315 3.34315 5 5 5H19C20.6569 5 22 6.34315 22 8V9H21C19.3431 9 18 10.3431 18 12C18 13.6569 19.3431 15 21 15H22V16C22 17.6569 20.6569 19 19 19H5C3.34315 19 2 17.6569 2 16V15H3C4.65685 15 6 13.6569 6 12C6 10.3431 4.65685 9 3 9H2Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

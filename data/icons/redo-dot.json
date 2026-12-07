@@ -1,0 +1,18 @@
+{
+  "name": "redo-dot",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "redo-dot",
+    "redo",
+    "dot",
+    "forward",
+    "checkpoint",
+    "history",
+    "arrow",
+    "ulangi",
+    "maju",
+    "titik"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21 9V13H16.5M3 17C3 12.0294 7.02944 8 12 8C15.5154 8 18.56 10.0155 20.0414 12.9539\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"12\" cy=\"17\" r=\"1\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}
