@@ -1,0 +1,33 @@
+{
+  "name": "message-square-right-dot",
+  "category": "Communication & Social",
+  "tags": [
+    "iconix",
+    "message-square-right-dot",
+    "message",
+    "square",
+    "chat",
+    "comment",
+    "talk",
+    "sms",
+    "pesan",
+    "obrolan",
+    "kotak",
+    "right",
+    "dot",
+    "unread",
+    "titik",
+    "kanan",
+    "bubble",
+    "dialog",
+    "text",
+    "conversation",
+    "komentar",
+    "diskusi",
+    "status",
+    "indicator",
+    "online",
+    "badge"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 2H6C3.79086 2 2 3.79086 2 6V15C2 17.2091 3.79086 19 6 19H12H16.6667C17.5321 19 18.3743 19.2807 19.0667 19.8L22 22V11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"19\" cy=\"5\" r=\"3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

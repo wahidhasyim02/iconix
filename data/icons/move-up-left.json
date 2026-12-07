@@ -1,0 +1,31 @@
+{
+  "name": "move-up-left",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "move-up-left",
+    "move",
+    "drag",
+    "arrow",
+    "position",
+    "direction",
+    "pindah",
+    "geser",
+    "arah",
+    "up-left",
+    "diagonal",
+    "kiri-atas",
+    "up",
+    "left",
+    "kiri",
+    "barat",
+    "kembali",
+    "mundur",
+    "undo",
+    "northwest",
+    "atas-kiri",
+    "serong-atas-kiri",
+    "panah-serong"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4.92891 4.95091L19.071 19.093M4.97309 10.5636L4.92891 4.95091L10.5416 4.99509\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

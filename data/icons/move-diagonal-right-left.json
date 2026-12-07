@@ -1,0 +1,28 @@
+{
+  "name": "move-diagonal-right-left",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "move-diagonal-right-left",
+    "move",
+    "drag",
+    "arrow",
+    "position",
+    "direction",
+    "pindah",
+    "geser",
+    "arah",
+    "diagonal",
+    "resize",
+    "scale",
+    "miring",
+    "right",
+    "left",
+    "kiri",
+    "barat",
+    "kembali",
+    "mundur",
+    "undo"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M19.0711 4.95104L4.92899 19.0932M13.4584 4.99522L19.0711 4.95104L19.0269 10.5637M4.97308 13.4804L4.92899 19.0932L10.5416 19.0489\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

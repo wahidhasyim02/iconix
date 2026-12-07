@@ -19,7 +19,14 @@
     "question",
     "help",
     "tanya",
-    "kanan"
+    "kanan",
+    "mark",
+    "conversation",
+    "diskusi",
+    "faq",
+    "ask",
+    "query",
+    "bantuan"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 22L11.0077 18.6718C10.3506 18.2338 9.5786 18 8.7889 18H8H6C3.79086 18 2 16.2091 2 14V6C2 3.79086 3.79086 2 6 2H18C20.2091 2 22 3.79086 22 6V14C22 16.2091 20.2091 18 18 18H17C16.4477 18 16 18.4477 16 19V22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10.5 8.8V8.5588C10.5 8.32269 10.5536 8.08966 10.6569 7.87731C10.9177 7.34064 11.4621 7 12.0588 7H12.206C13.1968 7 14 7.80321 14 8.79401V8.88438C14 9.56243 13.5996 10.1765 12.9792 10.45L12.5074 10.658C12.1737 10.8051 11.9583 11.1353 11.9583 11.5M11.9583 13.86V14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

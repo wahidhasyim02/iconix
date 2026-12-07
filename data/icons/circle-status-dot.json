@@ -1,0 +1,23 @@
+{
+  "name": "circle-status-dot",
+  "category": "Shapes & Badges",
+  "tags": [
+    "iconix",
+    "circle-status-dot",
+    "circle",
+    "status",
+    "indicator",
+    "progress",
+    "state",
+    "lingkaran",
+    "indikator",
+    "dot",
+    "active",
+    "notification",
+    "titik",
+    "aktif",
+    "online",
+    "badge"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M19.3345 19.1596C21.0136 17.4212 22.0722 15.074 22.1379 12.4674C22.1505 11.9698 22.1264 11.4798 22.0682 11C22.0559 10.8984 22.042 10.7972 22.0267 10.6965M14.0652 22.0286C13.3624 22.1657 12.6343 22.2309 11.8889 22.212C7.41274 22.0991 3.69807 19.0616 2.52651 14.9736M2.67783 8.97554C4.05402 4.95189 7.91712 2.10549 12.3933 2.21841C13.1388 2.23722 13.8625 2.33995 14.5575 2.51234\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"12\" cy=\"12\" r=\"5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19 4C19 4.55228 19.4477 5 20 5C20.5523 5 21 4.55228 21 4C21 3.44772 20.5523 3 20 3C19.4477 3 19 3.44772 19 4Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

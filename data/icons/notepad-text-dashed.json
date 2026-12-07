@@ -1,0 +1,26 @@
+{
+  "name": "notepad-text-dashed",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "notepad-text-dashed",
+    "notebook",
+    "notepad",
+    "notes",
+    "memo",
+    "journal",
+    "write",
+    "catatan",
+    "buku-catatan",
+    "tulis",
+    "text",
+    "dashed",
+    "draft",
+    "garis-putus",
+    "dotted",
+    "placeholder",
+    "border",
+    "putus-putus"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 4C7.45763 4 6.94048 4.10794 6.46885 4.30352M16 4C16.5424 4 17.0595 4.10794 17.5312 4.30352M4.30352 6.46885C4.10794 6.94048 4 7.45763 4 8V10.5M4 15.5V18C4 18.5424 4.10794 19.0595 4.30352 19.5312M6.46885 21.6965C6.94048 21.8921 7.45763 22 8 22H10M14 22H16C16.5424 22 17.0595 21.8921 17.5312 21.6965M19.6965 19.5312C19.8921 19.0595 20 18.5424 20 18V15.5M20 10.5V8C20 7.45763 19.8921 6.94048 19.6965 6.46885\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 2.5V5.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 2.5V5.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8 2.5V5.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 16H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 11H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,9 +1,9 @@
 {
-  "name": "square-bottom-dashed-scissors",
+  "name": "scissors-square-bottom-dashed",
   "category": "General UI",
   "tags": [
     "iconix",
-    "square-bottom-dashed-scissors",
+    "scissors-square-bottom-dashed",
     "square",
     "scissors",
     "cut",
@@ -14,7 +14,12 @@
     "potong",
     "kupon",
     "bottom",
-    "dashed"
+    "dashed",
+    "dotted",
+    "placeholder",
+    "border",
+    "garis-putus",
+    "putus-putus"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16 8.47059L9.36842 13.6471M16 15.5294L12.6842 12.9412M11.1447 11.7647L9.36842 10.3529M7 14.5882C7 13.8085 7.63623 13.1765 8.42105 13.1765C9.20588 13.1765 9.84211 13.8085 9.84211 14.5882C9.84211 15.3679 9.20588 16 8.42105 16C7.63623 16 7 15.3679 7 14.5882ZM7 9.41176C7 10.1915 7.63623 10.8235 8.42105 10.8235C9.20588 10.8235 9.84211 10.1915 9.84211 9.41176C9.84211 8.63207 9.20588 8 8.42105 8C7.63623 8 7 8.63207 7 9.41176Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M5.25 21C4.00736 21 3 19.9926 3 18.75V6C3 4.34315 4.34315 3 6 3H18C19.6569 3 21 4.34315 21 6V18.75C21 19.9926 19.9926 21 18.75 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8.5 21H10.5M13.5 21H15.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

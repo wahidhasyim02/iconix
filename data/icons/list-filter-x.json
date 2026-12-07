@@ -1,0 +1,31 @@
+{
+  "name": "list-filter-x",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "list-filter-x",
+    "list",
+    "menu",
+    "items",
+    "daftar",
+    "urutan",
+    "checklist",
+    "filter",
+    "x",
+    "clear",
+    "reset",
+    "hapus-filter",
+    "cancel",
+    "close",
+    "error",
+    "dismiss",
+    "reject",
+    "remove",
+    "delete",
+    "silang",
+    "batal",
+    "tutup",
+    "hapus"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15 19H9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M18 12H6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 5L2 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16.8786 7.12132L21.1213 2.87868M16.8786 2.87868L21.1213 7.12132\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

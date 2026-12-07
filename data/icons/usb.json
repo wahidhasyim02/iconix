@@ -1,0 +1,16 @@
+{
+  "name": "usb",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "usb",
+    "cable",
+    "port",
+    "connector",
+    "drive",
+    "flashdisk",
+    "kabel",
+    "colokan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5 6C5.55228 6 6 5.55228 6 5C6 4.44772 5.55228 4 5 4C4.44772 4 4 4.44772 4 5C4 5.55228 4.44772 6 5 6ZM5 6V8.02181C5 9.2219 5.71519 10.3065 6.81824 10.7792L12 13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19 10V12.0218C19 13.2219 18.2848 14.3065 17.1818 14.7792L12 17M19 10H18V8H20V10H19Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 20C12.5523 20 13 20.5029 13 21C13 21.4971 12.5523 22 12 22C11.4477 22 11 21.4971 11 21C11 20.5029 11.4477 20 12 20ZM12 20V2M14 4L12 2L10 4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

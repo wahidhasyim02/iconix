@@ -1,0 +1,23 @@
+{
+  "name": "move-left",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "move-left",
+    "move",
+    "drag",
+    "arrow",
+    "position",
+    "direction",
+    "pindah",
+    "geser",
+    "arah",
+    "left",
+    "kiri",
+    "barat",
+    "kembali",
+    "mundur",
+    "undo"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 12.0221H22M6 8.08457L2 12.0221L6 15.9596\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

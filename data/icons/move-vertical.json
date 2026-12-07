@@ -1,0 +1,24 @@
+{
+  "name": "move-vertical",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "move-vertical",
+    "move",
+    "drag",
+    "arrow",
+    "position",
+    "direction",
+    "pindah",
+    "geser",
+    "arah",
+    "vertical",
+    "up-down",
+    "atas-bawah",
+    "portrait",
+    "column",
+    "tegak",
+    "vertikal"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11.9779 22V1.99997M15.9154 18L11.9779 22L8.04035 18M15.9155 5.99997L11.9779 1.99997L8.04048 5.99997\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

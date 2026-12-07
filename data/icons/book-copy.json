@@ -1,0 +1,23 @@
+{
+  "name": "book-copy",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "book-copy",
+    "book",
+    "read",
+    "reading",
+    "library",
+    "journal",
+    "notebook",
+    "buku",
+    "baca",
+    "membaca",
+    "perpustakaan",
+    "copy",
+    "duplicate",
+    "salin",
+    "duplikat"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 13.2H12.25C10.9075 13.2 9.75518 14.0014 9.25952 15.1449C9.19902 15.2844 9.1483 15.4291 9.10822 15.578M12.25 18H18.75C20.5449 18 22 16.5673 22 14.8V5.2C22 3.43269 20.5449 2 18.75 2H12.25C10.4551 2 9 3.43269 9 5.2V14.8C9 16.5673 10.4551 18 12.25 18Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M5.25 6C3.45507 6 2 7.43269 2 9.2V18.8C2 20.5673 3.45507 22 5.25 22H11.75C12.1989 22 12.6266 21.9104 13.0156 21.7483C13.4319 21.5748 13.8039 21.3184 14.1101 21M5.25 17.2C3.90754 17.2 2.75518 18.0014 2.25952 19.1449C2.19902 19.2844 2.1483 19.4291 2.10822 19.578\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

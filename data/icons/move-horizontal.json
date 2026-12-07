@@ -1,0 +1,24 @@
+{
+  "name": "move-horizontal",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "move-horizontal",
+    "move",
+    "drag",
+    "arrow",
+    "position",
+    "direction",
+    "pindah",
+    "geser",
+    "arah",
+    "horizontal",
+    "left-right",
+    "kiri-kanan",
+    "landscape",
+    "row",
+    "mendatar",
+    "baris"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 12.0221H2M18 8.08456L22 12.0221L18 15.9596M6 8.08444L2 12.0221L6 15.9595\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

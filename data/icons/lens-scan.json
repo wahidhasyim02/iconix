@@ -1,6 +1,6 @@
 {
   "name": "lens-scan",
-  "category": "Devices & Tech",
+  "category": "General UI",
   "tags": [
     "iconix",
     "lens-scan",
@@ -12,7 +12,12 @@
     "qr",
     "lensa",
     "pindai",
-    "kamera"
+    "kamera",
+    "optic",
+    "glass",
+    "zoom",
+    "focus",
+    "photo"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6.5 5H5C3.34315 5 2 6.34315 2 8V10.25V11.0625M6.5 5L8.18167 3.50518C8.54777 3.17976 9.02057 3 9.5104 3H12H14.4896C14.9794 3 15.4522 3.17976 15.8183 3.50518L17.5 5M6.5 5H17.5M17.5 5H19C20.6569 5 22 6.34315 22 8V10.25V11.875V14M2 15.9375V17.75V18C2 19.6569 3.34315 21 5 21H12H14.5H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"12\" cy=\"13\" r=\"3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"21\" cy=\"20\" r=\"1\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6.5 5H5C3.34315 5 2 6.34315 2 8V10.25V11.0625M6.5 5L7.625 4.125L8.20833 3.6713C8.5594 3.39824 8.99146 3.25 9.43622 3.25H12H14.5638C15.0085 3.25 15.4406 3.39824 15.7917 3.6713L16.375 4.125L17.5 5M6.5 5H7.875H9.25H12H14.75H16.125H17.5M17.5 5H19C20.6569 5 22 6.34315 22 8V10.25V11.875V14M2 15.9375V17.75V18C2 19.6569 3.34315 21 5 21H12H14.5H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"12\" cy=\"13\" r=\"3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 20C20 20.5523 20.4477 21 21 21C21.5523 21 22 20.5523 22 20C22 19.4477 21.5523 19 21 19C20.4477 19 20 19.4477 20 20Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

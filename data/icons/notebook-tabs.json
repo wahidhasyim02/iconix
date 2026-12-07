@@ -1,0 +1,23 @@
+{
+  "name": "notebook-tabs",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "notebook-tabs",
+    "notebook",
+    "notepad",
+    "notes",
+    "memo",
+    "journal",
+    "write",
+    "catatan",
+    "buku-catatan",
+    "tulis",
+    "tabs",
+    "sections",
+    "divider",
+    "bagian",
+    "pembatas"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"4.5\" y=\"2\" width=\"16\" height=\"20\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M3 7H6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M3 12H6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M3 17H6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 2V22M16 7H21M16 12H21M16 17H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

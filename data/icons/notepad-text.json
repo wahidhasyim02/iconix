@@ -1,0 +1,24 @@
+{
+  "name": "notepad-text",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "notepad-text",
+    "notebook",
+    "notepad",
+    "notes",
+    "memo",
+    "journal",
+    "write",
+    "catatan",
+    "buku-catatan",
+    "tulis",
+    "text",
+    "teks",
+    "lines",
+    "content",
+    "tulisan",
+    "paragraf"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 22H16C18.2091 22 20 20.2091 20 18V8C20 5.79086 18.2091 4 16 4H8C5.79086 4 4 5.79086 4 8V18C4 20.2091 5.79086 22 8 22Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 2.5V5.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 2.5V5.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8 2.5V5.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 16H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 11H16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

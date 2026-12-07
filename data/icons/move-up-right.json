@@ -1,0 +1,30 @@
+{
+  "name": "move-up-right",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "move-up-right",
+    "move",
+    "drag",
+    "arrow",
+    "position",
+    "direction",
+    "pindah",
+    "geser",
+    "arah",
+    "up-right",
+    "diagonal",
+    "kanan-atas",
+    "up",
+    "right",
+    "outgoing",
+    "send",
+    "kanan",
+    "keluar",
+    "northeast",
+    "atas-kanan",
+    "serong-atas-kanan",
+    "panah-serong"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M19.0711 4.95091L4.92896 19.093M19.0269 10.5636L19.0711 4.95091L13.4584 4.99509\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

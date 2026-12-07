@@ -1,6 +1,6 @@
 {
   "name": "briefcase-plus",
-  "category": "E-Commerce & Finance",
+  "category": "General UI",
   "tags": [
     "iconix",
     "briefcase-plus",
@@ -20,7 +20,12 @@
     "hire",
     "tambah",
     "lowongan",
-    "baru"
+    "baru",
+    "create",
+    "new",
+    "insert",
+    "more",
+    "buat"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 20H6C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6H18C20.2091 6 22 7.79086 22 10V11M16 6V11M8 20V6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19 20V17M19 17V14M19 17H16M19 17H22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

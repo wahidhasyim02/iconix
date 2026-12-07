@@ -1,0 +1,31 @@
+{
+  "name": "book-key",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "book-key",
+    "book",
+    "read",
+    "reading",
+    "library",
+    "journal",
+    "notebook",
+    "buku",
+    "baca",
+    "membaca",
+    "perpustakaan",
+    "key",
+    "password",
+    "secret",
+    "access",
+    "kunci",
+    "akses",
+    "rahasia",
+    "passkey",
+    "credential",
+    "auth",
+    "token",
+    "sandi"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14 2H8C5.79086 2 4 3.79086 4 6V18C4 20.2091 5.79086 22 8 22H16C18.2091 22 20 20.2091 20 18V16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 16H8C6.34774 16 4.92946 17.0018 4.31941 18.4311C4.24495 18.6056 4.18253 18.7864 4.13319 18.9725\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20.101 3.07104H18.9167C18.6867 3.07104 18.5001 3.25148 18.5001 3.474M18.5001 3.474V3.87696M18.5001 3.474V2M18.5001 3.87696C18.5001 4.09956 18.6867 4.28 18.9167 4.28H19.6514M18.5001 3.87696V7.16435M18.5001 7.16435C17.1194 7.16435 16 8.24687 16 9.58217C16 10.9175 17.1193 12 18.5 12C19.8807 12 21 10.9175 21 9.58217C21 8.24687 19.8808 7.16435 18.5001 7.16435Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}
