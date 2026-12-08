@@ -1,0 +1,25 @@
+{
+  "name": "spell-check",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "spell-check",
+    "spell",
+    "check",
+    "done",
+    "success",
+    "verified",
+    "approved",
+    "ok",
+    "completed",
+    "tick",
+    "confirm",
+    "centang",
+    "selesai",
+    "benar",
+    "sukses",
+    "setuju",
+    "checklist"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16.2257 12.4514L12 4L7.77428 12.4514M16.2257 12.4514H7.77428M16.2257 12.4514L17.1129 14.2257M6 16L7.77428 12.4514\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21 16L16.5183 20.3289C16.1307 20.7033 15.5163 20.7033 15.1288 20.3289L13 18.2727\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

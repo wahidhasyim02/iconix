@@ -1,0 +1,25 @@
+{
+  "name": "spell-check-squiggle",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "spell-check-squiggle",
+    "spell",
+    "check",
+    "squiggle",
+    "tick",
+    "done",
+    "success",
+    "verified",
+    "approved",
+    "ok",
+    "completed",
+    "confirm",
+    "centang",
+    "selesai",
+    "benar",
+    "sukses",
+    "setuju"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M16.2257 12.4514L12 4L7.77428 12.4514M16.2257 12.4514L18 16M16.2257 12.4514H7.77428M6 16L7.77428 12.4514\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 20C19.6574 20 19.3276 20.1304 19.0776 20.3648L18.5386 20.87C17.901 21.4679 16.8824 21.3659 16.3759 20.6536L16.2667 20.5C15.7449 19.7662 14.6551 19.7662 14.1333 20.5C13.6115 21.2338 12.5218 21.2338 12 20.5C11.4782 19.7662 10.3885 19.7662 9.86667 20.5C9.34486 21.2338 8.25514 21.2338 7.73333 20.5L7.62411 20.3464C7.11757 19.6341 6.09904 19.5321 5.46138 20.13L4.92242 20.6352C4.67245 20.8696 4.34265 21 4 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

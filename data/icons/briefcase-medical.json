@@ -15,5 +15,5 @@
     "kotak-p3k",
     "dokter"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6 20H18C20.2091 20 22 18.2091 22 16V10C22 7.79086 20.2091 6 18 6H6M6 20C3.79086 20 2 18.2091 2 16L2 10C2 7.79086 3.79086 6 6 6M6 20L6 6M18 6V20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 15.5V13M12 13V10.5M12 13H9.5M12 13H14.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6 20H18M6 20C3.79086 20 2 18.2091 2 16V10C2 7.79086 3.79086 6 6 6M6 20L6 6M18 20C20.2091 20 22 18.2091 22 16V10C22 7.79086 20.2091 6 18 6M18 20V6M18 6H6M16 5C16 3.34315 14.6569 2 13 2H11C9.34315 2 8 3.34315 8 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 15.5V13M12 13V10.5M12 13H9.5M12 13H14.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

@@ -1,0 +1,11 @@
+{
+  "name": "id-card",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "id-card",
+    "id",
+    "card"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M18 14H15M18 10H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12.0001 18.5625V17.0091C12.0001 15.7222 10.9569 14.679 9.67005 14.679H6.56325C5.27637 14.679 4.23315 15.7222 4.23315 17.0091V18.5625M6.1749 10.5042C6.1749 11.5766 7.04425 12.446 8.11665 12.446C9.18905 12.446 10.0584 11.5766 10.0584 10.5042C10.0584 9.43185 9.18905 8.5625 8.11665 8.5625C7.04425 8.5625 6.1749 9.43185 6.1749 10.5042Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

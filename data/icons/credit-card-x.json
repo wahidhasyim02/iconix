@@ -1,0 +1,24 @@
+{
+  "name": "credit-card-x",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "credit-card-x",
+    "credit",
+    "card",
+    "x",
+    "cancel",
+    "close",
+    "error",
+    "dismiss",
+    "reject",
+    "remove",
+    "delete",
+    "clear",
+    "silang",
+    "batal",
+    "tutup",
+    "hapus"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14 19H5C3.34315 19 2 17.6569 2 16V8C2 6.34315 3.34315 5 5 5H19C20.6569 5 22 6.34315 22 8V11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 14H6M22 10H2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17.8786 19.1213L22.1213 14.8787M17.8786 14.8787L22.1213 19.1213\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}
