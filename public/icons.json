@@ -10438,6 +10438,27 @@
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 19H5C3.34315 19 2 17.6569 2 16V8C2 6.34315 3.34315 5 5 5H19C20.6569 5 22 6.34315 22 8V12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 14H6M22 10H2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M22 16L18.8352 19.2607C18.4424 19.6654 17.7929 19.6654 17.4001 19.2607L16 17.8182\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
+      "name": "credit-card-exclamation-point",
+      "category": "Emergency & Alerts",
+      "tags": [
+        "iconix",
+        "credit-card-exclamation-point",
+        "credit",
+        "card",
+        "exclamation",
+        "point",
+        "alert",
+        "warning",
+        "important",
+        "caution",
+        "notice",
+        "attention",
+        "mark",
+        "peringatan"
+      ],
+      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14 19H5C3.34315 19 2 17.6569 2 16V8C2 6.34315 3.34315 5 5 5H19C20.6569 5 22 6.34315 22 8V12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 14H6M16 10H2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19 19.9315V20M19 13V17.1927\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+    },
+    {
       "name": "credit-card-minus",
       "category": "General UI",
       "tags": [
@@ -10511,26 +10532,6 @@
         "hapus"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14 19H5C3.34315 19 2 17.6569 2 16V8C2 6.34315 3.34315 5 5 5H19C20.6569 5 22 6.34315 22 8V11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 14H6M22 10H2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17.8786 19.1213L22.1213 14.8787M17.8786 14.8787L22.1213 19.1213\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
-    },
-    {
-      "name": "credit-exclamation-point",
-      "category": "Emergency & Alerts",
-      "tags": [
-        "iconix",
-        "credit-exclamation-point",
-        "credit",
-        "exclamation",
-        "point",
-        "alert",
-        "warning",
-        "important",
-        "caution",
-        "notice",
-        "attention",
-        "mark",
-        "peringatan"
-      ],
-      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14 19H5C3.34315 19 2 17.6569 2 16V8C2 6.34315 3.34315 5 5 5H19C20.6569 5 22 6.34315 22 8V12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 14H6M16 10H2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19 19.9315V20M19 13V17.1927\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
       "name": "crop",
@@ -29284,17 +29285,6 @@
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2.13383 19.2677C2.66468 20.3294 3.74981 21 4.93681 21H19.0632C20.2502 21 21.3353 20.3294 21.8662 19.2677C22.3871 18.2258 21.6295 17 20.4647 17H3.53532C2.37051 17 1.61291 18.2258 2.13383 19.2677Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 6C6.89897 6 2.69 9.0555 2.07682 13.0035C1.99206 13.5492 2.44772 14 3 14H21C21.5523 14 22.0079 13.5492 21.9232 13.0035C21.31 9.0555 17.101 6 12 6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 5V3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M11 3H13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
-      "name": "setting-adjust",
-      "category": "General UI",
-      "tags": [
-        "iconix",
-        "setting-adjust",
-        "setting",
-        "adjust"
-      ],
-      "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10 7C10 8.65685 8.65685 10 7 10C5.34315 10 4 8.65685 4 7C4 5.34315 5.34315 4 7 4C8.65685 4 10 5.34315 10 7ZM10 7H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14 17C14 15.3431 15.3431 14 17 14C18.6569 14 20 15.3431 20 17C20 18.6569 18.6569 20 17 20C15.3431 20 14 18.6569 14 17ZM14 17H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
-    },
-    {
       "name": "setting-adjust-horizontal",
       "category": "General UI",
       "tags": [
@@ -29955,13 +29945,17 @@
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 20V12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M7 20V16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2 20.0001V20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17 20V8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
     {
-      "name": "signal-loe",
+      "name": "signal-low",
       "category": "General UI",
       "tags": [
         "iconix",
-        "signal-loe",
+        "signal-low",
         "signal",
-        "loe"
+        "low",
+        "weak",
+        "poor",
+        "rendah",
+        "lemah"
       ],
       "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M7 20V16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2 20.0001V20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
     },
