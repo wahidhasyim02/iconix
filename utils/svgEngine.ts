@@ -174,23 +174,30 @@ function hashId(input: string): string {
   return Math.abs(hash).toString(36);
 }
 
+const STRIPPED_SHAPE_ATTRS = new Set([
+  'stroke',
+  'stroke-width',
+  'stroke-linecap',
+  'stroke-linejoin',
+  'fill',
+  'fill-opacity',
+  'stroke-opacity',
+  'opacity',
+  'mask',
+]);
+
+function isStrippedShapeAttr(name: string): boolean {
+  return STRIPPED_SHAPE_ATTRS.has(name) || name.startsWith('data-');
+}
+
 function sanitizeGeometryAttrs(el: Element): Record<string, string> {
   const attrs: Record<string, string> = {};
   for (let i = 0; i < el.attributes.length; i++) {
     const attr = el.attributes[i];
-    const name = attr.name;
-    if (
-      name === 'stroke' ||
-      name === 'stroke-width' ||
-      name === 'fill' ||
-      name === 'fill-opacity' ||
-      name === 'stroke-opacity' ||
-      name === 'opacity' ||
-      name.startsWith('data-')
-    ) {
+    if (isStrippedShapeAttr(attr.name)) {
       continue;
     }
-    attrs[name] = attr.value;
+    attrs[attr.name] = attr.value;
   }
   return attrs;
 }
@@ -300,15 +307,7 @@ function parseIconShapesFallback(rawSvg: string): { viewBox: string; shapes: Par
 
     const cleanAttrs: Record<string, string> = {};
     for (const [k, v] of Object.entries(attrs)) {
-      if (
-        k === 'stroke' ||
-        k === 'stroke-width' ||
-        k === 'fill' ||
-        k === 'fill-opacity' ||
-        k === 'stroke-opacity' ||
-        k === 'opacity' ||
-        k.startsWith('data-')
-      ) {
+      if (isStrippedShapeAttr(k)) {
         continue;
       }
       cleanAttrs[k] = v;
@@ -624,33 +623,12 @@ export function toPascalCase(name: string): string {
 }
 
 /**
- * Copies SVG markup to the system clipboard in both 'text/html' and 'text/plain' formats.
- * Writing 'text/html' allows Figma (and other vector/design software) to detect the SVG markup
- * and paste it directly as native, editable vector nodes/layers instead of plain text strings.
+ * Copies clean, valid SVG markup to the system clipboard as plain text.
+ * Avoids wrapping SVG in 'text/html' (which breaks self-closing SVG tags via HTML5 serialization)
+ * so vector tools like Figma parse the clipboard XML directly into vector layers.
  */
 export async function copySvgToClipboard(svgString: string): Promise<boolean> {
   const cleanSvg = svgString.trim();
-
-  if (typeof ClipboardItem !== 'undefined' && navigator.clipboard?.write) {
-    try {
-      const types: Record<string, Blob> = {
-        'text/plain': new Blob([cleanSvg], { type: 'text/plain' }),
-        'text/html': new Blob([cleanSvg], { type: 'text/html' }),
-      };
-
-      try {
-        if ('supports' in ClipboardItem && (ClipboardItem as any).supports('image/svg+xml')) {
-          types['image/svg+xml'] = new Blob([cleanSvg], { type: 'image/svg+xml' });
-        }
-      } catch {}
-
-      const item = new ClipboardItem(types);
-      await navigator.clipboard.write([item]);
-      return true;
-    } catch {
-      // Fallback below if multi-type ClipboardItem is not permitted
-    }
-  }
 
   if (navigator.clipboard?.writeText) {
     await navigator.clipboard.writeText(cleanSvg);
