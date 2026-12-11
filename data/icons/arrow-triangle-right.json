@@ -21,5 +21,5 @@
     "kanan",
     "keluar"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10.7071 17.2929L15.2929 12.7071C15.6834 12.3166 15.6834 11.6834 15.2929 11.2929L10.7071 6.70711C10.0771 6.07714 9 6.52331 9 7.41421V16.5858C9 17.4767 10.0771 17.9229 10.7071 17.2929Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10.7071 17.2929L15.2929 12.7071C15.6834 12.3166 15.6834 11.6834 15.2929 11.2929L10.7071 6.70711C10.0771 6.07714 8.99997 6.52331 8.99997 7.41421V16.5858C8.99997 17.4767 10.0771 17.9229 10.7071 17.2929Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

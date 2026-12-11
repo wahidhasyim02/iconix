@@ -3,7 +3,18 @@
   "category": "General UI",
   "tags": [
     "iconix",
-    "box"
+    "box",
+    "cube",
+    "package",
+    "container",
+    "parcel",
+    "3d",
+    "storage",
+    "kotak",
+    "kubus",
+    "kardus",
+    "paket",
+    "wadah"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3.33975 9.3094V14.6906C3.33975 16.1197 4.10214 17.4402 5.33975 18.1547L10 20.8453C11.2376 21.5598 12.7624 21.5598 14 20.8453L18.6603 18.1547C19.8979 17.4402 20.6603 16.1197 20.6603 14.6906V9.3094C20.6603 7.88034 19.8979 6.55983 18.6603 5.8453L14 3.1547C12.7624 2.44017 11.2376 2.44017 10 3.1547L5.33975 5.8453C4.10214 6.55983 3.33975 7.88034 3.33975 9.3094Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 21.5V12M12 12L4 7.3812M12 12L20 7.3812\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 9.08704V14.7871C3 16.3008 3.80757 17.6996 5.11851 18.4565L10.0549 21.3065C11.3658 22.0634 12.981 22.0633 14.2919 21.3065L19.2283 18.4565C20.5392 17.6996 21.3468 16.3008 21.3468 14.7871V9.08704C21.3468 7.5733 20.5392 6.17455 19.2283 5.41768L14.2919 2.56765C12.981 1.81078 11.3658 1.81078 10.0549 2.56765L5.11851 5.41768C3.80757 6.17455 3 7.5733 3 9.08704Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12.1734 22V11.9371M12.1734 11.9371L3.69934 7.04462M12.1734 11.9371L20.6474 7.04462\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

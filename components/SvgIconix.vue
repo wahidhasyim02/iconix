@@ -14,16 +14,32 @@ import { buildStyledSvg } from '~/utils/svgEngine';
 interface Props {
   rawSvg: string;
   styleVariant: IconStyleVariant;
-  settings: IconSettings;
+  settings?: IconSettings;
   overrideSize?: number;
+  cssVars?: boolean;
 }
 
 const props = defineProps<Props>();
 
 const uid = useId();
 
+const CSS_VAR_DUMMY_SETTINGS: IconSettings = {
+  size: 24,
+  strokeWidth: 2,
+  primaryColor: 'currentColor',
+  secondaryColor: 'currentColor',
+  duotoneOpacity: 0.35,
+  absoluteStrokeWidth: false,
+};
+
 const markup = computed(() => {
-  return buildStyledSvg(props.rawSvg, props.styleVariant, props.settings, {
+  if (props.cssVars) {
+    return buildStyledSvg(props.rawSvg, props.styleVariant, CSS_VAR_DUMMY_SETTINGS, {
+      uniqueSuffix: uid.replace(/[:]/g, ''),
+      useCssVars: true,
+    });
+  }
+  return buildStyledSvg(props.rawSvg, props.styleVariant, props.settings ?? CSS_VAR_DUMMY_SETTINGS, {
     uniqueSuffix: uid.replace(/[:]/g, ''),
     overrideSize: props.overrideSize,
   });

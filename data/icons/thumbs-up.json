@@ -1,0 +1,22 @@
+{
+  "name": "thumbs-up",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "thumbs-up",
+    "thumbs",
+    "up",
+    "like",
+    "approve",
+    "good",
+    "agree",
+    "vote",
+    "upvote",
+    "positive",
+    "suka",
+    "jempol",
+    "bagus",
+    "setuju"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5 10H4C2.89543 10 2 10.8954 2 12V20C2 21.1046 2.89543 22 4 22H7M5 10L9.56107 1.79007C9.81033 1.3414 10.3633 1.14676 10.8202 1.38059C11.8758 1.92084 12.4569 2.48466 12.8564 3.56412C12.9612 3.8474 12.9742 4.15478 12.9245 4.45271L12 10H20.6126C21.2951 10 21.7771 10.6687 21.5613 11.3162L19.5955 17.2136C18.6427 20.072 15.9677 22 12.9547 22H7M5 10L7 22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

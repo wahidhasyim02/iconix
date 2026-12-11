@@ -14,7 +14,19 @@
     "more",
     "tambah",
     "baru",
-    "buat"
+    "buat",
+    "credit-card",
+    "payment",
+    "pay",
+    "bank",
+    "debit",
+    "finance",
+    "checkout",
+    "wallet",
+    "kartu",
+    "kartu-kredit",
+    "pembayaran",
+    "bayar"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 19H5C3.34315 19 2 17.6569 2 16V8C2 6.34315 3.34315 5 5 5H19C20.6569 5 22 6.34315 22 8V12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 14H6M22 10H2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 17H22M19 14V20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

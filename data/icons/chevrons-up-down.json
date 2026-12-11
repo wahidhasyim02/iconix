@@ -12,7 +12,11 @@
     "inbound",
     "receive",
     "bawah",
-    "turun"
+    "turun",
+    "double-arrow",
+    "arrows",
+    "panah-ganda",
+    "arah"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M17 15L13.4142 18.5858C12.6332 19.3668 11.3668 19.3668 10.5858 18.5858L7 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17 9L13.4142 5.41421C12.6332 4.63316 11.3668 4.63317 10.5858 5.41421L7 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

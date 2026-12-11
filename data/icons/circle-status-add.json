@@ -18,7 +18,14 @@
     "tambah",
     "baru",
     "create",
-    "buat"
+    "buat",
+    "round",
+    "ring",
+    "dot",
+    "shape",
+    "bulat",
+    "bundar",
+    "bentuk"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M19.3345 19.1596C21.0136 17.4212 22.0722 15.074 22.1379 12.4674C22.1505 11.9698 22.1264 11.4798 22.0682 11C22.0559 10.8984 22.042 10.7972 22.0267 10.6965M14.0652 22.0286C13.3624 22.1657 12.6343 22.2309 11.8889 22.212C7.41274 22.0991 3.69807 19.0616 2.52651 14.9736M2.67783 8.97554C4.05402 4.95189 7.91712 2.10549 12.3933 2.21841C13.1388 2.23722 13.8625 2.33995 14.5575 2.51234\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"12\" cy=\"12\" r=\"5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19.1213 8.24261V5.24261M19.1213 5.24261V2.24261M19.1213 5.24261H16.1213M19.1213 5.24261H22.1213\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M19.3346 19.1596C21.0137 17.4212 22.0723 15.074 22.1381 12.4674C22.1506 11.9698 22.1266 11.4798 22.0683 11C22.056 10.8984 22.0422 10.7972 22.0268 10.6965M14.0653 22.0286C13.3625 22.1657 12.6345 22.2309 11.8891 22.212C7.41286 22.0991 3.69819 19.0616 2.52663 14.9736M2.67795 8.97554C4.05414 4.95189 7.91725 2.10549 12.3934 2.21841C13.1389 2.23722 13.8626 2.33995 14.5576 2.51234\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"12\" cy=\"12\" r=\"5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19.1213 8.24261V5.24261M19.1213 5.24261V2.24261M19.1213 5.24261H16.1213M19.1213 5.24261H22.1213\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

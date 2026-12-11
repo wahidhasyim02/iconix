@@ -1,0 +1,18 @@
+{
+  "name": "cable",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "cable",
+    "wire",
+    "cord",
+    "usb",
+    "connect",
+    "plug",
+    "hardware",
+    "kabel",
+    "colokan",
+    "sambungan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21 5V3M21 5H17M21 5C21.5523 5 22 5.44773 22 6.00002L22 8.00003C22 9.10459 21.1046 10 20 10H18C16.8954 10 16 9.10458 16 8.00001L16 6.00001C16 5.44773 16.4477 5 17 5M19 10V12V17.5C19 19.433 17.433 21 15.5 21C13.567 21 12 19.433 12 17.5V6.50001C12 4.56701 10.433 3 8.49999 3C6.56699 3 4.99998 4.56701 4.99998 6.50001V12M17 5V3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M7 19V21M7 19H3M7 19C7.55229 19 8 18.5523 8 18L7.99999 16C7.99999 14.8954 7.10456 14 5.99999 14H3.99999C2.89542 14 1.99999 14.8954 1.99999 16L2 18C2 18.5523 2.44772 19 3 19M4.99998 12V14M3 19V21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "circle-chevrons-up",
+  "category": "Shapes & Badges",
+  "tags": [
+    "iconix",
+    "circle-chevrons-up",
+    "circle",
+    "chevrons",
+    "up",
+    "upload",
+    "arrow",
+    "outbound",
+    "send",
+    "atas",
+    "naik",
+    "round",
+    "ring",
+    "dot",
+    "shape",
+    "lingkaran",
+    "bulat",
+    "bundar",
+    "bentuk",
+    "double-arrow",
+    "arrows",
+    "panah-ganda",
+    "arah"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle cx=\"12\" cy=\"12\" r=\"10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 16L12 13L15 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9 10L12 7L15 10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

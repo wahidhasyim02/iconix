@@ -5,7 +5,14 @@
     "iconix",
     "database-backup",
     "database",
-    "backup"
+    "backup",
+    "db",
+    "storage",
+    "server",
+    "data",
+    "sql",
+    "basis-data",
+    "penyimpanan"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M21 5C21 6.65685 16.9706 8 12 8C7.02944 8 3 6.65685 3 5M21 5C21 3.34315 16.9706 2 12 2C7.02944 2 3 3.34315 3 5M21 5V8M3 5V19C3 20.2431 5.26806 21.3095 8.5 21.7647M3 12C3 13.1104 4.80989 14.0799 7.5 14.5987\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M11 11.6111V14.0556H13.75M11.5858 14.0274C12.4911 12.2317 14.3517 11 16.5 11C19.5376 11 22 13.4624 22 16.5C22 19.5376 19.5376 22 16.5 22C13.8039 22 11.5609 20.0601 11.0907 17.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

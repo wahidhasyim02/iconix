@@ -10,7 +10,11 @@
     "barat",
     "kembali",
     "mundur",
-    "undo"
+    "undo",
+    "double-arrow",
+    "arrows",
+    "panah-ganda",
+    "arah"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11 17L7.41421 13.4142C6.63316 12.6332 6.63317 11.3668 7.41421 10.5858L11 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M18 17L14.4142 13.4142C13.6332 12.6332 13.6332 11.3668 14.4142 10.5858L18 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

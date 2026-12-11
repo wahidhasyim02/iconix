@@ -236,6 +236,86 @@ const TAG_DICTIONARY = {
   fast: ['fast', 'forward', 'fast-forward', 'speed', 'cepat', 'maju-cepat'],
   skip: ['skip', 'jump', 'next', 'previous', 'lompat', 'lewati'],
   step: ['step', 'frame', 'advance', 'langkah'],
+
+  // Shapes, Boxes, Packages & Tags (New Batch + Indonesian Synonyms)
+  square: ['square', 'box', 'shape', 'rectangle', 'frame', 'kotak', 'persegi', 'bentuk', 'bingkai'],
+  squares: ['squares', 'boxes', 'shapes', 'layers', 'overlap', 'kotak', 'persegi', 'bentuk', 'gabung', 'iris'],
+  squircle: ['squircle', 'rounded-square', 'shape', 'kotak-tumpul', 'persegi-tumpul', 'bentuk'],
+  circle: ['circle', 'round', 'ring', 'dot', 'shape', 'lingkaran', 'bulat', 'bundar', 'bentuk'],
+  package: ['package', 'box', 'parcel', 'delivery', 'shipping', 'cargo', 'product', 'npm', 'library', 'paket', 'kotak', 'kardus', 'kirim', 'pengiriman'],
+  archive: ['archive', 'box', 'storage', 'backup', 'history', 'save', 'arsip', 'simpan', 'kotak', 'penyimpanan'],
+  box: ['box', 'cube', 'package', 'container', 'parcel', '3d', 'storage', 'kotak', 'kubus', 'kardus', 'paket', 'wadah'],
+  boxes: ['boxes', 'cubes', 'packages', 'inventory', 'warehouse', 'cargo', 'storage', 'kotak', 'tumpukan-kotak', 'kardus', 'gudang', 'paket'],
+  tag: ['tag', 'label', 'badge', 'price', 'category', 'keyword', 'ticket', 'label-harga', 'penanda', 'kategori', 'etiket'],
+  tags: ['tags', 'labels', 'badges', 'categories', 'keywords', 'label-harga', 'penanda', 'kategori', 'banyak-tag'],
+  barcode: ['barcode', 'scan', 'sku', 'product', 'code', 'retail', 'price', 'barkode', 'pindai', 'kode-batang', 'produk'],
+  hash: ['hash', 'hashtag', 'number', 'pound', 'symbol', 'tag', 'pagar', 'tagar', 'nomor', 'simbol'],
+  timer: ['timer', 'stopwatch', 'countdown', 'clock', 'time', 'watch', 'schedule', 'pengatur-waktu', 'hitungan-mundur', 'waktu', 'jam'],
+  cable: ['cable', 'wire', 'cord', 'usb', 'connect', 'plug', 'hardware', 'kabel', 'colokan', 'sambungan'],
+  'switch-camera': ['switch', 'flip', 'rotate', 'camera', 'photo', 'selfie', 'balik-kamera', 'ganti-kamera', 'kamera'],
+  'thumbs-up': ['thumbs-up', 'like', 'approve', 'good', 'agree', 'vote', 'upvote', 'positive', 'suka', 'jempol', 'bagus', 'setuju'],
+  'thumbs-down': ['thumbs-down', 'dislike', 'reject', 'bad', 'disagree', 'downvote', 'negative', 'tidak-suka', 'jempol-bawah', 'buruk', 'tolak'],
+  'credit-card': ['credit-card', 'card', 'payment', 'pay', 'bank', 'debit', 'finance', 'checkout', 'wallet', 'kartu', 'kartu-kredit', 'pembayaran', 'bayar', 'bank'],
+  'id-card': ['id-card', 'identity', 'badge', 'profile', 'card', 'member', 'pass', 'ktp', 'kartu-identitas', 'tanda-pengenal', 'kartu'],
+  paperclip: ['paperclip', 'attach', 'attachment', 'clip', 'file', 'document', 'klip', 'lampiran', 'sematkan'],
+  signal: ['signal', 'network', 'bars', 'wifi', 'cellular', 'connection', 'antenna', 'sinyal', 'jaringan', 'koneksi'],
+  spline: ['spline', 'curve', 'bezier', 'vector', 'path', 'pen-tool', 'kurva', 'vektor', 'garis-lengkung'],
+  workflow: ['workflow', 'flowchart', 'nodes', 'pipeline', 'automation', 'process', 'diagram', 'alur-kerja', 'proses', 'otomatisasi'],
+  luggage: ['luggage', 'suitcase', 'baggage', 'travel', 'trip', 'vacation', 'koper', 'tas', 'perjalanan', 'liburan'],
+  lightbulb: ['lightbulb', 'bulb', 'idea', 'lamp', 'light', 'bright', 'tip', 'lampu', 'bohlam', 'ide', 'terang'],
+  space: ['space', 'spacebar', 'keyboard', 'gap', 'spasi', 'jarak'],
+  calendars: ['calendar', 'calendars', 'dates', 'schedule', 'planner', 'agenda', 'kalender', 'jadwal'],
+  mails: ['mail', 'mails', 'emails', 'inbox', 'messages', 'letters', 'surat', 'pesan', 'surel'],
+  messages: ['messages', 'chat', 'comments', 'bubbles', 'conversation', 'talk', 'pesan', 'obrolan', 'komentar'],
+  database: ['database', 'db', 'storage', 'server', 'data', 'sql', 'basis-data', 'penyimpanan', 'server'],
+  eye: ['eye', 'view', 'show', 'visible', 'preview', 'watch', 'privacy', 'mata', 'lihat', 'tampilkan', 'intip'],
+  scan: ['scan', 'scanner', 'qr', 'barcode', 'inspect', 'detect', 'camera', 'pindai', 'pemindai', 'deteksi'],
+  volume: ['volume', 'audio', 'sound', 'speaker', 'loud', 'suara', 'audio', 'suara-keras'],
+  repeat: ['repeat', 'loop', 'replay', 'cycle', 'ulang', 'putar-ulang', 'siklus'],
+  rotate: ['rotate', 'turn', 'spin', 'refresh', 'undo', 'redo', 'putar', 'balik', 'rotasi'],
+  shuffle: ['shuffle', 'random', 'mix', 'music', 'acak', 'campur'],
+  crop: ['crop', 'trim', 'cut', 'resize', 'image', 'potong', 'pangkas', 'gambar'],
+  eraser: ['eraser', 'erase', 'clear', 'remove', 'rubber', 'penghapus', 'hapus', 'bersihkan'],
+  flatten: ['flatten', 'layers', 'merge', 'combine', 'vector', 'ratakan', 'gabung-layer'],
+  combine: ['combine', 'merge', 'join', 'unite', 'group', 'gabung', 'satukan'],
+  merge: ['merge', 'combine', 'join', 'git', 'branch', 'gabung', 'satukan'],
+  convert: ['convert', 'transform', 'morph', 'change', 'shape', 'ubah', 'konversi', 'ganti-bentuk'],
+  expand: ['expand', 'enlarge', 'maximize', 'fullscreen', 'zoom-in', 'perbesar', 'lebarkan', 'penuh'],
+  shrink: ['shrink', 'collapse', 'minimize', 'zoom-out', 'perkecil', 'ciutkan'],
+  maximize: ['maximize', 'fullscreen', 'enlarge', 'expand', 'perbesar', 'layar-penuh'],
+  fullscreen: ['fullscreen', 'maximize', 'expand', 'screen', 'layar-penuh', 'perbesar'],
+  frame: ['frame', 'artboard', 'crop', 'border', 'grid', 'bingkai', 'kerangka'],
+  scale: ['scale', 'resize', 'transform', '3d', 'measure', 'skala', 'ukuran', 'ubah-ukuran'],
+  scaling: ['scaling', 'resize', 'expand', 'ratio', 'skala', 'perbesar', 'rasio'],
+  slice: ['slice', 'cut', 'knife', 'trim', 'export', 'iris', 'potong'],
+  loader: ['loader', 'loading', 'spinner', 'wait', 'progress', 'memuat', 'proses', 'tunggu'],
+  eject: ['eject', 'remove', 'unmount', 'disc', 'media', 'keluarkan', 'copot'],
+  forward: ['forward', 'next', 'share', 'skip', 'teruskan', 'maju'],
+  delete: ['delete', 'backspace', 'remove', 'clear', 'erase', 'hapus', 'batal'],
+  'external-link': ['external-link', 'open', 'new-tab', 'url', 'redirect', 'tautan-luar', 'buka-tab'],
+  presentation: ['presentation', 'slides', 'deck', 'chart', 'meeting', 'presentasi', 'slide', 'rapat'],
+  baseline: ['baseline', 'typography', 'text', 'font', 'underline', 'teks', 'tipografi', 'garis-bawah'],
+  italic: ['italic', 'slant', 'typography', 'text', 'font', 'huruf-miring', 'miring', 'teks'],
+  underline: ['underline', 'text', 'font', 'typography', 'garis-bawah', 'teks'],
+  subscript: ['subscript', 'typography', 'text', 'math', 'subskrip', 'indeks-bawah'],
+  superscript: ['superscript', 'typography', 'text', 'exponent', 'math', 'superskrip', 'pangkat'],
+  'a-large-small': ['font-size', 'text-size', 'typography', 'scale', 'ukuran-huruf', 'teks'],
+  ampersand: ['ampersand', 'and', 'symbol', 'typography', 'dan', 'simbol'],
+  ampersands: ['ampersand', 'ampersands', 'and', 'logic', 'dan', 'simbol'],
+  decimals: ['decimals', 'number', 'digits', 'math', 'float', 'desimal', 'angka'],
+  git: ['git', 'version-control', 'code', 'repository', 'developer', 'repositori', 'kode'],
+  'pull-request': ['pull-request', 'pr', 'git', 'merge', 'code', 'kode'],
+  graph: ['graph', 'network', 'nodes', 'hub', 'diagram', 'grafik', 'jaringan', 'node'],
+  clef: ['clef', 'music', 'note', 'melody', 'sound', 'musik', 'nada', 'kunci-nada'],
+  eighth: ['note', 'music', 'melody', 'song', 'sound', 'nada', 'not-balok', 'musik'],
+  half: ['note', 'music', 'melody', 'song', 'sound', 'nada', 'not-balok', 'musik'],
+  sixteenth: ['note', 'music', 'melody', 'song', 'sound', 'nada', 'not-balok', 'musik'],
+  door: ['door', 'entrance', 'exit', 'room', 'building', 'pintu', 'masuk', 'keluar'],
+  'serving-dome': ['serving-dome', 'cloche', 'food', 'restaurant', 'service', 'menu', 'makanan', 'restoran', 'sajian'],
+  info: ['info', 'information', 'about', 'details', 'help', 'informasi', 'tentang', 'detail'],
+  list: ['list', 'items', 'menu', 'rows', 'daftar', 'baris'],
+  chevron: ['chevron', 'arrow', 'caret', 'direction', 'navigation', 'panah', 'arah'],
+  stop: ['stop', 'halt', 'end', 'square', 'berhenti', 'kotak', 'selesai'],
 };
 
 // Suffix modifier tags
@@ -355,6 +435,23 @@ const SUFFIX_DICTIONARY = {
   zero: ['zero', 'none', 'empty', 'kosong', 'nol'],
   ccw: ['ccw', 'counter-clockwise', 'berlawanan-arah-jarum-jam'],
   cw: ['cw', 'clockwise', 'searah-jarum-jam'],
+  equal: ['equal', 'equals', 'math', 'same', 'balance', 'sama-dengan', 'seimbang'],
+  divide: ['divide', 'division', 'math', 'split', 'bagi', 'pembagian'],
+  dimensions: ['dimensions', 'size', 'measure', 'width', 'height', 'scale', 'ukuran', 'dimensi', 'skala'],
+  'mouse-pointer': ['cursor', 'mouse', 'pointer', 'click', 'select', 'kursor', 'klik', 'pilih'],
+  'mouse-pointer-dashed': ['cursor', 'mouse', 'pointer', 'select', 'area', 'kursor', 'pilih', 'garis-putus'],
+  chevrons: ['chevrons', 'double-arrow', 'arrows', 'panah-ganda', 'arah'],
+  reset: ['reset', 'restart', 'undo', 'refresh', 'ulang', 'atur-ulang', 'muat-ulang'],
+  kanban: ['kanban', 'board', 'tasks', 'scrum', 'project', 'papan', 'proyek'],
+  'top-solid': ['top-solid', 'border', 'header', 'atas-penuh', 'garis-putus'],
+  bottom: ['bottom', 'footer', 'under', 'bawah'],
+  one: ['one', 'single', '1', 'satu', 'tunggal'],
+  collapse: ['collapse', 'fold', 'minimize', 'ciutkan', 'lipat'],
+  expand: ['expand', 'unfold', 'maximize', 'lebarkan', 'buka'],
+  lanyard: ['lanyard', 'badge', 'strap', 'id', 'tali-id', 'kartu-nama'],
+  squiggle: ['squiggle', 'wave', 'typo', 'grammar', 'underline', 'gelombang', 'ejaan'],
+  pointer: ['pointer', 'cursor', 'pen', 'select', 'kursor', 'penunjuk'],
+  broken: ['broken', 'corrupted', 'error', 'damaged', 'missing', 'fail', 'rusak', 'pecah', 'gagal', 'gambar-rusak'],
 };
 
 let enrichedCount = 0;
@@ -425,11 +522,24 @@ for (const file of files) {
     tags.add('minimal');
   }
 
-  // Apply suffix dictionary matches
+  // Apply suffix dictionary matches (skip upload/download arrow tags on thumbs-up/down)
   for (const [suffix, words] of Object.entries(SUFFIX_DICTIONARY)) {
+    if ((suffix === 'up' || suffix === 'down') && iconName.startsWith('thumbs-')) {
+      continue;
+    }
     if (iconName.endsWith(`-${suffix}`) || iconName === suffix) {
       words.forEach((w) => tags.add(w));
     }
+  }
+
+  // Cross-reference dashed variants
+  if (iconName.includes('dashed')) {
+    ['dashed', 'dotted', 'placeholder', 'border', 'garis-putus', 'putus-putus'].forEach((w) => tags.add(w));
+  }
+
+  // Cross-reference chevrons
+  if (iconName.includes('chevrons')) {
+    ['chevrons', 'double-arrow', 'arrows', 'panah-ganda', 'arah'].forEach((w) => tags.add(w));
   }
 
   // Cross-reference off and slash (e.g. disabled, nonaktif, mati, cancel)

@@ -6,7 +6,15 @@
     "paperclip-minimalis-diagonal",
     "paperclip",
     "minimalis",
-    "diagonal"
+    "diagonal",
+    "attach",
+    "attachment",
+    "clip",
+    "file",
+    "document",
+    "klip",
+    "lampiran",
+    "sematkan"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.63606 18.3639L4.22184 16.9497C2.65975 15.3876 2.65975 12.855 4.22184 11.2929L11.2929 4.2218C12.855 2.6597 15.3877 2.6597 16.9498 4.2218L19.7782 7.05023C21.3403 8.61232 21.3403 11.145 19.7782 12.7071L14.8284 17.6568C13.6569 18.8284 11.7574 18.8284 10.5858 17.6568C9.41423 16.4853 9.41423 14.5858 10.5858 13.4142L14.8284 9.17155\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.63593 18.3639L4.22172 16.9497C2.65962 15.3876 2.65962 12.855 4.22172 11.2929L11.2928 4.2218C12.8549 2.6597 15.3875 2.6597 16.9496 4.2218L19.7781 7.05023C21.3402 8.61232 21.3402 11.145 19.7781 12.7071L14.8283 17.6568C13.6567 18.8284 11.7573 18.8284 10.5857 17.6568C9.41411 16.4853 9.41411 14.5858 10.5857 13.4142L14.8283 9.17155\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

@@ -51,7 +51,7 @@
     </div>
 
     <!-- Grouped / Filtered icons list -->
-    <div v-else class="p-4 lg:p-6 space-y-8">
+    <div v-else class="p-3 sm:p-4 lg:p-6 space-y-8" :style="gridCssVars">
       <section v-for="(categoryIcons, categoryName) in groupedIcons" :key="categoryName" class="space-y-3">
         <div
           v-if="groupByCategory || (selectedCategory && selectedCategory !== 'All')"
@@ -89,8 +89,7 @@
                   <SvgIconix
                     :raw-svg="icon.svg"
                     :style-variant="styleVariant"
-                    :settings="settings"
-                    :override-size="renderSize"
+                    css-vars
                   />
                 </div>
 
@@ -151,6 +150,7 @@
 import { computed } from 'vue';
 import { Check, Eye, SearchX } from 'lucide-vue-next';
 import type { IconEntry, IconSettings, IconStyleVariant } from '~/types/icon';
+import { resolveEffectiveStrokeWidth } from '~/utils/svgEngine';
 import SvgIconix from '~/components/SvgIconix.vue';
 
 interface Props {
@@ -209,6 +209,23 @@ const currentZoom = computed(() => ZOOM_CONFIG[props.gridZoom] ?? ZOOM_CONFIG[2]
 const renderSize = computed(() =>
   Math.min(72, Math.max(16, props.settings.size + currentZoom.value.previewBoost))
 );
+
+const gridCssVars = computed<Record<string, string>>(() => {
+  const stroke = resolveEffectiveStrokeWidth(props.settings);
+  const boldStroke = Math.min(3.5, Number((stroke + 0.65).toFixed(3)));
+  const duoBaseStroke = Math.max(1.75, stroke);
+  const duoAccentStroke = Math.max(1.5, stroke);
+  return {
+    '--ix-size': `${renderSize.value}px`,
+    '--ix-stroke': String(stroke),
+    '--ix-bold-stroke': String(boldStroke),
+    '--ix-duo-base-stroke': String(duoBaseStroke),
+    '--ix-duo-accent-stroke': String(duoAccentStroke),
+    '--ix-primary': props.settings.primaryColor,
+    '--ix-secondary': props.settings.secondaryColor,
+    '--ix-opacity': String(Number(props.settings.duotoneOpacity.toFixed(2))),
+  };
+});
 
 const groupedIcons = computed<Record<string, IconEntry[]>>(() => {
   if (!props.groupByCategory) {

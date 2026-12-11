@@ -5,7 +5,14 @@
     "iconix",
     "clef-alto",
     "clef",
-    "alto"
+    "alto",
+    "music",
+    "note",
+    "melody",
+    "sound",
+    "musik",
+    "nada",
+    "kunci-nada"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6 4V20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10 4V20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 5C13.813 4.33295 14.3336 4.06622 15.5 4H15.75C17.5449 4 19 5.45507 19 7.25C19 9.04493 17.5449 10.5 15.75 10.5H15.5C14.5 10.5 13.6518 10.0943 13 9C12.6595 10.9032 11.9635 11.5264 10 12C11.9635 12.4736 12.6595 13.0968 13 15C13.6518 13.9057 14.5 13.5 15.5 13.5H15.75C17.5449 13.5 19 14.9551 19 16.75C19 18.5449 17.5449 20 15.75 20H15.5C14.3336 19.9338 13.813 19.667 13 19\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

@@ -11,7 +11,12 @@
     "outbound",
     "send",
     "atas",
-    "naik"
+    "naik",
+    "caret",
+    "direction",
+    "navigation",
+    "panah",
+    "arah"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18 15L13.4142 10.4142C12.6332 9.63317 11.3668 9.63316 10.5858 10.4142L6 15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

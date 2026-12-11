@@ -19,7 +19,11 @@
     "landscape",
     "row",
     "mendatar",
-    "baris"
+    "baris",
+    "dotted",
+    "placeholder",
+    "border",
+    "putus-putus"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.5715 18.9499L12.0002 16.3786L9.42895 18.9499M12.0002 16.3786V22.0355\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14.5714 5.0855L12.0001 7.65679L9.42882 5.0855M12.0001 7.65679V1.99994\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M2 12L3.66667 12M22 12L20.3333 12M7 12L10.3333 12M13.6667 12L17 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

@@ -14,7 +14,12 @@
     "line",
     "split",
     "partial",
-    "separuh"
+    "separuh",
+    "dotted",
+    "placeholder",
+    "border",
+    "garis-putus",
+    "putus-putus"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15 6.70588L5.42105 14.4706M10.2105 13.4118L10.8092 13.8971M7.98684 11.6471L5.42105 9.52941M2 15.8824C2 14.7128 2.91899 13.7647 4.05263 13.7647C5.18627 13.7647 6.10526 14.7128 6.10526 15.8824C6.10526 17.0519 5.18627 18 4.05263 18C2.91899 18 2 17.0519 2 15.8824ZM2 8.11765C2 9.28719 2.91899 10.2353 4.05263 10.2353C5.18627 10.2353 6.10526 9.28719 6.10526 8.11765C6.10526 6.9481 5.18627 6 4.05263 6C2.91899 6 2 6.9481 2 8.11765Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15 14H17M20 14H22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

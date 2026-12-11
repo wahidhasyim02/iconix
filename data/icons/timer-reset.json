@@ -1,0 +1,27 @@
+{
+  "name": "timer-reset",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "timer-reset",
+    "timer",
+    "reset",
+    "stopwatch",
+    "countdown",
+    "clock",
+    "time",
+    "watch",
+    "schedule",
+    "pengatur-waktu",
+    "hitungan-mundur",
+    "waktu",
+    "jam",
+    "restart",
+    "undo",
+    "refresh",
+    "ulang",
+    "atur-ulang",
+    "muat-ulang"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4 21.1111V17.5556H8M4 14C4 9.58172 7.58172 6 12 6C16.4183 6 20 9.58172 20 14C20 18.4183 16.4183 22 12 22C8.87523 22 6.1689 20.2085 4.85209 17.5965\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 10V14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M9.52513 1.75002H14.4749\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

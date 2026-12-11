@@ -6,7 +6,15 @@
     "rotate-ccw-clock",
     "rotate",
     "ccw",
-    "clock"
+    "clock",
+    "turn",
+    "spin",
+    "refresh",
+    "undo",
+    "redo",
+    "putar",
+    "balik",
+    "rotasi"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 6.59999V12L15.15 13.8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M3 4V8H7.5M3 12C3 16.9706 7.02944 21 12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C8.48464 3 5.44001 5.01546 3.9586 7.95389\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

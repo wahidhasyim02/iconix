@@ -13,6 +13,7 @@ export interface IconSettings {
   primaryColor: string;
   secondaryColor: string;
   duotoneOpacity: number;
+  absoluteStrokeWidth?: boolean;
 }
 
 export type PreviewBackdrop = 'dark' | 'light' | 'checker';

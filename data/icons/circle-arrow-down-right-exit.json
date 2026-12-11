@@ -14,7 +14,14 @@
     "panah",
     "keluar",
     "down",
-    "right"
+    "right",
+    "round",
+    "ring",
+    "dot",
+    "shape",
+    "bulat",
+    "bundar",
+    "bentuk"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15 21H21V15M21 21L12 12\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10.5 20.8756C6.24343 20.1614 3 16.4595 3 12C3 7.02944 7.02944 3 12 3C16.4595 3 20.1614 6.24343 20.8756 10.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

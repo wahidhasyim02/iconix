@@ -5,7 +5,14 @@
     "iconix",
     "sixteenth-note",
     "sixteenth",
-    "note"
+    "note",
+    "music",
+    "melody",
+    "song",
+    "sound",
+    "nada",
+    "not-balok",
+    "musik"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14 17.5C14 19.9853 11.9853 22 9.5 22C7.01472 22 5 19.9853 5 17.5C5 15.0147 7.01472 13 9.5 13C11.9853 13 14 15.0147 14 17.5ZM14 17.5V7.11325M14 7.11325V5.88638C14 4.25963 15.8387 3.31339 17.1625 4.25891L20.1625 6.40177C20.6881 6.77719 21 7.38333 21 8.02924V8.16464C21 9.78153 19.1809 10.7301 17.8552 9.80456L14 7.11325Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

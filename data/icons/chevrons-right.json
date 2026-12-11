@@ -9,7 +9,11 @@
     "outgoing",
     "send",
     "kanan",
-    "keluar"
+    "keluar",
+    "double-arrow",
+    "arrows",
+    "panah-ganda",
+    "arah"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M13 17L16.5858 13.4142C17.3668 12.6332 17.3668 11.3668 16.5858 10.5858L13 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M6 17L9.58579 13.4142C10.3668 12.6332 10.3668 11.3668 9.58579 10.5858L6 7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

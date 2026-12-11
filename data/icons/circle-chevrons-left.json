@@ -1,0 +1,29 @@
+{
+  "name": "circle-chevrons-left",
+  "category": "Shapes & Badges",
+  "tags": [
+    "iconix",
+    "circle-chevrons-left",
+    "circle",
+    "chevrons",
+    "left",
+    "kiri",
+    "barat",
+    "kembali",
+    "mundur",
+    "undo",
+    "round",
+    "ring",
+    "dot",
+    "shape",
+    "lingkaran",
+    "bulat",
+    "bundar",
+    "bentuk",
+    "double-arrow",
+    "arrows",
+    "panah-ganda",
+    "arah"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle cx=\"12\" cy=\"12\" r=\"10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 15L13 12L16 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10 15L7 12L10 9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "tag-plus",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "tag-plus",
+    "tag",
+    "plus",
+    "add",
+    "create",
+    "new",
+    "insert",
+    "more",
+    "tambah",
+    "baru",
+    "buat",
+    "label",
+    "badge",
+    "price",
+    "category",
+    "keyword",
+    "ticket",
+    "label-harga",
+    "penanda",
+    "kategori",
+    "etiket"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M7 8C7 8.55228 7.44772 9 8 9C8.55228 9 9 8.55228 9 8C9 7.44772 8.55228 7 8 7C7.44772 7 7 7.44772 7 8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.5 20.5L15.1213 20.8787C13.9497 22.0503 12.0503 22.0503 10.8787 20.8787L2.87868 12.8787C2.31607 12.3161 2 11.553 2 10.7574V5C2 3.34315 3.34315 2 5 2H10.7574C11.553 2 12.3161 2.31607 12.8787 2.87868L14.75 4.75L16.125 6.125\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 13H22M19 10V16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

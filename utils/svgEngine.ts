@@ -453,22 +453,66 @@ export function isLightHexColor(hex: string): boolean {
   return luminance > 0.72;
 }
 
+/**
+ * Resolves the SVG viewBox stroke-width from user settings.
+ * When `absoluteStrokeWidth` is enabled, compensates for the `size / 24` viewBox scale
+ * so rendered and Figma-pasted stroke weight matches `settings.strokeWidth` in px.
+ */
+export function resolveEffectiveStrokeWidth(
+  settings: IconSettings,
+  targetSize = settings.size
+): number {
+  const raw =
+    settings.absoluteStrokeWidth && targetSize > 0
+      ? (settings.strokeWidth * 24) / targetSize
+      : settings.strokeWidth;
+  return Number(raw.toFixed(3));
+}
+
 export function buildStyledSvg(
   rawSvg: string,
   style: IconStyleVariant,
   settings: IconSettings,
-  options?: { uniqueSuffix?: string; overrideSize?: number }
+  options?: { uniqueSuffix?: string; overrideSize?: number; useCssVars?: boolean }
 ): string {
   const { viewBox, shapes } = parseIconShapes(rawSvg);
+  const cssVars = Boolean(options?.useCssVars);
   const size = options?.overrideSize ?? settings.size;
-  const stroke = Number(settings.strokeWidth.toFixed(2));
-  const primary = settings.primaryColor;
-  const secondary = settings.secondaryColor;
-  const opacity = Number(settings.duotoneOpacity.toFixed(2));
+  const strokeVal = resolveEffectiveStrokeWidth(settings);
+  const stroke = cssVars ? 'var(--ix-stroke)' : strokeVal;
+  const boldStroke = cssVars
+    ? 'var(--ix-bold-stroke)'
+    : Math.min(3.5, Number((strokeVal + 0.65).toFixed(3)));
+  const duoBaseStroke = cssVars ? 'var(--ix-duo-base-stroke)' : Math.max(1.75, strokeVal);
+  const duoAccentStroke = cssVars ? 'var(--ix-duo-accent-stroke)' : Math.max(1.5, strokeVal);
+  const primary = cssVars ? 'var(--ix-primary)' : settings.primaryColor;
+  const secondary = cssVars ? 'var(--ix-secondary)' : settings.secondaryColor;
+  const opacity = cssVars ? 'var(--ix-opacity)' : Number(settings.duotoneOpacity.toFixed(2));
 
   if (shapes.length === 0) {
     return rawSvg;
   }
+
+  const formatStyleAttrs = (propsObj: Record<string, string | number>): string => {
+    if (!cssVars) {
+      return Object.entries(propsObj)
+        .map(([k, v]) => `${k}="${v}"`)
+        .join(' ');
+    }
+    const styleEntries: string[] = [];
+    const domEntries: string[] = [];
+    for (const [k, v] of Object.entries(propsObj)) {
+      if (k === 'mask') {
+        domEntries.push(`${k}="${v}"`);
+      } else {
+        styleEntries.push(`${k}:${v}`);
+      }
+    }
+    if (styleEntries.length > 0) {
+      domEntries.push(`style="${styleEntries.join(';')}"`);
+    }
+    return domEntries.join(' ');
+  };
 
   const hasBaseShape = shapes.some((s) => s.role === 'base' && s.isClosed && !s.isFilledOnly);
   const cutoutShapes = shapes.filter((s) => s.isCutout);
@@ -482,9 +526,9 @@ export function buildStyledSvg(
       .map((s) => {
         const baseAttrs = serializeAttrs(s.attrs);
         if (s.isDot || s.isClosed) {
-          return `<${s.tag} ${baseAttrs} fill="black" stroke="black" stroke-width="${stroke}" />`;
+          return `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: 'black', stroke: 'black', 'stroke-width': stroke })} />`;
         }
-        return `<${s.tag} ${baseAttrs} fill="none" stroke="black" stroke-width="${Math.max(1.75, stroke)}" stroke-linecap="round" stroke-linejoin="round" />`;
+        return `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: 'none', stroke: 'black', 'stroke-width': duoBaseStroke, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })} />`;
       })
       .join('');
     parts.push(`<defs><mask id="${maskId}"><rect width="24" height="24" fill="white" />${maskInner}</mask></defs>`);
@@ -495,10 +539,10 @@ export function buildStyledSvg(
 
     if (style === 'linear') {
       if (s.isDot || s.isFilledOnly) {
-        parts.push(`<${s.tag} ${baseAttrs} fill="${primary}" stroke="none" />`);
+        parts.push(`<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: primary, stroke: 'none' })} />`);
       } else {
         parts.push(
-          `<${s.tag} ${baseAttrs} fill="none" stroke="${primary}" stroke-width="${stroke}" stroke-linecap="round" stroke-linejoin="round" />`
+          `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: 'none', stroke: primary, 'stroke-width': stroke, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })} />`
         );
       }
       continue;
@@ -508,19 +552,19 @@ export function buildStyledSvg(
       if (s.role === 'base') {
         if (s.isDot || s.isFilledOnly) {
           parts.push(
-            `<${s.tag} ${baseAttrs} fill="${secondary}" fill-opacity="${opacity}" stroke="none" />`
+            `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: secondary, 'fill-opacity': opacity, stroke: 'none' })} />`
           );
         } else {
           parts.push(
-            `<${s.tag} ${baseAttrs} fill="none" stroke="${secondary}" stroke-opacity="${opacity}" stroke-width="${stroke}" stroke-linecap="round" stroke-linejoin="round" />`
+            `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: 'none', stroke: secondary, 'stroke-opacity': opacity, 'stroke-width': stroke, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })} />`
           );
         }
       } else {
         if (s.isDot || s.isFilledOnly) {
-          parts.push(`<${s.tag} ${baseAttrs} fill="${primary}" stroke="none" />`);
+          parts.push(`<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: primary, stroke: 'none' })} />`);
         } else {
           parts.push(
-            `<${s.tag} ${baseAttrs} fill="none" stroke="${primary}" stroke-width="${stroke}" stroke-linecap="round" stroke-linejoin="round" />`
+            `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: 'none', stroke: primary, 'stroke-width': stroke, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })} />`
           );
         }
       }
@@ -534,18 +578,21 @@ export function buildStyledSvg(
       }
 
       if (s.role === 'base' && s.isClosed && !s.isFilledOnly) {
-        const maskAttr = needsMask ? ` mask="url(#${maskId})"` : '';
-        parts.push(
-          `<${s.tag} ${baseAttrs} fill="${primary}" stroke="${primary}" stroke-width="${stroke}" stroke-linejoin="round"${maskAttr} />`
-        );
+        const shapeProps: Record<string, string | number> = {
+          fill: primary,
+          stroke: primary,
+          'stroke-width': stroke,
+          'stroke-linejoin': 'round',
+        };
+        if (needsMask) shapeProps.mask = `url(#${maskId})`;
+        parts.push(`<${s.tag} ${baseAttrs} ${formatStyleAttrs(shapeProps)} />`);
       } else if (s.isClosed) {
         parts.push(
-          `<${s.tag} ${baseAttrs} fill="${primary}" stroke="${primary}" stroke-width="${stroke}" stroke-linejoin="round" />`
+          `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: primary, stroke: primary, 'stroke-width': stroke, 'stroke-linejoin': 'round' })} />`
         );
       } else {
-        const boldStroke = Math.min(3.5, Number((stroke + 0.65).toFixed(2)));
         parts.push(
-          `<${s.tag} ${baseAttrs} fill="none" stroke="${primary}" stroke-width="${boldStroke}" stroke-linecap="round" stroke-linejoin="round" />`
+          `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: 'none', stroke: primary, 'stroke-width': boldStroke, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })} />`
         );
       }
       continue;
@@ -555,19 +602,19 @@ export function buildStyledSvg(
       if (s.role === 'base') {
         if (s.isClosed) {
           parts.push(
-            `<${s.tag} ${baseAttrs} fill="${secondary}" fill-opacity="${opacity}" stroke="none" />`
+            `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: secondary, 'fill-opacity': opacity, stroke: 'none' })} />`
           );
         } else {
           parts.push(
-            `<${s.tag} ${baseAttrs} fill="none" stroke="${secondary}" stroke-opacity="${opacity}" stroke-width="${Math.max(1.75, stroke)}" stroke-linecap="round" stroke-linejoin="round" />`
+            `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: 'none', stroke: secondary, 'stroke-opacity': opacity, 'stroke-width': duoBaseStroke, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })} />`
           );
         }
       } else {
         if (s.isClosed) {
-          parts.push(`<${s.tag} ${baseAttrs} fill="${primary}" stroke="none" />`);
+          parts.push(`<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: primary, stroke: 'none' })} />`);
         } else {
           parts.push(
-            `<${s.tag} ${baseAttrs} fill="none" stroke="${primary}" stroke-width="${Math.max(1.5, stroke)}" stroke-linecap="round" stroke-linejoin="round" />`
+            `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: 'none', stroke: primary, 'stroke-width': duoAccentStroke, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })} />`
           );
         }
       }
@@ -578,29 +625,55 @@ export function buildStyledSvg(
     if (s.role === 'base') {
       if (s.isFilledOnly) {
         parts.push(
-          `<${s.tag} ${baseAttrs} fill="${secondary}" fill-opacity="${opacity}" stroke="none" />`
+          `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: secondary, 'fill-opacity': opacity, stroke: 'none' })} />`
         );
       } else if (s.isClosed) {
         parts.push(
-          `<${s.tag} ${baseAttrs} fill="${secondary}" fill-opacity="${opacity}" stroke="${primary}" stroke-width="${stroke}" stroke-linecap="round" stroke-linejoin="round" />`
+          `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: secondary, 'fill-opacity': opacity, stroke: primary, 'stroke-width': stroke, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })} />`
         );
       } else {
         parts.push(
-          `<${s.tag} ${baseAttrs} fill="none" stroke="${secondary}" stroke-opacity="${opacity}" stroke-width="${stroke}" stroke-linecap="round" stroke-linejoin="round" />`
+          `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: 'none', stroke: secondary, 'stroke-opacity': opacity, 'stroke-width': stroke, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })} />`
         );
       }
     } else {
       if (s.isDot || s.isFilledOnly) {
-        parts.push(`<${s.tag} ${baseAttrs} fill="${primary}" stroke="none" />`);
+        parts.push(`<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: primary, stroke: 'none' })} />`);
       } else {
         parts.push(
-          `<${s.tag} ${baseAttrs} fill="none" stroke="${primary}" stroke-width="${stroke}" stroke-linecap="round" stroke-linejoin="round" />`
+          `<${s.tag} ${baseAttrs} ${formatStyleAttrs({ fill: 'none', stroke: primary, 'stroke-width': stroke, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })} />`
         );
       }
     }
   }
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="${viewBox}" fill="none">${parts.join('')}</svg>`;
+  const svgSizeAttrs = cssVars
+    ? 'width="24" height="24" style="width:var(--ix-size,24px);height:var(--ix-size,24px)"'
+    : `width="${size}" height="${size}"`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" ${svgSizeAttrs} viewBox="${viewBox}" fill="none">${parts.join('')}</svg>`;
+}
+
+/**
+ * Builds an SVG using CSS `currentColor` for primary and secondary colors
+ * while preserving the user's selected size, stroke width, and duotone opacity.
+ */
+export function buildPlainSvg(
+  rawSvg: string,
+  style: IconStyleVariant,
+  settings: IconSettings,
+  options?: { uniqueSuffix?: string; overrideSize?: number }
+): string {
+  return buildStyledSvg(
+    rawSvg,
+    style,
+    {
+      ...settings,
+      primaryColor: 'currentColor',
+      secondaryColor: 'currentColor',
+    },
+    options
+  );
 }
 
 export function formatPrettySvg(svgString: string): string {

@@ -78,6 +78,8 @@ export default defineNuxtPlugin(async () => {
             const secondaryColor =
               this.getAttribute('tone') || this.getAttribute('secondary') || this.getAttribute('secondary-color') || primaryColor;
             const duotoneOpacity = parseFloat(this.getAttribute('opacity') || '0.25') || 0.25;
+            const absoluteAttr = this.getAttribute('absolute');
+            const absoluteStrokeWidth = this.hasAttribute('absolute') && absoluteAttr !== 'false' && absoluteAttr !== '0';
 
             const styled = buildStyledSvg(raw, variant, {
               size,
@@ -85,6 +87,7 @@ export default defineNuxtPlugin(async () => {
               primaryColor,
               secondaryColor,
               duotoneOpacity,
+              absoluteStrokeWidth,
             });
 
             this.innerHTML = styled;

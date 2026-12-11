@@ -8,7 +8,17 @@
     "open",
     "unlocked",
     "access",
-    "terbuka"
+    "terbuka",
+    "bulb",
+    "idea",
+    "lamp",
+    "light",
+    "bright",
+    "tip",
+    "lampu",
+    "bohlam",
+    "ide",
+    "terang"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15 16C15 14.741 15.5928 13.5554 16.6 12.8L17 12.5C18.259 11.5557 19 10.0738 19 8.5V8C19 4.68629 16.3137 2 13 2H11C7.68629 2 5 4.68629 5 8V8.5C5 10.0738 5.74097 11.5557 7 12.5L7.4 12.8C8.40722 13.5554 9 14.741 9 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15 19H9\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14 22H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

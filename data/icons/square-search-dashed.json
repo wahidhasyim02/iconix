@@ -11,7 +11,15 @@
     "placeholder",
     "border",
     "garis-putus",
-    "putus-putus"
+    "putus-putus",
+    "box",
+    "shape",
+    "rectangle",
+    "frame",
+    "kotak",
+    "persegi",
+    "bentuk",
+    "bingkai"
   ],
-  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M2 10V8M8 2H10M10 22H8M22 8V10M2 16V14M14 2H16M2 19C2 20.6569 3.34315 22 5 22M19 2C20.6569 2 22 3.34315 22 5M2 5C2 3.34315 3.34315 2 5 2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20.6464 20.7152L22 22M21.7182 17.6628C21.7182 19.6857 19.9905 21.3256 17.8591 21.3256C15.7278 21.3256 14 19.6857 14 17.6628C14 15.6399 15.7278 14 17.8591 14C19.9905 14 21.7182 15.6399 21.7182 17.6628Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 10V9M9 3H10M10 21H9M21 9V10M3 15V14M14 3H15M3 18.3C3 19.7912 4.20883 21 5.7 21M18.3 3C19.7912 3 21 4.20883 21 5.7M3 5.7C3 4.20883 4.20883 3 5.7 3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19.8838 20.0364L20.8474 21M20.6468 17.7471C20.6468 19.2643 19.4169 20.4943 17.8997 20.4943C16.3825 20.4943 15.1526 19.2643 15.1526 17.7471C15.1526 16.2299 16.3825 15 17.8997 15C19.4169 15 20.6468 16.2299 20.6468 17.7471Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

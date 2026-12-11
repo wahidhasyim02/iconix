@@ -1,0 +1,28 @@
+{
+  "name": "square-dashed-bottom",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "square-dashed-bottom",
+    "square",
+    "dashed",
+    "bottom",
+    "box",
+    "shape",
+    "rectangle",
+    "frame",
+    "kotak",
+    "persegi",
+    "bentuk",
+    "bingkai",
+    "footer",
+    "under",
+    "bawah",
+    "dotted",
+    "placeholder",
+    "border",
+    "garis-putus",
+    "putus-putus"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.67748 20.7762C5.18535 20.6038 4.73715 20.338 4.35418 20C3.52375 19.2671 3 18.1947 3 17V7C3 4.79086 4.79086 3 7 3H17C19.2091 3 21 4.79086 21 7V17C21 18.7457 19.8818 20.2301 18.3225 20.7762\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M10 21H9M14 21H15\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

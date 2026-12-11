@@ -1,0 +1,31 @@
+{
+  "name": "circle-dashed-text",
+  "category": "Shapes & Badges",
+  "tags": [
+    "iconix",
+    "circle-dashed-text",
+    "circle",
+    "dashed",
+    "text",
+    "round",
+    "ring",
+    "dot",
+    "shape",
+    "lingkaran",
+    "bulat",
+    "bundar",
+    "bentuk",
+    "lines",
+    "content",
+    "tulisan",
+    "teks",
+    "paragraf",
+    "write",
+    "dotted",
+    "placeholder",
+    "border",
+    "garis-putus",
+    "putus-putus"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 22C11.3321 22 10.6796 21.9345 10.0484 21.8097M2 12C2 12.6679 2.06547 13.3204 2.19034 13.9516M22 12C22 12.6679 21.9345 13.3204 21.8097 13.9516M12 22C12.6679 22 13.3204 21.9345 13.9516 21.8097M12 2C12.6679 2 13.3204 2.06547 13.9516 2.19034M22 12C22 11.3321 21.9345 10.6796 21.8097 10.0484M12 2C11.3321 2 10.6796 2.06547 10.0484 2.19034M2 12C2 11.3321 2.06547 10.6796 2.19034 10.0484M6.44384 20.3157C5.35333 19.5856 4.41443 18.6467 3.68435 17.5562M3.68435 6.44384C4.41443 5.35333 5.35333 4.41443 6.44384 3.68435M17.5562 3.68435C18.6467 4.41443 19.5856 5.35333 20.3157 6.44384M20.3157 17.5562C19.5856 18.6467 18.6467 19.5856 17.5562 20.3157\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 16H7M17 12H7M15 8H7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

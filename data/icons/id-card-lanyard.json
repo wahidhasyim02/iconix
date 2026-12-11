@@ -6,7 +6,20 @@
     "id-card-lanyard",
     "id",
     "card",
-    "lanyard"
+    "lanyard",
+    "id-card",
+    "identity",
+    "badge",
+    "profile",
+    "member",
+    "pass",
+    "ktp",
+    "kartu-identitas",
+    "tanda-pengenal",
+    "kartu",
+    "strap",
+    "tali-id",
+    "kartu-nama"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9 2L11.8868 7M10.5 7H13M15 2L13.8453 4M10.1547 4H9C6.79086 4 5 5.79086 5 8V18C5 20.2091 6.79086 22 9 22H15C17.2091 22 19 20.2091 19 18V8C19 5.79086 17.2091 4 15 4H13.85\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.767 21.5625V20.0091C15.767 18.7222 14.7238 17.679 13.4369 17.679H10.3301C9.04322 17.679 8 18.7222 8 20.0091V21.5625M9.94175 13.5042C9.94175 14.5766 10.8111 15.446 11.8835 15.446C12.9559 15.446 13.8252 14.5766 13.8252 13.5042C13.8252 12.4319 12.9559 11.5625 11.8835 11.5625C10.8111 11.5625 9.94175 12.4319 9.94175 13.5042Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

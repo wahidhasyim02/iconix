@@ -13,7 +13,9 @@
     "numbered",
     "ol",
     "angka",
-    "bernomor"
+    "bernomor",
+    "rows",
+    "baris"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8 20H4L4.31851 19.6208C4.90024 18.9283 5.61513 18.3596 6.42078 17.9486L7.27501 17.5127C7.71993 17.2857 8 16.8284 8 16.329C8 15.595 7.405 15 6.67104 15H5.42857C4.63959 15 4 15.6396 4 16.4286M6 9V4.625C6 4.27982 5.77614 4 5.5 4H5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 12H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 5L21 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 19H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }

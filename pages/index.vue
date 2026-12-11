@@ -233,6 +233,7 @@ const DARK_DEFAULT_SETTINGS: IconSettings = {
   primaryColor: '#F1F5F9',
   secondaryColor: '#2DD4BF',
   duotoneOpacity: 0.35,
+  absoluteStrokeWidth: true,
 };
 
 const LIGHT_DEFAULT_SETTINGS: IconSettings = {
@@ -241,6 +242,7 @@ const LIGHT_DEFAULT_SETTINGS: IconSettings = {
   primaryColor: '#0F172A',
   secondaryColor: '#0D9488',
   duotoneOpacity: 0.35,
+  absoluteStrokeWidth: true,
 };
 
 const VALID_STYLES = new Set<IconStyleVariant>([
@@ -663,10 +665,11 @@ onMounted(() => {
         const base = theme.value === 'dark' ? DARK_DEFAULT_SETTINGS : LIGHT_DEFAULT_SETTINGS;
         settings.value = {
           size: typeof s.size === 'number' && s.size >= 16 && s.size <= 64 ? s.size : base.size,
-          strokeWidth: typeof s.strokeWidth === 'number' && s.strokeWidth >= 0.75 && s.strokeWidth <= 3 ? s.strokeWidth : base.strokeWidth,
+          strokeWidth: typeof s.strokeWidth === 'number' && s.strokeWidth >= 0.75 && s.strokeWidth <= 4 ? s.strokeWidth : base.strokeWidth,
           primaryColor: typeof s.primaryColor === 'string' && /^#[0-9a-fA-F]{6}$/.test(s.primaryColor) ? s.primaryColor : base.primaryColor,
           secondaryColor: typeof s.secondaryColor === 'string' && /^#[0-9a-fA-F]{6}$/.test(s.secondaryColor) ? s.secondaryColor : base.secondaryColor,
           duotoneOpacity: typeof s.duotoneOpacity === 'number' && s.duotoneOpacity >= 0.1 && s.duotoneOpacity <= 1 ? s.duotoneOpacity : base.duotoneOpacity,
+          absoluteStrokeWidth: typeof s.absoluteStrokeWidth === 'boolean' ? s.absoluteStrokeWidth : true,
         };
       }
       if (typeof parsed.gridZoom === 'number' && parsed.gridZoom >= 1 && parsed.gridZoom <= 4) {
@@ -706,8 +709,14 @@ onMounted(() => {
       patch.size = sizeParam;
     }
     const strokeParam = Number(params.get('stroke'));
-    if (Number.isFinite(strokeParam) && strokeParam >= 0.75 && strokeParam <= 3) {
+    if (Number.isFinite(strokeParam) && strokeParam >= 0.75 && strokeParam <= 4) {
       patch.strokeWidth = strokeParam;
+    }
+    const absoluteParam = params.get('absolute');
+    if (absoluteParam === '0' || absoluteParam === 'false') {
+      patch.absoluteStrokeWidth = false;
+    } else if (absoluteParam === '1' || absoluteParam === 'true') {
+      patch.absoluteStrokeWidth = true;
     }
     const opacityParam = Number(params.get('opacity'));
     if (Number.isFinite(opacityParam) && opacityParam >= 0.1 && opacityParam <= 1) {

@@ -21,7 +21,7 @@
             @input="$emit('search-change', ($event.target as HTMLInputElement).value)"
             placeholder="Search icons by name or tag (e.g. arrow, bell, security, cloud)..."
             aria-label="Search icons by name or tag"
-            class="w-full h-10 pl-10 pr-28 rounded-lg bg-slate-50 dark:bg-[#101319] border border-slate-200 dark:border-[#1D222B] text-sm text-slate-900 dark:text-[#F1F5F9] placeholder-slate-400 dark:placeholder-[#64748B] focus:outline-none focus:border-teal-500 dark:focus:border-[#2DD4BF]/70 focus:ring-1 focus:ring-teal-500/30 dark:focus:ring-[#2DD4BF]/30 transition-colors"
+            class="w-full h-10 pl-10 pr-20 sm:pr-28 rounded-lg bg-slate-50 dark:bg-[#101319] border border-slate-200 dark:border-[#1D222B] text-sm text-slate-900 dark:text-[#F1F5F9] placeholder-slate-400 dark:placeholder-[#64748B] focus:outline-none focus:border-teal-500 dark:focus:border-[#2DD4BF]/70 focus:ring-1 focus:ring-teal-500/30 dark:focus:ring-[#2DD4BF]/30 transition-colors"
           />
           <div class="absolute right-2.5 top-1/2 -translate-y-1/2 flex items-center gap-2">
             <button
@@ -68,6 +68,7 @@
               ...settings,
               size: 16,
               strokeWidth: 1.75,
+              absoluteStrokeWidth: false,
               primaryColor: styleVariant === opt.id ? (theme === 'dark' ? '#2DD4BF' : '#0D9488') : (theme === 'dark' ? '#94A3B8' : '#64748B'),
               secondaryColor: styleVariant === opt.id ? (theme === 'dark' ? '#2DD4BF' : '#0D9488') : (theme === 'dark' ? '#94A3B8' : '#64748B'),
               duotoneOpacity: 0.38,
@@ -78,9 +79,9 @@
       </div>
     </div>
 
-    <!-- Row 2: Live Studio Controls (Size, Stroke, Opacity, Primary & Tone Colors, Grid Zoom, Click-to-Copy, Theme) -->
-    <div class="flex flex-wrap items-center justify-between gap-x-5 gap-y-2.5 pt-1 text-xs">
-      <div class="flex flex-wrap items-center gap-x-5 gap-y-2.5">
+    <!-- Row 2: Live Studio Controls (Size, Stroke + Absolute, Opacity, Primary & Tone Colors, Grid Zoom, Click-to-Copy, Theme) -->
+    <div class="flex flex-wrap items-center justify-between gap-x-4 sm:gap-x-5 gap-y-2.5 pt-1 text-xs">
+      <div class="flex flex-wrap items-center gap-x-4 sm:gap-x-5 gap-y-2.5">
         <!-- Icon Size -->
         <label class="flex items-center gap-2 whitespace-nowrap">
           <span class="text-slate-600 dark:text-[#94A3B8]">Size</span>
@@ -92,34 +93,48 @@
             :value="settings.size"
             @input="onSettingInput({ size: Number(($event.target as HTMLInputElement).value) })"
             @change="onSettingCommit({ size: Number(($event.target as HTMLInputElement).value) })"
-            class="studio-slider w-20 sm:w-22"
+            class="studio-slider w-16 sm:w-22"
           />
           <span class="font-mono tabular-nums text-slate-800 dark:text-[#E2E8F0] w-9 text-right">
             {{ settings.size }}px
           </span>
         </label>
 
-        <!-- Stroke Width -->
-        <label
-          class="flex items-center gap-2 whitespace-nowrap transition-opacity"
-          :class="isStrokeApplicable ? 'opacity-100' : 'opacity-45'"
-          title="Adjust stroke width (Linear, Dualtone Linear, open paths)"
-        >
-          <span class="text-slate-600 dark:text-[#94A3B8]">Stroke</span>
-          <input
-            type="range"
-            min="0.75"
-            max="3"
-            step="0.25"
-            :value="settings.strokeWidth"
-            @input="onSettingInput({ strokeWidth: Number(($event.target as HTMLInputElement).value) })"
-            @change="onSettingCommit({ strokeWidth: Number(($event.target as HTMLInputElement).value) })"
-            class="studio-slider w-20 sm:w-22"
-          />
-          <span class="font-mono tabular-nums text-slate-800 dark:text-[#E2E8F0] w-9 text-right">
-            {{ settings.strokeWidth.toFixed(2) }}
-          </span>
-        </label>
+        <!-- Stroke Width + Absolute Toggle -->
+        <div class="flex items-center gap-2 whitespace-nowrap">
+          <label
+            class="flex items-center gap-2 whitespace-nowrap transition-opacity"
+            :class="isStrokeApplicable ? 'opacity-100' : 'opacity-45'"
+            title="Adjust stroke width (Linear, Dualtone Linear, open paths)"
+          >
+            <span class="text-slate-600 dark:text-[#94A3B8]">Stroke</span>
+            <input
+              type="range"
+              min="0.75"
+              max="4"
+              step="0.25"
+              :value="settings.strokeWidth"
+              @input="onSettingInput({ strokeWidth: Number(($event.target as HTMLInputElement).value) })"
+              @change="onSettingCommit({ strokeWidth: Number(($event.target as HTMLInputElement).value) })"
+              class="studio-slider w-16 sm:w-22"
+            />
+            <span class="font-mono tabular-nums text-slate-800 dark:text-[#E2E8F0] w-9 text-right">
+              {{ settings.strokeWidth.toFixed(2) }}
+            </span>
+          </label>
+          <button
+            type="button"
+            @click="onSettingCommit({ absoluteStrokeWidth: !settings.absoluteStrokeWidth })"
+            :aria-pressed="Boolean(settings.absoluteStrokeWidth)"
+            title="Keep stroke thickness fixed in px regardless of icon size (ideal for Figma)"
+            class="px-1.5 py-0.5 rounded border text-[10px] font-medium whitespace-nowrap transition-colors cursor-pointer"
+            :class="settings.absoluteStrokeWidth
+              ? 'bg-teal-50 dark:bg-[#2DD4BF]/15 border-teal-500/40 dark:border-[#2DD4BF]/40 text-teal-800 dark:text-[#5EEAD4]'
+              : 'bg-slate-100 dark:bg-[#101319] border-slate-200 dark:border-[#1D222B] text-slate-500 dark:text-[#64748B] hover:text-slate-800 dark:hover:text-[#CBD5E1]'"
+          >
+            Absolute
+          </button>
+        </div>
 
         <!-- Dualtone Opacity -->
         <label
@@ -136,7 +151,7 @@
             :value="settings.duotoneOpacity"
             @input="onSettingInput({ duotoneOpacity: Number(($event.target as HTMLInputElement).value) })"
             @change="onSettingCommit({ duotoneOpacity: Number(($event.target as HTMLInputElement).value) })"
-            class="studio-slider w-20 sm:w-22"
+            class="studio-slider w-16 sm:w-22"
           />
           <span class="font-mono tabular-nums text-slate-800 dark:text-[#E2E8F0] w-9 text-right">
             {{ settings.duotoneOpacity.toFixed(2) }}
@@ -200,7 +215,7 @@
       </div>
 
       <!-- Right Controls: View Mode + Grid Zoom + Click-to-Copy + Theme Toggle + Reset -->
-      <div class="flex items-center justify-between sm:justify-end gap-1.5 sm:gap-2.5 sm:ml-auto w-full sm:w-auto">
+      <div class="flex flex-wrap items-center justify-between sm:justify-end gap-1.5 sm:gap-2.5 sm:ml-auto w-full sm:w-auto">
         <!-- View Mode & Label Toggle Pill: Flat Grid, Grouped by Category, Divider, Tag Toggle -->
         <div
           class="flex items-center p-0.5 rounded-lg bg-slate-100 dark:bg-[#101319] border border-slate-200 dark:border-[#1D222B]"

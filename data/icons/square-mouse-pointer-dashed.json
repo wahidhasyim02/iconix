@@ -1,0 +1,31 @@
+{
+  "name": "square-mouse-pointer-dashed",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "square-mouse-pointer-dashed",
+    "square",
+    "mouse",
+    "pointer",
+    "dashed",
+    "dotted",
+    "placeholder",
+    "border",
+    "garis-putus",
+    "putus-putus",
+    "box",
+    "shape",
+    "rectangle",
+    "frame",
+    "kotak",
+    "persegi",
+    "bentuk",
+    "bingkai",
+    "cursor",
+    "select",
+    "area",
+    "kursor",
+    "pilih"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 10V9M9 3H10M10 21H9M21 9V10M3 15V14M14 3H15M3 18.3C3 19.7912 4.20883 21 5.7 21M18.3 3C19.7912 3 21 4.20883 21 5.7M3 5.7C3 4.20883 4.20883 3 5.7 3\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14.194 12.3992L20.9203 14.7578C22.0401 15.1505 22.202 16.6672 21.1902 17.2873L19.0585 18.5938C18.8691 18.7099 18.7099 18.8692 18.5938 19.0586L17.2872 21.1903C16.6671 22.202 15.1504 22.0402 14.7577 20.9204L12.3992 14.194C12.0085 13.0799 13.0799 12.0085 14.194 12.3992Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

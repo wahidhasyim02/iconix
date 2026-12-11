@@ -144,7 +144,8 @@
           <button
             type="button"
             @click="handleCopySvg"
-            class="inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-teal-600 dark:bg-[#2DD4BF] text-white dark:text-[#071312] text-xs font-semibold hover:bg-teal-700 dark:hover:bg-[#5EEAD4] transition-colors cursor-pointer whitespace-nowrap"
+            title="Copy SVG with selected web colors &amp; opacity (for Figma &amp; design tools)"
+            class="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-2.5 rounded-lg bg-teal-600 dark:bg-[#2DD4BF] text-white dark:text-[#071312] text-xs font-semibold hover:bg-teal-700 dark:hover:bg-[#5EEAD4] transition-colors cursor-pointer whitespace-nowrap"
           >
             <Check v-if="recentAction === 'copy-svg'" class="w-3.5 h-3.5" />
             <Copy v-else class="w-3.5 h-3.5" />
@@ -153,16 +154,27 @@
 
           <button
             type="button"
+            @click="handleCopyPlainSvg"
+            title="Copy SVG using currentColor &amp; selected opacity (for HTML/CSS/code)"
+            class="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-2.5 rounded-lg bg-slate-100 dark:bg-[#151A23] border border-slate-200 dark:border-[#252D3B] text-slate-800 dark:text-[#E2E8F0] text-xs font-medium hover:bg-slate-200/80 dark:hover:bg-[#1B222E] hover:border-slate-300 dark:hover:border-[#344054] transition-colors cursor-pointer whitespace-nowrap"
+          >
+            <Check v-if="recentAction === 'copy-plain-svg'" class="w-3.5 h-3.5 text-teal-600 dark:text-[#2DD4BF]" />
+            <Code2 v-else class="w-3.5 h-3.5 text-slate-500 dark:text-[#94A3B8]" />
+            <span>{{ recentAction === 'copy-plain-svg' ? 'Copied Plain' : 'Copy Plain SVG' }}</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2">
+          <button
+            type="button"
             @click="handleCopyPng"
-            class="inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-slate-100 dark:bg-[#151A23] border border-slate-200 dark:border-[#252D3B] text-slate-800 dark:text-[#E2E8F0] text-xs font-medium hover:bg-slate-200/80 dark:hover:bg-[#1B222E] hover:border-slate-300 dark:hover:border-[#344054] transition-colors cursor-pointer whitespace-nowrap"
+            class="inline-flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-lg bg-slate-50 dark:bg-[#101319] border border-slate-200 dark:border-[#1D222B] text-xs text-slate-700 dark:text-[#CBD5E1] hover:bg-slate-100 dark:hover:bg-[#161B24] hover:border-slate-300 dark:hover:border-[#2C3545] transition-colors cursor-pointer whitespace-nowrap"
           >
             <Check v-if="recentAction === 'copy-png'" class="w-3.5 h-3.5 text-teal-600 dark:text-[#2DD4BF]" />
             <ImageDown v-else class="w-3.5 h-3.5 text-slate-500 dark:text-[#94A3B8]" />
             <span>{{ recentAction === 'copy-png' ? 'Copied PNG' : 'Copy PNG' }}</span>
           </button>
-        </div>
 
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
           <button
             type="button"
             @click="handleDownloadSvg"
@@ -180,7 +192,9 @@
             <Download class="w-3.5 h-3.5 text-slate-500 dark:text-[#94A3B8]" />
             <span>.PNG</span>
           </button>
+        </div>
 
+        <div class="grid grid-cols-2 gap-2">
           <button
             type="button"
             @click="handleCopyFilename(false)"
@@ -208,13 +222,13 @@
       <!-- Code Output Block with Integrated Header & Copy Button -->
       <div class="space-y-2">
         <!-- Tabs Bar -->
-        <div class="flex items-center justify-between px-2 gap-1 p-0.5 rounded-md bg-slate-100 dark:bg-[#12161E] border border-slate-200 dark:border-[#1E2430] w-full">
+        <div class="flex items-center justify-between px-1 sm:px-2 gap-1 p-0.5 rounded-md bg-slate-100 dark:bg-[#12161E] border border-slate-200 dark:border-[#1E2430] w-full overflow-x-auto">
           <button
             v-for="tab in (['svg', 'nuxt', 'vue', 'react', 'tag'] as CodeTab[])"
             :key="tab"
             type="button"
             @click="codeTab = tab"
-            class="px-3 py-1 rounded text-[11px] font-medium transition-colors cursor-pointer whitespace-nowrap"
+            class="px-2 sm:px-3 py-1 rounded text-[11px] font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0"
             :class="codeTab === tab
               ? 'bg-white dark:bg-[#1D2430] text-slate-900 dark:text-[#F1F5F9] shadow-2xs dark:shadow-none'
               : 'text-slate-500 dark:text-[#64748B] hover:text-slate-900 dark:hover:text-[#CBD5E1]'"
@@ -306,6 +320,7 @@ import type {
   PreviewBackdrop,
 } from '~/types/icon';
 import {
+  buildPlainSvg,
   buildReactComponentCode,
   buildStyledSvg,
   buildVueComponentCode,
@@ -351,6 +366,13 @@ const styledSvg = computed(() => {
   if (!props.icon) return '';
   return buildStyledSvg(props.icon.svg, props.styleVariant, props.settings, {
     uniqueSuffix: `inspect-${props.icon.name}`,
+  });
+});
+
+const plainSvg = computed(() => {
+  if (!props.icon) return '';
+  return buildPlainSvg(props.icon.svg, props.styleVariant, props.settings, {
+    uniqueSuffix: `plain-${props.icon.name}`,
   });
 });
 
@@ -409,6 +431,18 @@ const handleCopySvg = async () => {
     await copySvgToClipboard(code);
     markAction('copy-svg');
     emit('notify', `Copied SVG for Figma & code ("${props.icon.name}")`);
+  } catch {
+    emit('notify', 'Clipboard access blocked by browser', 'error');
+  }
+};
+
+const handleCopyPlainSvg = async () => {
+  if (!props.icon) return;
+  try {
+    const code = formatPrettySvg(plainSvg.value);
+    await copySvgToClipboard(code);
+    markAction('copy-plain-svg');
+    emit('notify', `Copied Plain SVG (currentColor) for "${props.icon.name}"`);
   } catch {
     emit('notify', 'Clipboard access blocked by browser', 'error');
   }
@@ -497,6 +531,7 @@ const handleShare = async () => {
     style: props.styleVariant,
     size: String(props.settings.size),
     stroke: String(props.settings.strokeWidth),
+    absolute: props.settings.absoluteStrokeWidth ? '1' : '0',
     opacity: String(props.settings.duotoneOpacity),
     color: props.settings.primaryColor,
     tone: props.settings.secondaryColor,
