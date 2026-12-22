@@ -1,0 +1,22 @@
+{
+  "name": "mouse-pointer",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "mouse-pointer",
+    "mouse",
+    "pointer",
+    "cursor",
+    "click",
+    "hardware",
+    "scroll",
+    "tetikus",
+    "kursor",
+    "klik",
+    "select",
+    "pilih",
+    "pen",
+    "penunjuk"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6.90047 4.15078L18.9113 8.8589C20.7498 9.50357 21.1253 11.8648 19.7317 13.0724C19.5181 13.2575 19.2493 13.3617 18.9767 13.4364L15.036 14.5172C14.7634 14.5919 14.4948 14.6959 14.2825 14.8825C14.2027 14.9527 14.1275 15.0279 14.0573 15.1077C13.8707 15.32 13.7667 15.5886 13.692 15.8612L12.6112 19.8019C12.5365 20.0745 12.4323 20.3433 12.2472 20.5569C11.0396 21.9505 8.67837 21.575 8.0337 19.7365L4.09481 6.74244C3.58051 5.04581 5.24987 3.50377 6.90047 4.15078Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

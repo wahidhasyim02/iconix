@@ -1,0 +1,19 @@
+{
+  "name": "scroll",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "scroll",
+    "parchment",
+    "document",
+    "script",
+    "paper",
+    "history",
+    "certificate",
+    "gulungan",
+    "naskah",
+    "dokumen",
+    "sertifikat"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M4 3H15C17.2091 3 19 4.79086 19 7V17M4 3C5.10457 3 6 3.89543 6 5V8H3C2.44772 8 2 7.55228 2 7V5C2 3.89543 2.89543 3 4 3ZM19 21H9C7.34315 21 6 19.6569 6 18V7M15.5 21H20C21.1046 21 22 20.1046 22 19V18C22 17.4477 21.5523 17 21 17H11C10.4477 17 10 17.4477 10 18V18.407C10 19.4144 9.54414 20.3676 8.76 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

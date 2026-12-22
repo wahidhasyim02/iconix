@@ -60,7 +60,7 @@ const TAG_DICTIONARY = {
   siren: ['siren', 'emergency', 'police', 'ambulance', 'alert', 'warning', 'alarm', 'light', 'beacon', 'flasher', 'security'],
   sirine: ['siren', 'emergency', 'police', 'ambulance', 'alert', 'warning', 'alarm', 'light', 'beacon', 'flasher'],
   ambulance: ['ambulance', 'hospital', 'emergency', 'medical', 'doctor', 'healthcare', 'rescue', 'paramedic', 'clinic', 'vehicle'],
-  bell: ['bell', 'notification', 'alert', 'alarm', 'reminder', 'chime', 'ring'],
+  bell: ['bell', 'notification', 'alert', 'alarm', 'reminder', 'chime', 'ring', 'lonceng', 'bel', 'notifikasi'],
   alarm: ['alarm', 'clock', 'time', 'timer', 'wake', 'watch', 'alert', 'bell', 'morning', 'schedule'],
   clock: ['clock', 'time', 'watch', 'timer', 'hour', 'minute', 'schedule', 'history', 'recent', 'countdown'],
   'alarm-smoke': ['smoke', 'fire', 'detector', 'sensor', 'safety', 'emergency', 'hazard', 'alert'],
@@ -316,6 +316,14 @@ const TAG_DICTIONARY = {
   list: ['list', 'items', 'menu', 'rows', 'daftar', 'baris'],
   chevron: ['chevron', 'arrow', 'caret', 'direction', 'navigation', 'panah', 'arah'],
   stop: ['stop', 'halt', 'end', 'square', 'berhenti', 'kotak', 'selesai'],
+  locate: ['locate', 'location', 'gps', 'target', 'crosshair', 'pin', 'position', 'find-me', 'lokasi', 'posisi', 'titik-lokasi', 'lacak'],
+  mailbox: ['mailbox', 'mail', 'postbox', 'letterbox', 'inbox', 'post', 'kotak-surat', 'kotak-pos', 'surat'],
+  map: ['map', 'location', 'navigation', 'gps', 'directions', 'place', 'world', 'peta', 'lokasi', 'navigasi', 'tempat', 'arah'],
+  martini: ['martini', 'cocktail', 'drink', 'bar', 'glass', 'beverage', 'party', 'nightlife', 'minuman', 'koktail', 'gelas', 'pesta'],
+  megaphone: ['megaphone', 'loudspeaker', 'announcement', 'broadcast', 'bullhorn', 'promo', 'marketing', 'campaign', 'toa', 'pengeras-suara', 'pengumuman', 'kampanye'],
+  mouse: ['mouse', 'cursor', 'pointer', 'click', 'hardware', 'scroll', 'tetikus', 'kursor', 'klik'],
+  'pen-tool': ['pen', 'pen-tool', 'vector', 'bezier', 'path', 'curve', 'illustrator', 'figma', 'vektor', 'kurva', 'desain'],
+  scroll: ['scroll', 'parchment', 'document', 'script', 'paper', 'history', 'certificate', 'gulungan', 'naskah', 'dokumen', 'sertifikat'],
 };
 
 // Suffix modifier tags
@@ -452,6 +460,23 @@ const SUFFIX_DICTIONARY = {
   squiggle: ['squiggle', 'wave', 'typo', 'grammar', 'underline', 'gelombang', 'ejaan'],
   pointer: ['pointer', 'cursor', 'pen', 'select', 'kursor', 'penunjuk'],
   broken: ['broken', 'corrupted', 'error', 'damaged', 'missing', 'fail', 'rusak', 'pecah', 'gagal', 'gambar-rusak'],
+  '0-1': ['sort', 'numeric', 'ascending', 'order', 'filter', 'urut', 'urutan', 'angka', 'naik'],
+  '1-0': ['sort', 'numeric', 'descending', 'order', 'filter', 'urut', 'urutan', 'angka', 'turun'],
+  'a-z': ['sort', 'alphabetical', 'ascending', 'order', 'filter', 'urut', 'urutan', 'abjad', 'naik'],
+  'z-a': ['sort', 'alphabetical', 'descending', 'order', 'filter', 'urut', 'urutan', 'abjad', 'turun'],
+  'narrow-wide': ['sort', 'ascending', 'filter', 'narrow', 'wide', 'urut', 'urutan', 'kecil-ke-besar'],
+  'wide-narrow': ['sort', 'descending', 'filter', 'wide', 'narrow', 'urut', 'urutan', 'besar-ke-kecil'],
+  'from-dot': ['from-dot', 'start', 'origin', 'point', 'dari-titik', 'mulai'],
+  'from-line': ['from-line', 'start', 'margin', 'upload', 'dari-garis', 'mulai'],
+  'to-dot': ['to-dot', 'target', 'end', 'point', 'ke-titik', 'tujuan'],
+  'to-line': ['to-line', 'end', 'limit', 'download', 'ke-garis', 'batas'],
+  fixed: ['fixed', 'locked', 'gps', 'accurate', 'terkunci', 'akurat'],
+  pinned: ['pin', 'pinned', 'marker', 'location', 'place', 'gps', 'penanda', 'lokasi', 'tersemat'],
+  inside: ['inside', 'within', 'inner', 'dalam'],
+  click: ['click', 'tap', 'select', 'press', 'pointer', 'klik', 'tekan', 'pilih'],
+  tail: ['tail', 'trail', 'cursor', 'pointer', 'ekor', 'kursor'],
+  stand: ['stand', 'holder', 'dock', 'desk', 'dudukan'],
+  'cross-pen': ['pen', 'brush', 'tool', 'design', 'draw', 'alat-desain', 'kuas', 'gambar'],
 };
 
 let enrichedCount = 0;
@@ -540,6 +565,19 @@ for (const file of files) {
   // Cross-reference chevrons
   if (iconName.includes('chevrons')) {
     ['chevrons', 'double-arrow', 'arrows', 'panah-ganda', 'arah'].forEach((w) => tags.add(w));
+  }
+
+  // Bidirectional swap arrows
+  if (['arrow-down-up', 'arrow-up-down', 'arrow-left-right', 'arrow-right-left'].includes(iconName)) {
+    ['swap', 'exchange', 'switch', 'bidirectional', 'tukar', 'bolak-balik', 'dua-arah'].forEach((w) => tags.add(w));
+  }
+
+  // Map pins & bell-minimalis
+  if (iconName.startsWith('map-pin')) {
+    ['pin', 'marker', 'location', 'place', 'gps', 'checkpoint', 'address', 'pin-lokasi', 'penanda', 'lokasi', 'alamat'].forEach((w) => tags.add(w));
+  }
+  if (iconName.startsWith('bell-minimalis')) {
+    ['minimalis', 'minimal', 'lonceng', 'bel', 'notifikasi'].forEach((w) => tags.add(w));
   }
 
   // Cross-reference off and slash (e.g. disabled, nonaktif, mati, cancel)

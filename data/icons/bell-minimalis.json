@@ -1,0 +1,21 @@
+{
+  "name": "bell-minimalis",
+  "category": "Emergency & Alerts",
+  "tags": [
+    "iconix",
+    "bell-minimalis",
+    "bell",
+    "minimalis",
+    "notification",
+    "alert",
+    "alarm",
+    "reminder",
+    "chime",
+    "ring",
+    "lonceng",
+    "bel",
+    "notifikasi",
+    "minimal"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10 20C10 21.1046 10.8954 22 12 22C13.1046 22 14 21.1046 14 20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 2H11.2744C8.01198 2 6.04995 4.82353 6.1914 8.08283C6.26914 9.87418 5.37841 11.653 4.30164 13.0867L4.14293 13.2981C3.35291 14.35 3.8688 15.8693 5.15219 16.1584C10.0958 17.2721 14.0592 17.2913 18.9643 16.1513C20.198 15.8646 20.6862 14.402 19.9255 13.3892L19.8108 13.2365C18.662 11.7068 17.7497 9.83346 17.8917 7.92564C18.1286 4.7447 16.1275 2 12.9377 2H12Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

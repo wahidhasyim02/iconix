@@ -1,0 +1,31 @@
+{
+  "name": "arrow-right-from-dot",
+  "category": "Arrows",
+  "tags": [
+    "iconix",
+    "arrow-right-from-dot",
+    "arrow",
+    "right",
+    "from",
+    "dot",
+    "pointer",
+    "direction",
+    "navigation",
+    "move",
+    "point",
+    "long",
+    "panah",
+    "arah",
+    "petunjuk",
+    "status",
+    "indicator",
+    "online",
+    "badge",
+    "from-dot",
+    "start",
+    "origin",
+    "dari-titik",
+    "mulai"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15.2624 5L22 11.9999L15.2624 19M22 11.9999H8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"3\" cy=\"12\" r=\"1\" stroke-width=\"2\" stroke=\"black\"/>\n</svg>"
+}

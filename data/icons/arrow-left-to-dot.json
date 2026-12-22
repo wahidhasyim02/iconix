@@ -1,0 +1,31 @@
+{
+  "name": "arrow-left-to-dot",
+  "category": "Arrows",
+  "tags": [
+    "iconix",
+    "arrow-left-to-dot",
+    "arrow",
+    "left",
+    "to",
+    "dot",
+    "pointer",
+    "direction",
+    "navigation",
+    "move",
+    "point",
+    "long",
+    "panah",
+    "arah",
+    "petunjuk",
+    "status",
+    "indicator",
+    "online",
+    "badge",
+    "to-dot",
+    "target",
+    "end",
+    "ke-titik",
+    "tujuan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.7376 5L8 11.9999L14.7376 19M8 11.9999H22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<circle cx=\"3\" cy=\"12\" r=\"1\" stroke-width=\"2\" stroke=\"black\"/>\n</svg>"
+}

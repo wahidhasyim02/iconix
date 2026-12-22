@@ -1,0 +1,28 @@
+{
+  "name": "mouse-off",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "mouse-off",
+    "mouse",
+    "off",
+    "cursor",
+    "pointer",
+    "click",
+    "hardware",
+    "scroll",
+    "tetikus",
+    "kursor",
+    "klik",
+    "slash",
+    "disabled",
+    "turn-off",
+    "inactive",
+    "mute",
+    "mati",
+    "nonaktif",
+    "garis-miring",
+    "strip"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M5.75788 5.82874C5.27324 6.78079 5 7.85848 5 9V16C5 19.3137 7.68629 22 11 22H13C15.4143 22 17.4956 20.574 18.4475 18.5184M19 11.5V9C19 5.13401 15.866 2 12 2C11.2461 2 10.5201 2.11917 9.8397 2.3397\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M12 6L12 6\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.707 21L3.32226 2.61522\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

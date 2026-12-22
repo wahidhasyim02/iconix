@@ -1,0 +1,33 @@
+{
+  "name": "arrow-down-up",
+  "category": "Arrows",
+  "tags": [
+    "iconix",
+    "arrow-down-up",
+    "arrow",
+    "down",
+    "up",
+    "pointer",
+    "direction",
+    "navigation",
+    "move",
+    "point",
+    "long",
+    "panah",
+    "arah",
+    "petunjuk",
+    "upload",
+    "outbound",
+    "send",
+    "atas",
+    "naik",
+    "swap",
+    "exchange",
+    "switch",
+    "bidirectional",
+    "tukar",
+    "bolak-balik",
+    "dua-arah"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11 15.9469L7.00005 20L3 15.9469M7.00005 20V3.99997\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21 8.05306L17.0001 4L13 8.05306M17.0001 4V20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

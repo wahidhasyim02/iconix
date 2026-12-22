@@ -1,0 +1,30 @@
+{
+  "name": "map-pinned",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "map-pinned",
+    "map",
+    "pinned",
+    "location",
+    "navigation",
+    "gps",
+    "directions",
+    "place",
+    "world",
+    "peta",
+    "lokasi",
+    "navigasi",
+    "tempat",
+    "arah",
+    "pin",
+    "marker",
+    "penanda",
+    "tersemat",
+    "checkpoint",
+    "address",
+    "pin-lokasi",
+    "alamat"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6 7.75807C6 4.57798 8.68842 2 11.9789 2C15.2926 2 18 4.59619 18 7.79875C18 10 17.9342 11.0932 16.5 13C14.9803 15.0455 13.9534 16.1231 12 18C10.0608 16.0881 9.04832 14.9996 7.5 13C6.3722 11.3609 6 10.5 6 7.75807ZM14.25 7.79875C14.25 8.99971 13.2426 9.97329 12 9.97329C10.7574 9.97329 9.75 8.99971 9.75 7.79875C9.75 6.59779 10.7574 5.62422 12 5.62422C13.2426 5.62422 14.25 6.59779 14.25 7.79875Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M4.61111 14C3.81227 14 3.13311 14.5833 3.01246 15.373L2.3517 19.6979C2.16671 20.9088 3.10383 22 4.32876 22H19.6712C20.8962 22 21.8333 20.9088 21.6483 19.6979L20.9875 15.373C20.8669 14.5833 20.1877 14 19.3889 14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}
