@@ -33,7 +33,14 @@ function resolveCategory(iconName) {
   if (
     iconName.startsWith('play') ||
     iconName === 'pause' ||
+    iconName === 'stop' ||
+    iconName === 'eject' ||
+    iconName === 'rewind' ||
     iconName === 'fast-forward' ||
+    iconName === 'shuffle' ||
+    iconName === 'repeat' ||
+    iconName.startsWith('repeat-') ||
+    iconName.startsWith('volume') ||
     iconName.startsWith('skip-') ||
     iconName.startsWith('step-') ||
     iconName.startsWith('audio-') ||

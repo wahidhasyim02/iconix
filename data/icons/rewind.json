@@ -1,0 +1,18 @@
+{
+  "name": "rewind",
+  "category": "Media & Audio",
+  "tags": [
+    "iconix",
+    "rewind",
+    "back",
+    "previous",
+    "media",
+    "player",
+    "video",
+    "audio",
+    "mundur",
+    "mundur-cepat",
+    "putar-balik"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22 7.58771V16.4123C22 19.222 19.9433 20.9378 18.3537 19.4542L13.6263 15.0419C12.1246 13.6403 12.1246 10.3595 13.6263 8.95797L18.3538 4.54574C19.9433 3.06219 22 4.77803 22 7.58771Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M11.5 7.58771V16.4123C11.5 19.222 9.44329 20.9378 7.85374 19.4542L3.12625 15.0419C1.62457 13.6403 1.62458 10.3595 3.12628 8.95797L7.85377 4.54574C9.44332 3.06219 11.5 4.77803 11.5 7.58771Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

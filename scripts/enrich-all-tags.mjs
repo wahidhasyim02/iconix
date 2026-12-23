@@ -44,7 +44,7 @@ const TAG_DICTIONARY = {
   microphone: ['microphone', 'mic', 'audio', 'record', 'voice', 'speech', 'sound', 'podcast', 'suara', 'rekam'],
   image: ['image', 'photo', 'picture', 'graphic', 'gallery', 'media', 'thumbnail', 'foto', 'gambar'],
   images: ['images', 'photos', 'pictures', 'gallery', 'media', 'collection', 'album', 'galeri', 'gambar'],
-  upscale: ['upscale', 'enhance', 'high-resolution', 'super-resolution', 'hd', 'ai', 'perjelas', 'perbesar'],
+  upscale: ['upscale', 'enhance', 'high-resolution', 'super-resolution', 'hd', 'ai', 'perjelas', 'perbesar', 'resolusi-tinggi'],
   braces: ['braces', 'curly-brackets', 'code', 'json', 'syntax', 'programming', 'developer', 'kurung-kurawal'],
   brackets: ['brackets', 'square-brackets', 'code', 'array', 'syntax', 'programming', 'developer', 'kurung-siku'],
   spreadsheet: ['spreadsheet', 'excel', 'sheets', 'table', 'data', 'cells', 'csv', 'tabel'],
@@ -324,6 +324,20 @@ const TAG_DICTIONARY = {
   mouse: ['mouse', 'cursor', 'pointer', 'click', 'hardware', 'scroll', 'tetikus', 'kursor', 'klik'],
   'pen-tool': ['pen', 'pen-tool', 'vector', 'bezier', 'path', 'curve', 'illustrator', 'figma', 'vektor', 'kurva', 'desain'],
   scroll: ['scroll', 'parchment', 'document', 'script', 'paper', 'history', 'certificate', 'gulungan', 'naskah', 'dokumen', 'sertifikat'],
+  dock: ['dock', 'taskbar', 'panel', 'bar', 'layout', 'window', 'bilah', 'dok', 'panel-bawah'],
+  hand: ['hand', 'palm', 'grab', 'drag', 'cursor', 'pointer', 'gesture', 'touch', 'tangan', 'pegang', 'geser', 'tunjuk'],
+  'line-dot': ['line-dot', 'line', 'dot', 'align', 'divider', 'marker', 'garis', 'titik', 'penanda', 'pembatas'],
+  margin: ['margin', 'spacing', 'padding', 'border', 'bounds', 'layout', 'jarak', 'tepi', 'batas', 'spasi'],
+  parentheses: ['parentheses', 'brackets', 'code', 'math', 'syntax', 'grouping', 'tanda-kurung', 'kurung-biasa', 'kode'],
+  phi: ['phi', 'greek', 'golden-ratio', 'diameter', 'math', 'symbol', 'simbol-phi', 'matematika', 'rasio-emas'],
+  'remove-background': ['remove-background', 'cutout', 'transparent', 'mask', 'isolate', 'ai', 'photo', 'hapus-latar', 'hapus-background', 'transparan', 'potong-latar'],
+  replace: ['replace', 'find-replace', 'swap', 'substitute', 'text', 'edit', 'ganti', 'tukar', 'ubah-teks'],
+  rewind: ['rewind', 'back', 'previous', 'media', 'player', 'video', 'audio', 'mundur', 'mundur-cepat', 'putar-balik'],
+  eject: ['eject', 'remove', 'unmount', 'disc', 'media', 'player', 'keluarkan', 'copot'],
+  route: ['route', 'path', 'navigation', 'directions', 'gps', 'map', 'journey', 'rute', 'jalur', 'navigasi', 'arah'],
+  rss: ['rss', 'feed', 'subscribe', 'podcast', 'blog', 'news', 'syndication', 'umpan', 'berita', 'langganan'],
+  section: ['section', 'frame', 'group', 'container', 'layout', 'figma', 'area', 'bagian', 'seksi', 'area', 'grup'],
+  'select-area': ['select-area', 'marquee', 'selection', 'crop', 'region', 'box', 'cursor', 'pilih-area', 'seleksi', 'blok'],
 };
 
 // Suffix modifier tags
@@ -477,6 +491,11 @@ const SUFFIX_DICTIONARY = {
   tail: ['tail', 'trail', 'cursor', 'pointer', 'ekor', 'kursor'],
   stand: ['stand', 'holder', 'dock', 'desk', 'dudukan'],
   'cross-pen': ['pen', 'brush', 'tool', 'design', 'draw', 'alat-desain', 'kuas', 'gambar'],
+  asterisk: ['asterisk', 'star', 'required', 'wildcard', 'password', 'secret', 'bintang', 'tanda-bintang', 'wajib'],
+  wallpaper: ['wallpaper', 'background', 'desktop', 'screen', 'theme', 'latar-belakang', 'gambar-latar', 'layar'],
+  all: ['all', 'everyone', 'group', 'bulk', 'batch', 'semua', 'semuanya'],
+  path: ['path', 'curve', 'text-on-path', 'bezier', 'vector', 'jalur', 'jalur-teks', 'kurva', 'teks-melengkung'],
+  top: ['top', 'upper', 'above', 'atas'],
 };
 
 let enrichedCount = 0;
@@ -578,6 +597,26 @@ for (const file of files) {
   }
   if (iconName.startsWith('bell-minimalis')) {
     ['minimalis', 'minimal', 'lonceng', 'bel', 'notifikasi'].forEach((w) => tags.add(w));
+  }
+
+  // Cross-reference inner arrow / chevron / activity / wallpaper / margin / grab
+  if (iconName.includes('-arrow-')) {
+    ['arrow', 'direction', 'navigation', 'panah', 'arah'].forEach((w) => tags.add(w));
+  }
+  if (iconName.includes('-chevron-')) {
+    ['chevron', 'arrow', 'caret', 'direction', 'panah', 'arah'].forEach((w) => tags.add(w));
+  }
+  if (iconName.includes('-activity')) {
+    ['activity', 'pulse', 'heartbeat', 'ecg', 'health', 'graph', 'aktivitas', 'detak', 'grafik'].forEach((w) => tags.add(w));
+  }
+  if (iconName.includes('grab')) {
+    ['grab', 'drag', 'hold', 'move', 'hand', 'pegang', 'geser', 'seret'].forEach((w) => tags.add(w));
+  }
+  if (iconName.includes('pointer')) {
+    ['pointer', 'cursor', 'click', 'select', 'kursor', 'tunjuk', 'klik'].forEach((w) => tags.add(w));
+  }
+  if (iconName.includes('lines')) {
+    ['lines', 'grid', 'rows', 'columns', 'garis', 'kisi', 'tabel'].forEach((w) => tags.add(w));
   }
 
   // Cross-reference off and slash (e.g. disabled, nonaktif, mati, cancel)

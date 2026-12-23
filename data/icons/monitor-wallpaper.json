@@ -1,0 +1,23 @@
+{
+  "name": "monitor-wallpaper",
+  "category": "Devices & Tech",
+  "tags": [
+    "iconix",
+    "monitor-wallpaper",
+    "monitor",
+    "wallpaper",
+    "screen",
+    "display",
+    "desktop",
+    "computer",
+    "pc",
+    "hardware",
+    "workstation",
+    "background",
+    "theme",
+    "latar-belakang",
+    "gambar-latar",
+    "layar"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6 21H18M12 19V21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M22 6V15C22 16.6569 20.6569 18 19 18H5C3.34315 18 2 16.6569 2 15V6C2 4.34315 3.34315 3 5 3H19C20.6569 3 22 4.34315 22 6Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M7 18L15.8958 9.10418C16.5448 8.45525 17.5521 8.33124 18.339 8.80341L22 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M6 8C6 9.10457 6.89543 10 8 10C9.10457 10 10 9.10457 10 8C10 6.89543 9.10457 6 8 6C6.89543 6 6 6.89543 6 8Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

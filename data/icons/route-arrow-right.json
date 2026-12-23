@@ -1,0 +1,32 @@
+{
+  "name": "route-arrow-right",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "route-arrow-right",
+    "route",
+    "arrow",
+    "right",
+    "path",
+    "navigation",
+    "directions",
+    "gps",
+    "map",
+    "journey",
+    "rute",
+    "jalur",
+    "navigasi",
+    "arah",
+    "outgoing",
+    "send",
+    "kanan",
+    "keluar",
+    "arrow-right",
+    "forward",
+    "next",
+    "future",
+    "direction",
+    "panah"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9 5H17.5C19.433 5 21 6.567 21 8.5C21 10.433 19.433 12 17.5 12H6.5C4.567 12 3 13.567 3 15.5C3 17.433 4.567 19 6.5 19H20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M18 22L21 19L18 16\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M6 2C7.65685 2 9 3.34315 9 5C9 6.65685 7.65685 8 6 8C4.34315 8 3 6.65685 3 5C3 3.34315 4.34315 2 6 2Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

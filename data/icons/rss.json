@@ -1,0 +1,18 @@
+{
+  "name": "rss",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "rss",
+    "feed",
+    "subscribe",
+    "podcast",
+    "blog",
+    "news",
+    "syndication",
+    "umpan",
+    "berita",
+    "langganan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle cx=\"5\" cy=\"19\" r=\"1\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M13 20C13 15.0294 8.97056 11 4 11\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 20C20 11.1634 12.8366 4 4 4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

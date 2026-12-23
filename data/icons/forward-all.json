@@ -1,0 +1,22 @@
+{
+  "name": "forward-all",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "forward-all",
+    "forward",
+    "all",
+    "next",
+    "share",
+    "skip",
+    "teruskan",
+    "maju",
+    "everyone",
+    "group",
+    "bulk",
+    "batch",
+    "semua",
+    "semuanya"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M17 11.9782L6.85787 11.9782C4.09645 11.9782 1.85787 14.2168 1.85787 16.9782V18.4064M12.0427 16.9355L17 11.9782L12.0427 7.02087\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17.0427 7.02087L22 11.9782L17.0427 16.9355\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

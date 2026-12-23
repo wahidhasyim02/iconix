@@ -1,0 +1,26 @@
+{
+  "name": "remove-background",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "remove-background",
+    "remove",
+    "background",
+    "cutout",
+    "transparent",
+    "mask",
+    "isolate",
+    "ai",
+    "photo",
+    "hapus-latar",
+    "hapus-background",
+    "transparan",
+    "potong-latar",
+    "minus",
+    "delete",
+    "exclude",
+    "kurang",
+    "hapus"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3 14V15M10 4H9M21 15V14M3 10V11M3 6.7C3 5.20883 4.20883 4 5.7 4M21 18.3C21 19.7912 19.7912 21 18.3 21H17C17 19.3431 15.6569 17.875 14 17.875H10C8.34315 17.875 7 19.3431 7 21H5.7C4.20883 21 3 19.7912 3 18.3M13.5 4H13M21 11V10.5M9.5 12.5C9.5 13.8807 10.6193 15 12 15C13.3807 15 14.5 13.8807 14.5 12.5C14.5 11.1193 13.3807 10 12 10C10.6193 10 9.5 11.1193 9.5 12.5Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17 4.5H22M19.5 2V7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

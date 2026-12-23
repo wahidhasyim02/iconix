@@ -1,0 +1,17 @@
+{
+  "name": "parentheses",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "parentheses",
+    "brackets",
+    "code",
+    "math",
+    "syntax",
+    "grouping",
+    "tanda-kurung",
+    "kurung-biasa",
+    "kode"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M7.08143 3C3.39114 8.41265 3.39115 15.5874 7.08145 21M16.9186 3C20.6089 8.41265 20.6089 15.5874 16.9186 21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

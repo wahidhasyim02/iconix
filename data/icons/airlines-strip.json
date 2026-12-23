@@ -18,7 +18,14 @@
     "terbang",
     "penerbangan",
     "bandara",
-    "sayap"
+    "sayap",
+    "lines",
+    "grid",
+    "rows",
+    "columns",
+    "garis",
+    "kisi",
+    "tabel"
   ],
   "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M19.2229 16.0001V19.0002C19.2229 20.1047 18.3275 21.0002 17.2229 21.0002H5.16362C3.69459 21.0002 2.72685 19.4694 3.35694 18.1423L9.4621 5.28432C10.1245 3.88915 11.531 3 13.0755 3H17.2229C18.3275 3 19.2229 3.89543 19.2229 5V8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20.3015 10.5324L20.7879 13.0226C20.9974 14.0955 20.3067 15.1378 19.2371 15.363L10.5182 17.1992C10.2266 17.2607 9.92875 17.1269 9.78092 16.8682C9.6228 16.5915 9.676 16.2423 9.90936 16.0252L16.9764 9.45135C18.1251 8.38278 20.0008 8.99259 20.3015 10.5324Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
 }
