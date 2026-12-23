@@ -1,0 +1,18 @@
+{
+  "name": "armchair",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "armchair",
+    "chair",
+    "seat",
+    "furniture",
+    "lounge",
+    "sofa",
+    "kursi",
+    "kursi-santai",
+    "mebel",
+    "furnitur"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M19 8V7C19 5.34315 17.6569 4 16 4H8C6.34315 4 5 5.34315 5 7V8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M5 18V20M5 18H19M5 18C3.89543 18 3 17.1046 3 16V11C3 9.89543 3.89543 9 5 9C6.10457 9 7 9.89543 7 11V12C7 12.5523 7.44772 13 8 13H12H16C16.5523 13 17 12.5523 17 12V11C17 9.89543 17.8954 9 19 9C20.1046 9 21 9.89543 21 11V16C21 17.1046 20.1046 18 19 18M19 18V20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

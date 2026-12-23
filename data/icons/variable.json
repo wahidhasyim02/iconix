@@ -1,0 +1,18 @@
+{
+  "name": "variable",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "variable",
+    "math",
+    "algebra",
+    "code",
+    "function",
+    "x",
+    "variabel",
+    "aljabar",
+    "matematika",
+    "kode"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M7.24076 3C2.91974 8.11194 2.91975 14.8881 7.24078 20M16.7592 3C21.0803 8.11194 21.0803 14.8881 16.7592 20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14.8284 14.8284L12 12M12 12L9.17157 9.17157M12 12L9.17157 14.8284M12 12L14.8284 9.17157\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

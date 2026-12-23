@@ -1,0 +1,18 @@
+{
+  "name": "asterisk",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "asterisk",
+    "star",
+    "required",
+    "wildcard",
+    "password",
+    "symbol",
+    "bintang",
+    "tanda-bintang",
+    "wajib",
+    "secret"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 19V5M18 15.5L6.00002 8.5M6 15.5L18 8.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

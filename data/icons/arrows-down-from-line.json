@@ -1,0 +1,28 @@
+{
+  "name": "arrows-down-from-line",
+  "category": "Arrows",
+  "tags": [
+    "iconix",
+    "arrows-down-from-line",
+    "arrows",
+    "down",
+    "from",
+    "line",
+    "arrow",
+    "direction",
+    "navigation",
+    "move",
+    "panah",
+    "arah",
+    "petunjuk",
+    "stroke",
+    "underline",
+    "from-line",
+    "start",
+    "margin",
+    "upload",
+    "dari-garis",
+    "mulai"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.99994 17.9602L6.99997 21L3.99994 17.9602M6.99997 21V7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 17.9602L17 21L14 17.9602M17 21V7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M20 3H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

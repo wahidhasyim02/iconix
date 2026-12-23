@@ -1,0 +1,19 @@
+{
+  "name": "axis-3d",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "axis-3d",
+    "axis",
+    "3d",
+    "coordinates",
+    "geometry",
+    "space",
+    "xyz",
+    "sumbu",
+    "koordinat",
+    "geometri",
+    "ruang"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M3.978 20V3M4.00001 19.978H21\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M4.00001 19.978L5.37501 18.603M15 8.97802L13.625 10.353M8.12501 15.853L10.875 13.103\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

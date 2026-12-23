@@ -1,0 +1,18 @@
+{
+  "name": "sofa",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "sofa",
+    "couch",
+    "chair",
+    "furniture",
+    "living-room",
+    "seat",
+    "kursi",
+    "mebel",
+    "furnitur",
+    "ruang-tamu"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M20 8V7C20 5.34315 18.6569 4 17 4H12M4 8V7C4 5.34315 5.34315 4 7 4H12M12 4V13\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M4 18V20M4 18H20M4 18C2.89543 18 2 17.1046 2 16L2 11C2 9.89543 2.89543 9 4 9C5.10457 9 6 9.89543 6 11V12C6 12.5523 6.44772 13 7 13H12H17C17.5523 13 18 12.5523 18 12V11C18 9.89543 18.8954 9 20 9C21.1046 9 22 9.89543 22 11V16C22 17.1046 21.1046 18 20 18M20 18V20\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}
