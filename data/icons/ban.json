@@ -1,0 +1,17 @@
+{
+  "name": "ban",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "ban",
+    "block",
+    "forbidden",
+    "prohibit",
+    "stop",
+    "disable",
+    "larangan",
+    "blokir",
+    "dilarang"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle cx=\"12\" cy=\"12\" r=\"10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M19.071 19.0711L4.92891 4.92894\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "copyleft",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "copyleft",
+    "license",
+    "open-source",
+    "copyright",
+    "free",
+    "lisensi",
+    "hak-cipta",
+    "terbuka"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle cx=\"12\" cy=\"12\" r=\"10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M8.5 14.6458C9.23294 15.4762 10.3053 16 11.5 16C13.7091 16 15.5 14.2091 15.5 12C15.5 9.79086 13.7091 8 11.5 8C10.3053 8 9.23294 8.52375 8.5 9.35418\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

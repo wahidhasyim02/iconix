@@ -49,7 +49,8 @@ function resolveCategory(iconName) {
     iconName.startsWith('mic') ||
     iconName.startsWith('microphone') ||
     iconName.startsWith('image') ||
-    iconName === 'images'
+    iconName === 'images' ||
+    iconName === 'clapperboard'
   ) {
     return 'Media & Audio';
   }
@@ -61,6 +62,7 @@ function resolveCategory(iconName) {
     iconName.startsWith('bell') ||
     iconName === 'ambulance' ||
     iconName === 'siren' ||
+    iconName === 'exclamation-mark' ||
     iconName.includes('exclamation-point') ||
     iconName.includes('question-mark')
   ) {
@@ -108,7 +110,11 @@ function resolveCategory(iconName) {
     iconName === 'lens' ||
     iconName.startsWith('plug') ||
     iconName.startsWith('wifi') ||
-    iconName.startsWith('power')
+    iconName.startsWith('power') ||
+    iconName.startsWith('bluetooth') ||
+    iconName.startsWith('cpu') ||
+    iconName === 'circuit-board' ||
+    iconName === 'hd'
   ) {
     return 'Devices & Tech';
   }
@@ -144,7 +150,8 @@ function resolveCategory(iconName) {
     iconName.startsWith('type-') ||
     iconName.startsWith('case-') ||
     iconName.startsWith('list-indent') ||
-    iconName.startsWith('text-align')
+    iconName.startsWith('text-align') ||
+    iconName.startsWith('letter-')
   ) {
     return 'Typography';
   }
@@ -152,7 +159,16 @@ function resolveCategory(iconName) {
     iconName.startsWith('chart-') ||
     iconName.startsWith('graph-') ||
     iconName.startsWith('speedometer-') ||
-    ['kanban', 'gauge'].includes(iconName)
+    iconName.startsWith('badge-cent') ||
+    iconName.startsWith('badge-dollar') ||
+    iconName.startsWith('badge-euro') ||
+    iconName.startsWith('badge-indian') ||
+    iconName.startsWith('badge-japanese') ||
+    iconName.startsWith('badge-pound') ||
+    iconName.startsWith('badge-russian') ||
+    iconName.startsWith('badge-swiss') ||
+    iconName.startsWith('badge-turkish') ||
+    ['kanban', 'gauge', 'currency', 'dollar-sign', 'euro', 'armenian-dram', 'azerbaijani-manat'].includes(iconName)
   ) {
     return 'E-Commerce & Finance';
   }

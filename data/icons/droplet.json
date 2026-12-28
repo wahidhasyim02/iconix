@@ -1,0 +1,18 @@
+{
+  "name": "droplet",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "droplet",
+    "water",
+    "drop",
+    "liquid",
+    "rain",
+    "humidity",
+    "tetes",
+    "tetes-air",
+    "air",
+    "cairan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 2C12.875 7 19 9.47715 19 15C19 20.5228 15.866 22 12 22C8.13401 22 5 20.5228 5 15C5 9.47715 11.125 7 12 2Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

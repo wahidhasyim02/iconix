@@ -1,0 +1,19 @@
+{
+  "name": "letter-s",
+  "category": "Typography",
+  "tags": [
+    "iconix",
+    "letter-s",
+    "letter",
+    "s",
+    "alphabet",
+    "character",
+    "text",
+    "font",
+    "typography",
+    "huruf",
+    "abjad",
+    "karakter"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6 20H14C16.2091 20 18 18.2091 18 16C18 13.7909 16.2091 12 14 12H10C7.79086 12 6 10.2091 6 8C6 5.79086 7.79086 4 10 4H17\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

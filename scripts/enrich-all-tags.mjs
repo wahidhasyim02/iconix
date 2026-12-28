@@ -320,7 +320,55 @@ const TAG_DICTIONARY = {
   locate: ['locate', 'location', 'gps', 'target', 'crosshair', 'pin', 'position', 'find-me', 'lokasi', 'posisi', 'titik-lokasi', 'lacak'],
   mailbox: ['mailbox', 'mail', 'postbox', 'letterbox', 'inbox', 'post', 'kotak-surat', 'kotak-pos', 'surat'],
   map: ['map', 'location', 'navigation', 'gps', 'directions', 'place', 'world', 'peta', 'lokasi', 'navigasi', 'tempat', 'arah'],
-  martini: ['martini', 'cocktail', 'drink', 'bar', 'glass', 'beverage', 'party', 'nightlife', 'minuman', 'koktail', 'gelas', 'pesta'],
+  martini: ['martini', 'cocktail', 'drink', 'bar', 'glass', 'beverage', 'party', 'nightlife', 'gelas', 'minuman', 'koktail', 'pesta'],
+  coffee: ['coffee', 'cup', 'mug', 'drink', 'cafe', 'espresso', 'java', 'gelas', 'cangkir', 'kopi', 'minuman'],
+  'cup-soda': ['cup', 'soda', 'drink', 'beverage', 'straw', 'cold-drink', 'takeaway', 'gelas', 'sedotan', 'minuman', 'soda'],
+  mug: ['mug', 'cup', 'coffee', 'tea', 'hot-drink', 'ceramic', 'gelas', 'cangkir', 'kopi', 'teh', 'minuman'],
+  'tea-cup': ['tea', 'tea-cup', 'cup', 'hot-drink', 'cafe', 'saucer', 'gelas', 'cangkir', 'teh', 'minuman'],
+  wine: ['wine', 'glass', 'drink', 'alcohol', 'bar', 'beverage', 'cocktail', 'gelas', 'anggur', 'minuman'],
+  wineglass: ['wineglass', 'wine', 'glass', 'fragile', 'drink', 'triangle', 'gelas', 'gelas-kaca', 'pecah-belah', 'minuman'],
+  baggage: ['baggage', 'luggage', 'suitcase', 'airport', 'claim', 'travel', 'bagasi', 'koper', 'bandara', 'perjalanan'],
+  ban: ['ban', 'block', 'forbidden', 'prohibit', 'stop', 'disable', 'larangan', 'blokir', 'dilarang'],
+  binary: ['binary', 'code', 'data', '01', 'programming', 'computer', 'biner', 'kode', 'koding'],
+  blend: ['blend', 'mix', 'gradient', 'layers', 'design', 'color', 'campur', 'gradasi', 'warna'],
+  bluetooth: ['bluetooth', 'wireless', 'connect', 'device', 'pairing', 'nirkabel', 'koneksi', 'perangkat'],
+  bolt: ['bolt', 'nut', 'screw', 'hardware', 'settings', 'tool', 'baut', 'mur', 'perkakas'],
+  'bring-to-front': ['bring-to-front', 'front', 'layers', 'arrange', 'order', 'z-index', 'bawa-ke-depan', 'depan', 'susun'],
+  building: ['building', 'office', 'architecture', 'company', 'apartment', 'city', 'gedung', 'bangunan', 'kantor', 'perusahaan'],
+  buildings: ['buildings', 'offices', 'city', 'skyline', 'architecture', 'complex', 'gedung', 'bangunan', 'kota', 'perkantoran'],
+  'circuit-board': ['circuit', 'pcb', 'electronics', 'chip', 'hardware', 'board', 'papan-sirkuit', 'elektronik', 'chip'],
+  citrus: ['citrus', 'orange', 'lemon', 'lime', 'fruit', 'food', 'fresh', 'jeruk', 'lemon', 'buah', 'segar'],
+  clapperboard: ['clapperboard', 'movie', 'film', 'cinema', 'video', 'shoot', 'director', 'film', 'video', 'bioskop', 'syuting'],
+  command: ['command', 'cmd', 'mac', 'keyboard', 'shortcut', 'key', 'perintah', 'tombol', 'pintas'],
+  compass: ['compass', 'navigation', 'direction', 'explore', 'north', 'map', 'kompas', 'arah', 'navigasi', 'jelajah'],
+  cone: ['cone', '3d', 'shape', 'geometry', 'traffic', 'kerucut', 'geometri', 'bentuk'],
+  construction: ['construction', 'barrier', 'work', 'building', 'roadblock', 'maintenance', 'konstruksi', 'pembangunan', 'perbaikan'],
+  contact: ['contact', 'address-book', 'profile', 'user', 'card', 'phone', 'kontak', 'kartu-nama', 'profil'],
+  container: ['container', 'shipping', 'cargo', 'docker', 'box', 'logistics', 'kontainer', 'peti-kemas', 'logistik', 'kargo'],
+  contrast: ['contrast', 'brightness', 'theme', 'color', 'half', 'edit', 'kontras', 'kecerahan', 'tema', 'warna'],
+  cookie: ['cookie', 'biscuit', 'privacy', 'browser', 'food', 'snack', 'kue', 'biskuit', 'kuki', 'privasi'],
+  cooking: ['cooking', 'pot', 'kitchen', 'food', 'boil', 'culinary', 'panci', 'masak', 'dapur', 'makanan'],
+  copyleft: ['copyleft', 'license', 'open-source', 'copyright', 'free', 'lisensi', 'hak-cipta', 'terbuka'],
+  cpu: ['cpu', 'processor', 'chip', 'computer', 'hardware', 'compute', 'prosesor', 'chip', 'komputer', 'perangkat-keras'],
+  'creative-commons': ['creative-commons', 'cc', 'license', 'copyright', 'open', 'lisensi', 'hak-cipta'],
+  cross: ['cross', 'plus', 'medical', 'health', 'hospital', 'aid', 'salib', 'palang', 'medis', 'kesehatan'],
+  crosshair: ['crosshair', 'target', 'aim', 'focus', 'gps', 'cursor', 'bidik', 'target', 'fokus'],
+  crown: ['crown', 'king', 'queen', 'royal', 'vip', 'premium', 'winner', 'mahkota', 'raja', 'vip', 'juara'],
+  cuboid: ['cuboid', 'box', '3d', 'cube', 'geometry', 'shape', 'balok', 'kubus', 'geometri'],
+  currency: ['currency', 'money', 'finance', 'exchange', 'cash', 'payment', 'mata-uang', 'uang', 'keuangan'],
+  cylinder: ['cylinder', 'tube', '3d', 'database', 'geometry', 'shape', 'silinder', 'tabung', 'geometri'],
+  'dollar-sign': ['dollar', 'usd', 'money', 'currency', 'finance', 'price', 'payment', 'dolar', 'uang', 'mata-uang', 'harga'],
+  euro: ['euro', 'eur', 'money', 'currency', 'finance', 'payment', 'uang', 'mata-uang', 'keuangan'],
+  donut: ['donut', 'doughnut', 'cake', 'food', 'snack', 'sweet', 'ring', 'donat', 'kue', 'makanan'],
+  droplet: ['droplet', 'water', 'drop', 'liquid', 'rain', 'humidity', 'tetes', 'tetes-air', 'air', 'cairan'],
+  droplets: ['droplets', 'water', 'drops', 'liquid', 'rain', 'wet', 'tetes-air', 'air', 'cairan'],
+  egg: ['egg', 'food', 'breakfast', 'kitchen', 'fried', 'telur', 'makanan', 'sarapan', 'dapur'],
+  ellipse: ['ellipse', 'oval', 'shape', 'geometry', 'egg-shaped', 'elips', 'oval', 'lonjong', 'bentuk'],
+  ellipsis: ['ellipsis', 'dots', 'more', 'menu', 'options', 'elipsis', 'titik-tiga', 'opsi', 'lainnya'],
+  equal: ['equal', 'equals', 'math', 'same', 'approximate', 'not-equal', 'sama-dengan', 'matematika', 'tidak-sama'],
+  exclamation: ['exclamation', 'exclamation-mark', 'exclamation-point', 'alert', 'warning', 'important', 'caution', 'notice', 'attention', 'tanda-seru', 'peringatan', 'perhatian', 'bahaya'],
+  hd: ['hd', 'high-definition', 'resolution', 'video', 'quality', 'screen', 'resolusi-tinggi', 'video', 'kualitas'],
+  hexagon: ['hexagon', 'polygon', 'shape', 'geometry', '6-sided', 'segi-enam', 'heksagon', 'bentuk', 'geometri'],
   megaphone: ['megaphone', 'loudspeaker', 'announcement', 'broadcast', 'bullhorn', 'promo', 'marketing', 'campaign', 'toa', 'pengeras-suara', 'pengumuman', 'kampanye'],
   mouse: ['mouse', 'cursor', 'pointer', 'click', 'hardware', 'scroll', 'tetikus', 'kursor', 'klik'],
   'pen-tool': ['pen', 'pen-tool', 'vector', 'bezier', 'path', 'curve', 'illustrator', 'figma', 'vektor', 'kurva', 'desain'],
@@ -514,6 +562,23 @@ const SUFFIX_DICTIONARY = {
   all: ['all', 'everyone', 'group', 'bulk', 'batch', 'semua', 'semuanya'],
   path: ['path', 'curve', 'text-on-path', 'bezier', 'vector', 'jalur', 'jalur-teks', 'kurva', 'teks-melengkung'],
   top: ['top', 'upper', 'above', 'atas'],
+  fist: ['fist', 'hand', 'punch', 'power', 'protest', 'strength', 'kepalan-tangan', 'tinju', 'tangan'],
+  connected: ['connected', 'paired', 'link', 'active', 'terhubung', 'tersambung'],
+  searching: ['searching', 'scanning', 'discover', 'pair', 'mencari', 'memindai'],
+  small: ['small', 'mini', 'tiny', 'little', 'compact', 'kecil', 'mini'],
+  cent: ['cent', 'currency', 'money', 'coin', 'finance', 'sen', 'mata-uang', 'uang'],
+  'dollar-sign': ['dollar', 'usd', 'money', 'currency', 'finance', 'dolar', 'uang', 'mata-uang'],
+  euro: ['euro', 'eur', 'money', 'currency', 'finance', 'uang', 'mata-uang'],
+  'indian-rupee': ['rupee', 'inr', 'currency', 'money', 'finance', 'mata-uang', 'uang'],
+  'japanese-yen': ['yen', 'jpy', 'currency', 'money', 'finance', 'mata-uang', 'uang'],
+  'pound-sterling': ['pound', 'gbp', 'sterling', 'currency', 'money', 'finance', 'mata-uang', 'uang'],
+  'russian-ruble': ['ruble', 'rub', 'currency', 'money', 'finance', 'mata-uang', 'uang'],
+  'swiss-franc': ['franc', 'chf', 'currency', 'money', 'finance', 'mata-uang', 'uang'],
+  'turkish-lira': ['lira', 'try', 'currency', 'money', 'finance', 'mata-uang', 'uang'],
+  fried: ['fried', 'sunny-side-up', 'cooking', 'breakfast', 'ceplok', 'goreng', 'sarapan'],
+  approximately: ['approximately', 'tilde', 'about', 'math', 'hampir-sama', 'kira-kira'],
+  'approximately-not': ['not-equal', 'approximately', 'math', 'tidak-sama', 'bukan'],
+  not: ['not', 'not-equal', 'slash', 'math', 'tidak-sama', 'bukan'],
 };
 
 let enrichedCount = 0;
@@ -635,6 +700,21 @@ for (const file of files) {
   }
   if (iconName.includes('lines')) {
     ['lines', 'grid', 'rows', 'columns', 'garis', 'kisi', 'tabel'].forEach((w) => tags.add(w));
+  }
+
+  // Handle circle-letter-a..z and letter-a..z
+  if (iconName.startsWith('circle-letter-')) {
+    ['circle', 'letter', 'alphabet', 'character', 'typography', 'lingkaran', 'huruf', 'abjad', 'karakter'].forEach((w) => tags.add(w));
+  }
+  if (iconName.startsWith('letter-') && iconName !== 'letter-spacing') {
+    ['letter', 'alphabet', 'character', 'typography', 'huruf', 'abjad', 'karakter'].forEach((w) => tags.add(w));
+  }
+
+  // Ensure all glass/cup drink icons carry "gelas"
+  if (
+    ['coffee', 'cup-soda', 'mug', 'tea-cup', 'martini', 'wine', 'wine-off', 'wineglass-triangle'].includes(iconName)
+  ) {
+    ['gelas', 'drink', 'minuman'].forEach((w) => tags.add(w));
   }
 
   // Cross-reference off and slash (e.g. disabled, nonaktif, mati, cancel)

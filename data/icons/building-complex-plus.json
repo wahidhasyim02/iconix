@@ -1,0 +1,29 @@
+{
+  "name": "building-complex-plus",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "building-complex-plus",
+    "building",
+    "complex",
+    "plus",
+    "add",
+    "office",
+    "architecture",
+    "company",
+    "apartment",
+    "city",
+    "gedung",
+    "bangunan",
+    "kantor",
+    "perusahaan",
+    "create",
+    "new",
+    "insert",
+    "more",
+    "tambah",
+    "baru",
+    "buat"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6 21V11H5C3.34315 11 2 12.3431 2 14V19C2 20.1046 2.89543 21 4 21H6ZM6 21V6C6 4.34315 7.34315 3 9 3H15C16.6569 3 18 4.34315 18 6V11.5M6 21H13.5M18 7H19C20.6569 7 22 8.34315 22 10V13M10 8H14M12 21V17M10 12H14\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M16 19H22M19 16V22\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "letter-d",
+  "category": "Typography",
+  "tags": [
+    "iconix",
+    "letter-d",
+    "letter",
+    "d",
+    "alphabet",
+    "character",
+    "text",
+    "font",
+    "typography",
+    "huruf",
+    "abjad",
+    "karakter"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M11 20H7C6.44772 20 6 19.5523 6 19V5C6 4.44772 6.44772 4 7 4H11C15.4183 4 19 7.58172 19 12C19 16.4183 15.4183 20 11 20Z\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "euro",
+  "category": "E-Commerce & Finance",
+  "tags": [
+    "iconix",
+    "euro",
+    "eur",
+    "money",
+    "currency",
+    "finance",
+    "payment",
+    "uang",
+    "mata-uang",
+    "keuangan"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M20 6.70835C18.5341 5.04751 16.3894 4 14 4C9.58172 4 6 7.58172 6 12C6 16.4183 9.58172 20 14 20C16.3894 20 18.5341 18.9525 20 17.2916\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M17 10H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14 14H4\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

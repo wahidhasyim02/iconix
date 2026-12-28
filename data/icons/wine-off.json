@@ -1,0 +1,29 @@
+{
+  "name": "wine-off",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "wine-off",
+    "wine",
+    "off",
+    "glass",
+    "drink",
+    "alcohol",
+    "bar",
+    "beverage",
+    "cocktail",
+    "gelas",
+    "anggur",
+    "minuman",
+    "slash",
+    "disabled",
+    "turn-off",
+    "inactive",
+    "mute",
+    "mati",
+    "nonaktif",
+    "garis-miring",
+    "strip"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12 15V22M6.65388 7.83324L6.57403 8.17927C6.34886 9.15499 6.39388 10.1184 6.65388 11C7.3237 13.2712 9.42031 15 12 15M12 15C12.5561 15 13.0898 14.9197 13.5915 14.7709M12 22H16M12 22H8.00001M6.65388 11H9.82064M17.3461 11C17.6061 10.1184 17.6512 9.15499 17.426 8.17926L16.1789 2.77514C16.0742 2.32141 15.6702 2 15.2045 2H8.79553C8.32987 2 7.92584 2.32141 7.82113 2.77514L7.72168 3.20612M17.3461 11H15.5156M17.3461 11C17.2138 11.4488 17.0257 11.8764 16.7892 12.2737\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.2928 21.6152L2.29285 2.61523\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

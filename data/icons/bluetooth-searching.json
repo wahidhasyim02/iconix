@@ -1,0 +1,23 @@
+{
+  "name": "bluetooth-searching",
+  "category": "Devices & Tech",
+  "tags": [
+    "iconix",
+    "bluetooth-searching",
+    "bluetooth",
+    "searching",
+    "wireless",
+    "connect",
+    "device",
+    "pairing",
+    "nirkabel",
+    "koneksi",
+    "perangkat",
+    "scanning",
+    "discover",
+    "pair",
+    "mencari",
+    "memindai"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.73679 12V21.0243C9.73679 21.9317 10.9923 22.3459 11.6421 21.6529L14.4895 18.6168C15.2272 17.8301 15.1577 16.6616 14.3308 15.9505L9.73679 12ZM9.73679 12V2.97566C9.73679 2.06835 10.9923 1.65414 11.6421 2.34707L14.4895 5.38324C15.2272 6.16993 15.1577 7.33841 14.3308 8.04947L9.73679 12ZM9.73679 12L5 7.92671M9.73679 12L5 16.0733\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M21.929 12.0365C21.929 13.3783 21.4454 14.6073 20.643 15.5585M21.929 12.022C21.929 10.6801 21.4454 9.45121 20.643 8.5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M18.643 12.0171C18.643 12.688 18.4012 13.3025 18 13.7781M18.643 12.0098C18.643 11.3389 18.4012 10.7244 18 10.2488\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "backpack-small",
+  "category": "General UI",
+  "tags": [
+    "iconix",
+    "backpack-small",
+    "backpack",
+    "small",
+    "mini",
+    "tiny",
+    "little",
+    "compact",
+    "kecil"
+  ],
+  "svg": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M8.37224 21.7493L9.14823 21.8378C11.0456 22.0541 12.9544 22.0541 14.8518 21.8378L15.6278 21.7493M8.37224 21.7493C5.89693 21.4672 4 18.8247 4 15.6587V11.3413C4 8.17526 5.89693 5.53281 8.37224 5.25066L9.14823 5.16221C11.0456 4.94593 12.9544 4.94593 14.8518 5.16221L15.6278 5.25066C18.1031 5.53281 20 8.17527 20 11.3413V15.6587C20 18.8247 18.1031 21.4672 15.6278 21.7493M8.37224 21.7493V17C8.37224 15.8954 9.26767 15 10.3722 15H13.6278C14.7323 15 15.6278 15.8954 15.6278 17V21.7493\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M15.1399 5C15.374 3.41949 14.1493 2 12.5516 2H11.6171C10.0193 2 8.79462 3.41949 9.02877 5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n<path d=\"M14 9H10\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke=\"black\"/>\n</svg>"
+}

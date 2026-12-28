@@ -189,7 +189,7 @@ const is404 = computed(() => {
 });
 
 const isDark = ref(true);
-const totalIcons = ref(1740);
+const totalIcons = ref(1865);
 
 onMounted(async () => {
   if (typeof document !== 'undefined') {
